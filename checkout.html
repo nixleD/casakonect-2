@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Checkout — CasaKonect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SIMPLIFIED CHECKOUT HEADER -->
+    <header class="sticky top-0 z-50 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="flex items-center justify-between gap-gutter-md py-gutter-md">
+
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <!-- Secure Checkout Indicator -->
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-forest-green font-label text-label-md">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">lock</span>
+            <span>Secure Checkout</span>
+          </div>
+
+          <!-- Support / Contact Link -->
+          <a href="#checkout-support" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-near-black hover:text-forest-green transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">help</span>
+            <span class="hidden sm:inline">Support</span>
+          </a>
+
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- PROGRESS INDICATOR BAR -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-md">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div aria-label="Checkout progress" class="flex flex-wrap items-center gap-gutter-sm sm:gap-gutter-md">
+            <a href="shopping_cart.html" id="prog-step-1" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-forest-green font-label text-label-md hover:bg-forest-green hover:text-warm-white transition-colors">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check</span>
+              <span>Shopping Cart</span>
+            </a>
+            <span class="material-symbols-outlined text-label-lg text-light-outline" aria-hidden="true">chevron_right</span>
+            <div id="prog-step-2" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md">
+              <span class="tabular-nums">2</span>
+              <span>Checkout</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-light-outline" aria-hidden="true">chevron_right</span>
+            <div id="prog-step-3" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md">
+              <span class="tabular-nums">3</span>
+              <span>Order Confirmation</span>
+            </div>
+          </div>
+
+          <!-- Quick Prototype State Controls -->
+          <div class="flex items-center gap-gutter-md text-label-md">
+            <button id="simulate-payment-error-btn" type="button" class="font-label text-light-on-surface-variant hover:text-error underline">
+              Simulate Payment Error
+            </button>
+            <button id="preview-confirmation-btn" type="button" class="font-label text-forest-green hover:text-deep-forest underline">
+              Preview Confirmation
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHECKOUT FORM VIEW -->
+      <section id="checkout-form-view" class="py-section-sm bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+
+          <!-- Payment Failure / Validation Alert Banner -->
+          <div id="checkout-alert-banner" role="alert" class="hidden mb-gutter-lg rounded-lg bg-error/10 border border-error/30 p-gutter-md flex items-start gap-gutter-sm text-error">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">error</span>
+            <div>
+              <p id="checkout-alert-title" class="font-label text-label-lg">Please check your checkout details</p>
+              <p id="checkout-alert-desc" class="text-body-sm">Some required fields are missing or invalid. Review the highlighted fields below.</p>
+            </div>
+          </div>
+
+          <form id="checkout-form" novalidate class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- LEFT COLUMN: CONTACT, ADDRESS, MULTI-VENDOR DELIVERY, PAYMENT, PLACE ORDER -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+              <!-- 1. CONTACT INFORMATION -->
+              <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Contact Information</h2>
+                  <span class="text-body-sm text-light-on-surface-variant">Checking out as guest</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                  <div class="md:col-span-2">
+                    <label for="cust-name" class="block font-label text-label-md text-near-black mb-gutter-xs">Full Name *</label>
+                    <input id="cust-name" type="text" required value="Chinedu Okafor" placeholder="Enter your full name" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p class="field-error hidden text-body-sm text-error mt-gutter-xs">Please enter your full name.</p>
+                  </div>
+
+                  <div>
+                    <label for="cust-email" class="block font-label text-label-md text-near-black mb-gutter-xs">Email Address *</label>
+                    <input id="cust-email" type="email" required value="chinedu.okafor@example.com" placeholder="you@example.com" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p class="field-error hidden text-body-sm text-error mt-gutter-xs">Enter a valid email address for order updates.</p>
+                  </div>
+
+                  <div>
+                    <label for="cust-phone" class="block font-label text-label-md text-near-black mb-gutter-xs">Phone Number *</label>
+                    <input id="cust-phone" type="tel" required value="+234 803 412 8890" placeholder="+234 800 000 0000" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p class="field-error hidden text-body-sm text-error mt-gutter-xs">Enter a valid phone number for courier contact.</p>
+                  </div>
+                </div>
+
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer pt-gutter-xs">
+                  <input type="checkbox" class="rounded border-light-outline text-forest-green focus:ring-forest-green">
+                  <span class="text-body-sm text-near-black">Create a CasaKonect account using these details.</span>
+                </label>
+              </section>
+
+              <!-- 2. DELIVERY ADDRESS -->
+              <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Where should we deliver your order?</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                  <div>
+                    <label for="addr-country" class="block font-label text-label-md text-near-black mb-gutter-xs">Country *</label>
+                    <select id="addr-country" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                      <option value="Nigeria" selected>Nigeria</option>
+                      <option value="Ghana">Ghana</option>
+                      <option value="Kenya">Kenya</option>
+                      <option value="United Kingdom">United Kingdom</option>
+                      <option value="United States">United States</option>
+                      <option value="Denmark">Denmark</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="addr-state" class="block font-label text-label-md text-near-black mb-gutter-xs">State / Region *</label>
+                    <input id="addr-state" type="text" required value="Lagos" placeholder="e.g. Lagos, FCT Abuja" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p class="field-error hidden text-body-sm text-error mt-gutter-xs">State or region is required.</p>
+                  </div>
+
+                  <div>
+                    <label for="addr-city" class="block font-label text-label-md text-near-black mb-gutter-xs">City *</label>
+                    <input id="addr-city" type="text" required value="Victoria Island" placeholder="e.g. Victoria Island, Lekki" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p class="field-error hidden text-body-sm text-error mt-gutter-xs">City is required.</p>
+                  </div>
+
+                  <div>
+                    <label for="addr-street" class="block font-label text-label-md text-near-black mb-gutter-xs">Street Address *</label>
+                    <input id="addr-street" type="text" required value="14 Adeola Odeku Street" placeholder="Street name and number" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p class="field-error hidden text-body-sm text-error mt-gutter-xs">Street address is required.</p>
+                  </div>
+
+                  <div class="md:col-span-2">
+                    <label for="addr-apt" class="block font-label text-label-md text-near-black mb-gutter-xs">Apartment, Suite, or Additional Details (Optional)</label>
+                    <input id="addr-apt" type="text" value="Suite 4B, Heritage Place" placeholder="Apartment, floor, estate, or landmark" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="md:col-span-2">
+                    <label for="addr-notes" class="block font-label text-label-md text-near-black mb-gutter-xs">Delivery Instructions (Optional)</label>
+                    <input id="addr-notes" type="text" placeholder="e.g. Call upon arrival at the main gate" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+                </div>
+
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer pt-gutter-xs">
+                  <input type="checkbox" checked class="rounded border-light-outline text-forest-green focus:ring-forest-green">
+                  <span class="text-body-sm text-near-black">Save this address for future purchases</span>
+                </label>
+              </section>
+
+              <!-- 3. MULTI-VENDOR DELIVERY OPTIONS -->
+              <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Delivery Options by Vendor</h2>
+                  <p class="text-body-sm text-light-on-surface-variant mt-gutter-xs">
+                    Items from different independent vendors are fulfilled separately and may arrive in separate packages.
+                  </p>
+                </div>
+
+                <!-- Vendor 1 Delivery -->
+                <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="font-title text-title-md text-near-black">Nordic Sound</span>
+                    <span class="text-body-sm text-light-on-surface-variant">2 items • Ships from Copenhagen</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                    <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md border-2 border-forest-green bg-light-surface-container-lowest cursor-pointer">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-md text-near-black">Standard</span>
+                        <input type="radio" name="deliv-nordic" value="14" data-label="Standard (4–6 business days)" checked class="deliv-radio text-forest-green focus:ring-forest-green">
+                      </div>
+                      <span class="text-body-sm text-light-on-surface-variant">4–6 business days</span>
+                      <span class="font-label text-label-md text-forest-green tabular-nums">₦19,502.00</span>
+                    </label>
+                    <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:border-forest-green">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-md text-near-black">Express</span>
+                        <input type="radio" name="deliv-nordic" value="28" data-label="Express (2–3 business days)" class="deliv-radio text-forest-green focus:ring-forest-green">
+                      </div>
+                      <span class="text-body-sm text-light-on-surface-variant">2–3 business days</span>
+                      <span class="font-label text-label-md text-forest-green tabular-nums">₦39,004.00</span>
+                    </label>
+                    <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:border-forest-green">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-md text-near-black">Pickup Point</span>
+                        <input type="radio" name="deliv-nordic" value="6" data-label="Lagos Hub Pickup (5–7 days)" class="deliv-radio text-forest-green focus:ring-forest-green">
+                      </div>
+                      <span class="text-body-sm text-light-on-surface-variant">Lagos Hub • 5–7 days</span>
+                      <span class="font-label text-label-md text-forest-green tabular-nums">₦8,358.00</span>
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Vendor 2 Delivery -->
+                <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="font-title text-title-md text-near-black">Solis Tailoring</span>
+                    <span class="text-body-sm text-light-on-surface-variant">2 items • Ships from Lisbon</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                    <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md border-2 border-forest-green bg-light-surface-container-lowest cursor-pointer">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-md text-near-black">Standard</span>
+                        <input type="radio" name="deliv-solis" value="10" data-label="Standard (5–7 business days)" checked class="deliv-radio text-forest-green focus:ring-forest-green">
+                      </div>
+                      <span class="text-body-sm text-light-on-surface-variant">5–7 business days</span>
+                      <span class="font-label text-label-md text-forest-green tabular-nums">₦13,930.00</span>
+                    </label>
+                    <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:border-forest-green">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-md text-near-black">Express</span>
+                        <input type="radio" name="deliv-solis" value="22" data-label="Express (2–4 business days)" class="deliv-radio text-forest-green focus:ring-forest-green">
+                      </div>
+                      <span class="text-body-sm text-light-on-surface-variant">2–4 business days</span>
+                      <span class="font-label text-label-md text-forest-green tabular-nums">₦30,646.00</span>
+                    </label>
+                    <label class="flex flex-col gap-gutter-xs p-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:border-forest-green">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-label-md text-near-black">Pickup Point</span>
+                        <input type="radio" name="deliv-solis" value="6" data-label="Lagos Hub Pickup (5–7 days)" class="deliv-radio text-forest-green focus:ring-forest-green">
+                      </div>
+                      <span class="text-body-sm text-light-on-surface-variant">Lagos Hub • 5–7 days</span>
+                      <span class="font-label text-label-md text-forest-green tabular-nums">₦8,358.00</span>
+                    </label>
+                  </div>
+                </div>
+              </section>
+
+              <!-- 4. PAYMENT METHOD (Secure Provider Placeholders — No Raw Card Collection) -->
+              <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Payment Method</h2>
+                  <span class="inline-flex items-center gap-gutter-xs text-body-sm text-forest-green font-label">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified_user</span>
+                    <span>Encrypted</span>
+                  </span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-sm">
+                  <!-- Option 1: Card -->
+                  <div class="rounded-md border-2 border-forest-green bg-light-surface-container-low p-gutter-md">
+                    <label class="flex items-center justify-between cursor-pointer">
+                      <span class="flex items-center gap-gutter-sm">
+                        <input type="radio" name="payment-method" value="card" checked class="pay-radio text-forest-green focus:ring-forest-green">
+                        <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">credit_card</span>
+                        <span class="font-label text-label-lg text-near-black">Debit / Credit Card</span>
+                      </span>
+                      <span class="font-label text-label-md text-light-on-surface-variant">Visa • Mastercard • Verve</span>
+                    </label>
+                    <div id="pay-panel-card" class="pay-panel mt-gutter-sm pt-gutter-sm border-t border-light-outline-variant text-body-sm text-light-on-surface-variant">
+                      You will be redirected to CasaKonect’s verified 3D-Secure payment provider to complete your card payment safely. Card details are never stored on this page.
+                    </div>
+                  </div>
+
+                  <!-- Option 2: Bank Transfer -->
+                  <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+                    <label class="flex items-center justify-between cursor-pointer">
+                      <span class="flex items-center gap-gutter-sm">
+                        <input type="radio" name="payment-method" value="bank" class="pay-radio text-forest-green focus:ring-forest-green">
+                        <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">account_balance</span>
+                        <span class="font-label text-label-lg text-near-black">Bank Transfer</span>
+                      </span>
+                      <span class="font-label text-label-md text-light-on-surface-variant">Instant Verification</span>
+                    </label>
+                    <div id="pay-panel-bank" class="pay-panel hidden mt-gutter-sm pt-gutter-sm border-t border-light-outline-variant text-body-sm text-light-on-surface-variant">
+                      After selecting Place Order, a dedicated one-time virtual bank account number will be generated for your transfer. Confirmation happens automatically within minutes.
+                    </div>
+                  </div>
+
+                  <!-- Option 3: Wallet / Mobile Money -->
+                  <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+                    <label class="flex items-center justify-between cursor-pointer">
+                      <span class="flex items-center gap-gutter-sm">
+                        <input type="radio" name="payment-method" value="wallet" class="pay-radio text-forest-green focus:ring-forest-green">
+                        <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">account_balance_wallet</span>
+                        <span class="font-label text-label-lg text-near-black">Mobile Money / Digital Wallet</span>
+                      </span>
+                      <span class="font-label text-label-md text-light-on-surface-variant">Apple Pay • Paystack</span>
+                    </label>
+                    <div id="pay-panel-wallet" class="pay-panel hidden mt-gutter-sm pt-gutter-sm border-t border-light-outline-variant text-body-sm text-light-on-surface-variant">
+                      Authorize payment directly from your supported mobile money or digital wallet provider upon order submission.
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- 5. TERMS + PLACE ORDER -->
+              <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-md">
+                <label class="flex items-start gap-gutter-sm cursor-pointer">
+                  <input id="checkout-terms" type="checkbox" required class="mt-1 rounded border-light-outline text-forest-green focus:ring-forest-green">
+                  <span class="text-body-sm text-near-black">
+                    I agree to CasaKonect’s <a href="#checkout-support" class="text-forest-green underline hover:text-deep-forest">Terms and Conditions</a>, Privacy Policy, and multi-vendor fulfilment terms. *
+                  </span>
+                </label>
+                <p id="terms-error" class="hidden text-body-sm text-error">Please agree to the Terms and Conditions before placing your order.</p>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-xl py-gutter-md rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+                  <span>Place Order</span>
+                </button>
+
+                <p class="text-body-sm text-light-on-surface-variant text-center">
+                  Selecting Place Order submits your purchase. Funds are held securely under CasaKonect Buyer Protection until dispatch.
+                </p>
+              </section>
+
+            </div>
+
+            <!-- RIGHT COLUMN: MULTI-VENDOR ORDER SUMMARY -->
+            <aside aria-label="Order Summary" class="lg:col-span-5 lg:sticky lg:top-24 bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Order Summary</h2>
+                <a href="shopping_cart.html" class="font-label text-label-md text-forest-green hover:text-deep-forest underline">Edit Cart</a>
+              </div>
+
+              <!-- Vendor 1 Summary -->
+              <div class="flex flex-col gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <span class="font-label text-label-md text-light-secondary uppercase">Fulfilled by Nordic Sound</span>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm min-w-0">
+                    <img src="images/headphones.jpg" alt="Acoustic Headphones" class="w-12 h-12 rounded-md object-cover shrink-0">
+                    <div class="min-w-0">
+                      <p class="font-label text-label-md text-near-black truncate">Acoustic Headphones</p>
+                      <p class="text-body-sm text-light-on-surface-variant tabular-nums">Qty: 1</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-near-black tabular-nums shrink-0">₦473,620.00</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm min-w-0">
+                    <img src="images/headphones.jpg" alt="Fjord ANC Earbuds" class="w-12 h-12 rounded-md object-cover shrink-0">
+                    <div class="min-w-0">
+                      <p class="font-label text-label-md text-near-black truncate">Fjord ANC Earbuds</p>
+                      <p class="text-body-sm text-light-on-surface-variant tabular-nums">Qty: 1</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-near-black tabular-nums shrink-0">₦257,705.00</span>
+                </div>
+              </div>
+
+              <!-- Vendor 2 Summary -->
+              <div class="flex flex-col gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <span class="font-label text-label-md text-light-secondary uppercase">Fulfilled by Solis Tailoring</span>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm min-w-0">
+                    <img src="images/fashion.jpg" alt="Wool Overshirt" class="w-12 h-12 rounded-md object-cover shrink-0">
+                    <div class="min-w-0">
+                      <p class="font-label text-label-md text-near-black truncate">Wool Overshirt</p>
+                      <p class="text-body-sm text-light-on-surface-variant tabular-nums">Qty: 1</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-near-black tabular-nums shrink-0">₦431,830.00</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm min-w-0">
+                    <img src="images/fashion.jpg" alt="Meridian Watch" class="w-12 h-12 rounded-md object-cover shrink-0">
+                    <div class="min-w-0">
+                      <p class="font-label text-label-md text-near-black truncate">Meridian Watch</p>
+                      <p class="text-body-sm text-light-on-surface-variant tabular-nums">Qty: 1</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-near-black tabular-nums shrink-0">₦947,240.00</span>
+                </div>
+              </div>
+
+              <!-- Totals Breakdown -->
+              <dl class="flex flex-col gap-gutter-xs text-body-md border-b border-light-outline-variant pb-gutter-md">
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Subtotal (4 items)</dt>
+                  <dd class="font-label text-near-black tabular-nums">₦2,110,395.00</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Delivery Fees (2 vendors)</dt>
+                  <dd id="checkout-delivery-fee" class="font-label text-near-black tabular-nums">₦33,432.00</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Discounts</dt>
+                  <dd class="font-label text-success tabular-nums">-₦0.00</dd>
+                </div>
+              </dl>
+
+              <div class="flex items-baseline justify-between">
+                <span class="font-title text-title-md text-near-black">Final Total</span>
+                <span id="checkout-final-total" class="font-headline text-headline-md text-forest-green tabular-nums">₦2,143,827.00</span>
+              </div>
+            </aside>
+
+          </form>
+        </div>
+      </section>
+
+      <!-- ORDER CONFIRMATION PREVIEW STATE (Shown after Place Order) -->
+      <section id="order-confirmation-view" class="hidden py-section-sm bg-light-surface">
+        <div class="max-w-3xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg md:p-gutter-xl border border-light-outline-variant shadow-sm flex flex-col gap-gutter-lg">
+
+            <div class="flex flex-col items-center text-center gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+              <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-primary-container text-forest-green">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">check_circle</span>
+              </span>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">
+                Your Order Has Been Placed!
+              </h1>
+              <p class="font-label text-label-lg text-forest-green tabular-nums">
+                Order Reference: #CK-2026-8493
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-lg text-pretty">
+                Thank you for shopping on CasaKonect. We have sent a confirmation receipt to <strong class="text-near-black">chinedu.okafor@example.com</strong> and notified each vendor to prepare your items.
+              </p>
+            </div>
+
+            <!-- Vendor Fulfilment Estimates -->
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-near-black">Vendor Fulfilment &amp; Delivery Estimates</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-near-black">Nordic Sound (2 items)</span>
+                  <span id="conf-deliv-nordic" class="text-body-sm text-light-on-surface-variant">Standard (4–6 business days)</span>
+                  <span class="text-body-sm text-forest-green font-label">Preparing in Copenhagen</span>
+                </div>
+                <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-near-black">Solis Tailoring (2 items)</span>
+                  <span id="conf-deliv-solis" class="text-body-sm text-light-on-surface-variant">Standard (5–7 business days)</span>
+                  <span class="text-body-sm text-forest-green font-label">Preparing in Lisbon</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Order Summary Totals -->
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="font-title text-title-md text-near-black">Total Paid</span>
+              <span id="conf-total-paid" class="font-headline text-headline-md text-forest-green tabular-nums">₦2,143,827.00</span>
+            </div>
+
+            <!-- Confirmation Actions -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-gutter-sm pt-gutter-xs">
+              <button id="back-to-checkout-btn" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                <span>View My Orders</span>
+              </button>
+              <a href="explore_marketplace.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full border border-forest-green text-forest-green font-label text-label-lg hover:bg-forest-green hover:text-warm-white transition-colors duration-state-change">
+                <span>Continue Shopping</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- COMPACT CHECKOUT FOOTER -->
+    <footer id="checkout-support" class="bg-near-black text-warm-white py-gutter-xl border-t border-warm-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-sm text-warm-white/75">
+        <span>&copy; 2025-2027 CasaKonect Global Marketplace • Encrypted Multi-Vendor Checkout</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="shopping_cart.html" class="hover:text-champagne-gold">Back to Cart</a>
+          <a href="#checkout-support" class="hover:text-champagne-gold">Buyer Protection</a>
+          <a href="#checkout-support" class="hover:text-champagne-gold">Customer Support</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Delivery Totals, Payment Selection, Validation & Confirmation Preview -->
+  <script>
+    (function () {
+      var subtotal = 1515;
+      var delivFeeEl = document.getElementById('checkout-delivery-fee');
+      var finalTotalEl = document.getElementById('checkout-final-total');
+      var confTotalEl = document.getElementById('conf-total-paid');
+      var confNordic = document.getElementById('conf-deliv-nordic');
+      var confSolis = document.getElementById('conf-deliv-solis');
+
+      function updateTotals() {
+        var n = document.querySelector('input[name="deliv-nordic"]:checked');
+        var s = document.querySelector('input[name="deliv-solis"]:checked');
+        var nFee = n ? parseFloat(n.value) : 14;
+        var sFee = s ? parseFloat(s.value) : 10;
+        var delivery = nFee + sFee;
+        var total = subtotal + delivery;
+        var fmt = function (v) { return '₦' + (v * 1393).toLocaleString('en-NG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+        if (delivFeeEl) delivFeeEl.textContent = fmt(delivery);
+        if (finalTotalEl) finalTotalEl.textContent = fmt(total);
+        if (confTotalEl) confTotalEl.textContent = fmt(total);
+        if (confNordic && n) confNordic.textContent = n.getAttribute('data-label') || 'Standard';
+        if (confSolis && s) confSolis.textContent = s.getAttribute('data-label') || 'Standard';
+      }
+
+      document.querySelectorAll('.deliv-radio').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          var name = radio.name;
+          document.querySelectorAll('input[name="' + name + '"]').forEach(function (r) {
+            var card = r.closest('label');
+            if (card) {
+              card.classList.toggle('border-2', r.checked);
+              card.classList.toggle('border-forest-green', r.checked);
+              card.classList.toggle('border', !r.checked);
+              card.classList.toggle('border-light-outline-variant', !r.checked);
+            }
+          });
+          updateTotals();
+        });
+      });
+
+      document.querySelectorAll('.pay-radio').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          document.querySelectorAll('.pay-radio').forEach(function (r) {
+            var box = r.closest('div');
+            if (box) {
+              box.classList.toggle('border-2', r.checked);
+              box.classList.toggle('border-forest-green', r.checked);
+              box.classList.toggle('bg-light-surface-container-low', r.checked);
+              box.classList.toggle('border', !r.checked);
+              box.classList.toggle('border-light-outline-variant', !r.checked);
+              box.classList.toggle('bg-light-surface-container-lowest', !r.checked);
+            }
+          });
+          document.querySelectorAll('.pay-panel').forEach(function (p) { p.classList.add('hidden'); });
+          var activePanel = document.getElementById('pay-panel-' + radio.value);
+          if (activePanel) activePanel.classList.remove('hidden');
+        });
+      });
+
+      var form = document.getElementById('checkout-form');
+      var formView = document.getElementById('checkout-form-view');
+      var confView = document.getElementById('order-confirmation-view');
+      var alertBanner = document.getElementById('checkout-alert-banner');
+      var alertTitle = document.getElementById('checkout-alert-title');
+      var alertDesc = document.getElementById('checkout-alert-desc');
+      var prog2 = document.getElementById('prog-step-2');
+      var prog3 = document.getElementById('prog-step-3');
+
+      function showConfirmation(show) {
+        if (formView) formView.classList.toggle('hidden', show);
+        if (confView) confView.classList.toggle('hidden', !show);
+        if (prog2 && prog3) {
+          prog2.classList.toggle('bg-forest-green', !show);
+          prog2.classList.toggle('text-warm-white', !show);
+          prog2.classList.toggle('bg-light-primary-container', show);
+          prog2.classList.toggle('text-forest-green', show);
+
+          prog3.classList.toggle('bg-forest-green', show);
+          prog3.classList.toggle('text-warm-white', show);
+          prog3.classList.toggle('bg-light-surface-container-lowest', !show);
+          prog3.classList.toggle('text-light-on-surface-variant', !show);
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      var previewConfBtn = document.getElementById('preview-confirmation-btn');
+      var backCheckoutBtn = document.getElementById('back-to-checkout-btn');
+      var simErrorBtn = document.getElementById('simulate-payment-error-btn');
+
+      if (previewConfBtn) previewConfBtn.addEventListener('click', function () { showConfirmation(true); });
+      if (backCheckoutBtn) backCheckoutBtn.addEventListener('click', function () { showConfirmation(false); });
+      if (simErrorBtn && alertBanner) {
+        simErrorBtn.addEventListener('click', function () {
+          showConfirmation(false);
+          if (alertTitle) alertTitle.textContent = 'Payment Authorization Interrupted';
+          if (alertDesc) alertDesc.textContent = 'Your payment provider could not complete the transaction. No charge was made—please try again or select Bank Transfer.';
+          alertBanner.classList.remove('hidden');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var valid = true;
+          form.querySelectorAll('input[required]:not([type="checkbox"]), select[required]').forEach(function (inp) {
+            var ok = inp.value.trim() !== '' && inp.checkValidity();
+            inp.classList.toggle('border-error', !ok);
+            var errEl = inp.parentElement ? inp.parentElement.querySelector('.field-error') : null;
+            if (errEl) errEl.classList.toggle('hidden', ok);
+            if (!ok) valid = false;
+          });
+          var terms = document.getElementById('checkout-terms');
+          var termsErr = document.getElementById('terms-error');
+          if (terms && !terms.checked) {
+            valid = false;
+            if (termsErr) termsErr.classList.remove('hidden');
+          } else if (termsErr) {
+            termsErr.classList.add('hidden');
+          }
+
+          if (!valid) {
+            if (alertBanner) {
+              if (alertTitle) alertTitle.textContent = 'Please check your checkout details';
+              if (alertDesc) alertDesc.textContent = 'Some required fields are missing or invalid. Review the highlighted fields below.';
+              alertBanner.classList.remove('hidden');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+          if (alertBanner) alertBanner.classList.add('hidden');
+          showConfirmation(true);
+        });
+      }
+
+      updateTotals();
+    })();
+  </script>
+
+
+  <script src="app.js"></script>
+</body></html>

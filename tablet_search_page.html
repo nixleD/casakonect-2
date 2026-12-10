@@ -1,0 +1,613 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search (Tablet) — CasaKonect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- TABLET SEARCH HEADER (Wider side-by-side search + location controls) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-4xl mx-auto px-gutter-lg py-gutter-md flex flex-col gap-gutter-md">
+
+        <!-- Top Row: Back Arrow + Heading + Brand Tagline -->
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <a id="tablet-search-back" href="index.html" aria-label="Return to previous page" class="w-10 h-10 -ml-2 rounded-full inline-flex items-center justify-center text-near-black hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+            </a>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">
+              What are you looking for?
+            </h1>
+          </div>
+
+          <a href="index.html" class="flex items-center gap-gutter-xs shrink-0">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-forest-green text-warm-white font-display font-bold text-label-lg">CK</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">CasaKonect</span>
+          </a>
+        </div>
+
+        <!-- Side-by-Side Search Input + Location Selector -->
+        <div class="grid grid-cols-12 gap-gutter-md items-center">
+          <form id="tablet-search-form" class="col-span-8 relative flex items-center" role="search">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-4 pointer-events-none" aria-hidden="true">search</span>
+            <input id="tablet-search-input" type="search" placeholder="Search for anything..." aria-label="Search for anything" class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-low pl-11 pr-24 py-3 font-body text-body-md text-near-black placeholder:text-light-on-surface-variant focus:border-forest-green focus:ring-forest-green">
+            <button type="submit" class="absolute right-1.5 px-gutter-lg py-2 rounded-full bg-forest-green text-warm-white font-label text-label-md hover:bg-deep-forest">
+              Search
+            </button>
+          </form>
+
+          <button id="open-tablet-location" type="button" class="col-span-4 flex items-center justify-between px-gutter-md py-3 rounded-full border border-light-outline-variant bg-light-surface-container-low text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-title-md text-forest-green shrink-0" aria-hidden="true">location_on</span>
+              <span id="tablet-location-label" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black truncate">Nigeria</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- PROTOTYPE FEEDBACK BANNER -->
+      <div id="tablet-feedback-banner" class="hidden rounded-lg bg-light-primary-container text-light-on-primary-container p-gutter-md items-center justify-between gap-gutter-md border border-forest-green/20">
+        <p id="tablet-feedback-text" class="font-label text-label-md"></p>
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="explore_marketplace.html" class="inline-flex items-center gap-1 font-label text-label-md text-forest-green underline">
+            <span>Open Explore Marketplace</span>
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+          </a>
+          <button id="tablet-dismiss-feedback" type="button" aria-label="Dismiss notification" class="text-light-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- BROWSE CATEGORIES SECTION (3-Column Grid on Tablet) -->
+      <section aria-labelledby="tablet-categories-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 id="tablet-categories-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">
+              Browse Categories
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Explore all 11 CasaKonect marketplace departments. Tap any category to view subcategories.
+            </p>
+          </div>
+          <button id="tablet-back-categories" type="button" class="hidden items-center gap-1 px-gutter-md py-1.5 rounded-full border border-forest-green text-forest-green font-label text-label-md hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_back</span>
+            <span>All Categories</span>
+          </button>
+        </div>
+
+        <!-- 3-Column Category Grid (11 Departments) -->
+        <div id="tablet-categories-grid" class="grid grid-cols-3 gap-gutter-md">
+          <button type="button" data-dept="real-estate" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">home_work</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Real Estate</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="automobiles" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_car</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Automobiles</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="gadgets" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">devices</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Gadgets &amp; Accessories</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="fashion" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">checkroom</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Fashion</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="artisans" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">handyman</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Artisans &amp; Services</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="furniture" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">chair</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Furniture &amp; Appliances</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="electronics" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">tv</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Electronics</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="animals" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">pets</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Animals &amp; Pets</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="beauty" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">spa</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Beauty &amp; Personal Care</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="leisure" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">sports_soccer</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Leisure &amp; Activities</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-dept="pedestrian" class="tablet-dept-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:border-forest-green transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm min-w-0">
+              <span class="w-10 h-10 rounded-md bg-light-surface-container-low text-forest-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">engineering</span></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Pedestrian</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+
+        <!-- Subcategory Drill-Down Grid (Hidden initially) -->
+        <div id="tablet-subcategory-panel" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex-col gap-gutter-md">
+          <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+            <h3 id="tablet-active-dept-title" data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green"></h3>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Choose a subcategory to search</span>
+          </div>
+          <div id="tablet-subcategory-grid" class="grid grid-cols-2 gap-gutter-sm"></div>
+        </div>
+      </section>
+
+      <!-- POPULAR SEARCHES SECTION -->
+      <section aria-labelledby="tablet-popular-heading" class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+        <h2 id="tablet-popular-heading" data-design-text-token="title-md" class="font-title text-title-md text-near-black">
+          Popular Searches
+        </h2>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" data-popular="Cars" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Cars</span>
+          </button>
+          <button type="button" data-popular="Houses for Rent" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Houses for Rent</span>
+          </button>
+          <button type="button" data-popular="Land for Sale" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Land for Sale</span>
+          </button>
+          <button type="button" data-popular="Smartphones" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Smartphones</span>
+          </button>
+          <button type="button" data-popular="Laptops" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Laptops</span>
+          </button>
+          <button type="button" data-popular="Plumbers" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Plumbers</span>
+          </button>
+          <button type="button" data-popular="Solar Installers" class="tablet-popular-chip inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">trending_up</span>
+            <span>Solar Installers</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- LOCATION SELECTION DIALOG (Hidden by default) -->
+    <div id="tablet-location-modal" class="hidden fixed inset-0 z-50 bg-near-black/50 items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="tablet-location-title">
+      <div class="w-full max-w-md bg-light-surface-container-lowest rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+          <h2 id="tablet-location-title" data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Select Location</h2>
+          <button id="close-tablet-location" type="button" aria-label="Close location selector" class="p-1 rounded-full text-light-on-surface-variant hover:text-near-black">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <label for="t-loc-country" class="font-label text-label-md text-near-black">Country</label>
+          <select id="t-loc-country" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2 font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+            <option value="Nigeria" selected>All Nigeria</option>
+          </select>
+
+          <label for="t-loc-state" class="font-label text-label-md text-near-black mt-gutter-xs">State</label>
+          <select id="t-loc-state" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2 font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+            <option value>All States</option>
+            <option value="Lagos">Lagos</option>
+            <option value="Abuja FCT">Abuja FCT</option>
+            <option value="Rivers">Rivers</option>
+            <option value="Oyo">Oyo</option>
+            <option value="Kano">Kano</option>
+          </select>
+
+          <label for="t-loc-city" class="font-label text-label-md text-near-black mt-gutter-xs">City / Area</label>
+          <select id="t-loc-city" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2 font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+            <option value>All Cities</option>
+            <option value="Ikeja">Ikeja</option>
+            <option value="Lekki">Lekki</option>
+            <option value="Victoria Island">Victoria Island</option>
+            <option value="Wuse">Wuse</option>
+            <option value="Port Harcourt">Port Harcourt</option>
+            <option value="Ibadan">Ibadan</option>
+          </select>
+        </div>
+
+        <button id="apply-tablet-location" type="button" class="w-full py-3 rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest">
+          Apply Location
+        </button>
+      </div>
+    </div>
+
+    <!-- TABLET QUICK NAVIGATION FOOTER -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-gutter-md">
+      <div class="max-w-4xl mx-auto px-gutter-lg flex items-center justify-between text-body-sm text-light-on-surface-variant">
+        <span>From Search to Sold — Your Global Marketplace</span>
+        <div class="flex items-center gap-gutter-lg font-label text-label-md text-near-black">
+          <a href="index.html" class="hover:text-forest-green">Home</a>
+          <a href="explore_marketplace.html" class="hover:text-forest-green">Explore</a>
+          <a href="vendor_registration.html" class="hover:text-forest-green">Sell</a>
+          <a href="customer_account.html" class="hover:text-forest-green">Profile</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Tablet Search, Location Selector, Department Drill-Down & Popular Shortcuts -->
+  <script>
+    (function () {
+      var departments = {
+        'real-estate': {
+          name: 'Real Estate',
+          subs: ['Houses for Sale', 'Houses for Rent', 'Land & Plots', 'Commercial Properties', 'Short-let Apartments', 'Property Management & Development']
+        },
+        'automobiles': {
+          name: 'Automobiles',
+          subs: ['Cars', 'Motorcycles', 'Trucks & Commercial Vehicles', 'Spare Parts', 'Accessories', 'Automotive Services']
+        },
+        'gadgets': {
+          name: 'Gadgets & Accessories',
+          subs: ['Mobile Phones', 'Laptops', 'Tablets', 'Smartwatches', 'Phone & Computer Accessories', 'Cameras']
+        },
+        'fashion': {
+          name: 'Fashion',
+          subs: ["Men's Fashion", "Women's Fashion", "Children's Fashion", 'Footwear', 'Bags', 'Watches & Accessories']
+        },
+        'artisans': {
+          name: 'Artisans & Services',
+          subs: ['Electricians', 'Plumbers', 'Carpenters', 'Mechanics', 'Painters', 'Tailors', 'Technicians', 'Cleaning Services', 'Other Skilled Professionals']
+        },
+        'furniture': {
+          name: 'Furniture & Appliances',
+          subs: ['Sofas & Chairs', 'Beds & Mattresses', 'Wardrobes', 'Refrigerators', 'Washing Machines', 'Kitchen Appliances', 'Home Furnishings']
+        },
+        'electronics': {
+          name: 'Electronics',
+          subs: ['Televisions', 'Speakers & Audio', 'Gaming Consoles', 'Home Entertainment', 'Electronic Equipment']
+        },
+        'animals': {
+          name: 'Animals & Pets',
+          subs: ['Permitted Pets', 'Livestock', 'Pet Accessories', 'Animal Feed', 'Pet Care Products']
+        },
+        'beauty': {
+          name: 'Beauty & Personal Care',
+          subs: ['Skincare', 'Cosmetics', 'Haircare', 'Fragrances', 'Grooming', 'Personal Care Accessories']
+        },
+        'leisure': {
+          name: 'Leisure & Activities',
+          subs: ['Events', 'Recreation', 'Entertainment', 'Travel Experiences', 'Outdoor Activities', 'Leisure Services']
+        },
+        'pedestrian': {
+          name: 'Pedestrian',
+          subs: ['Plumbers', 'Engineers', 'Solar Panel Installers', 'Solar Technicians', 'Other Practical and Skilled Tradespeople']
+        }
+      };
+
+      var gridView = document.getElementById('tablet-categories-grid');
+      var subPanel = document.getElementById('tablet-subcategory-panel');
+      var subGrid = document.getElementById('tablet-subcategory-grid');
+      var activeTitle = document.getElementById('tablet-active-dept-title');
+      var backBtn = document.getElementById('tablet-back-categories');
+      var feedbackBanner = document.getElementById('tablet-feedback-banner');
+      var feedbackText = document.getElementById('tablet-feedback-text');
+      var dismissFeedback = document.getElementById('tablet-dismiss-feedback');
+      var searchForm = document.getElementById('tablet-search-form');
+      var searchInput = document.getElementById('tablet-search-input');
+      var locLabel = document.getElementById('tablet-location-label');
+
+      var initialParams = new URLSearchParams(window.location.search);
+      if (initialParams.get('q')) searchInput.value = initialParams.get('q');
+      if (initialParams.get('location')) locLabel.textContent = initialParams.get('location');
+
+      function navigateToResults(query, department, subcategory) {
+        var params = new URLSearchParams();
+        if (query) params.set('q', query);
+        if (locLabel && locLabel.textContent.trim()) params.set('location', locLabel.textContent.trim());
+        if (department) params.set('department', department);
+        if (subcategory) params.set('subcategory', subcategory);
+        window.location.href = 'explore_marketplace.html?' + params.toString();
+      }
+
+      var backLink = document.getElementById('tablet-search-back');
+      if (backLink) {
+        backLink.addEventListener('click', function (event) {
+          if (window.history.length > 1) {
+            event.preventDefault();
+            window.history.back();
+          }
+        });
+      }
+
+      function showFeedback(message) {
+        feedbackText.textContent = message;
+        feedbackBanner.classList.remove('hidden');
+        feedbackBanner.classList.add('flex');
+      }
+
+      if (dismissFeedback) {
+        dismissFeedback.addEventListener('click', function () {
+          feedbackBanner.classList.add('hidden');
+          feedbackBanner.classList.remove('flex');
+        });
+      }
+
+      document.querySelectorAll('.tablet-dept-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var key = card.getAttribute('data-dept');
+          var dept = departments[key];
+          if (!dept) return;
+          activeTitle.textContent = dept.name;
+          subGrid.innerHTML = '';
+          dept.subs.forEach(function (subName) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'flex items-center justify-between px-gutter-md py-3 rounded-lg border border-light-outline-variant bg-light-surface-container-low hover:border-forest-green text-left font-body text-body-md text-near-black';
+            btn.innerHTML = '<span></span><span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>';
+            btn.querySelector('span:first-child').textContent = subName;
+            btn.addEventListener('click', function () {
+              navigateToResults(searchInput.value.trim(), dept.name, subName);
+            });
+            subGrid.appendChild(btn);
+          });
+          gridView.classList.add('hidden');
+          subPanel.classList.remove('hidden');
+          subPanel.classList.add('flex');
+          backBtn.classList.remove('hidden');
+          backBtn.classList.add('inline-flex');
+        });
+      });
+
+      if (backBtn) {
+        backBtn.addEventListener('click', function () {
+          subPanel.classList.add('hidden');
+          subPanel.classList.remove('flex');
+          gridView.classList.remove('hidden');
+          backBtn.classList.add('hidden');
+          backBtn.classList.remove('inline-flex');
+        });
+      }
+
+      if (searchForm) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = searchInput.value.trim();
+          navigateToResults(q);
+        });
+      }
+
+      document.querySelectorAll('.tablet-popular-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var term = chip.getAttribute('data-popular');
+          searchInput.value = term;
+          navigateToResults(term);
+        });
+      });
+
+      // Tablet Location Dialog
+      var openLoc = document.getElementById('open-tablet-location');
+      var closeLoc = document.getElementById('close-tablet-location');
+      var locModal = document.getElementById('tablet-location-modal');
+      var applyLoc = document.getElementById('apply-tablet-location');
+      var stateSel = document.getElementById('t-loc-state');
+      var citySel = document.getElementById('t-loc-city');
+
+      if (openLoc) {
+        openLoc.addEventListener('click', function () {
+          locModal.classList.remove('hidden');
+          locModal.classList.add('flex');
+        });
+      }
+      if (closeLoc) {
+        closeLoc.addEventListener('click', function () {
+          locModal.classList.add('hidden');
+          locModal.classList.remove('flex');
+        });
+      }
+      if (applyLoc) {
+        applyLoc.addEventListener('click', function () {
+          var parts = [];
+          if (citySel.value) parts.push(citySel.value);
+          if (stateSel.value) parts.push(stateSel.value);
+          parts.push('Nigeria');
+          locLabel.textContent = parts.join(', ');
+          locModal.classList.add('hidden');
+          locModal.classList.remove('flex');
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

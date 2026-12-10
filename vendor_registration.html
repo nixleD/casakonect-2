@@ -1,0 +1,770 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Become a Vendor — CasaKonect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SHARED GLOBAL NAVIGATION (Become a Vendor Active) -->
+    <header id="site-header" class="sticky top-0 z-50 bg-light-surface/95 backdrop-blur-md border-b border-light-outline-variant text-light-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <nav aria-label="Primary Navigation" class="flex items-center justify-between gap-gutter-md py-gutter-md">
+
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green rounded-full">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <!-- Center Links (Desktop) -->
+          <ul class="hidden lg:flex items-center gap-gutter-lg">
+            <li>
+              <a href="index.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Home</a>
+            </li>
+            <li>
+              <a href="explore_marketplace.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Explore Marketplace</a>
+            </li>
+            <li>
+              <a href="explore_marketplace.html#category-strip" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Categories</a>
+            </li>
+            <li>
+              <a href="#top" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-forest-green border-b-2 border-champagne-gold pb-1">Become a Vendor</a>
+            </li>
+          </ul>
+
+          <!-- Utility Actions -->
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <a href="login_registration.html" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full text-near-black hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+            </a>
+
+            <button id="cart-btn" type="button" aria-label="Shopping cart with 2 items" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-forest-green text-warm-white hover:bg-deep-forest transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">shopping_bag</span>
+              <span id="cart-count" data-design-text-token="label-md" class="absolute -top-1 -right-1 inline-flex items-center justify-center w-5 h-5 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-md tabular-nums">2</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. COMPACT INTRODUCTORY HERO + VENDOR JOURNEY -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-section-sm">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="inline-flex items-center self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+                Vendor Onboarding
+              </span>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-near-black text-balance">
+                Bring Your Business to a Bigger Marketplace.
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+                Create your own storefront, showcase your products, and connect with customers across CasaKonect.
+              </p>
+
+              <!-- Subtle 4-step Journey Explanation -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm pt-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">assignment</span>
+                  <span class="font-label text-label-md text-near-black">Register your business</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">storefront</span>
+                  <span class="font-label text-label-md text-near-black">Set up your storefront</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">inventory_2</span>
+                  <span class="font-label text-label-md text-near-black">Upload your products</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">local_shipping</span>
+                  <span class="font-label text-label-md text-near-black">Start receiving orders</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="overflow-hidden rounded-lg border border-light-outline-variant shadow-sm aspect-[4/3] bg-light-surface-container">
+                <img src="images/storefront.jpg" alt="Independent business owner preparing handcrafted products for CasaKonect storefront" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. MULTI-STEP VENDOR REGISTRATION FORM (Main Focus) -->
+      <section id="registration-form-section" class="py-section-sm bg-light-surface">
+        <div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin">
+
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm p-gutter-lg md:p-gutter-xl">
+
+            <!-- Progress Indicator -->
+            <div aria-label="Registration Progress" class="mb-gutter-xl">
+              <div class="flex items-center justify-between mb-gutter-sm">
+                <span id="step-counter-label" data-design-text-token="label-md" class="font-label text-label-md text-forest-green uppercase">Step 1 of 4</span>
+                <span id="step-title-label" class="font-body text-body-sm text-light-on-surface-variant">Business Information</span>
+              </div>
+
+              <div class="grid grid-cols-4 gap-gutter-sm">
+                <button type="button" data-step-jump="1" class="step-pill flex flex-col gap-gutter-xs text-left">
+                  <span class="h-1.5 w-full rounded-full bg-forest-green"></span>
+                  <span class="font-label text-label-md text-near-black hidden sm:block truncate">1. Business Info</span>
+                </button>
+                <button type="button" data-step-jump="2" class="step-pill flex flex-col gap-gutter-xs text-left">
+                  <span class="h-1.5 w-full rounded-full bg-light-surface-container-high"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant hidden sm:block truncate">2. Owner Account</span>
+                </button>
+                <button type="button" data-step-jump="3" class="step-pill flex flex-col gap-gutter-xs text-left">
+                  <span class="h-1.5 w-full rounded-full bg-light-surface-container-high"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant hidden sm:block truncate">3. Storefront Setup</span>
+                </button>
+                <button type="button" data-step-jump="4" class="step-pill flex flex-col gap-gutter-xs text-left">
+                  <span class="h-1.5 w-full rounded-full bg-light-surface-container-high"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant hidden sm:block truncate">4. Review &amp; Submit</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Validation Banner -->
+            <div id="form-error-banner" role="alert" class="hidden mb-gutter-lg rounded-md bg-error/10 border border-error/30 px-gutter-md py-gutter-sm text-body-sm text-error">
+              Please complete all required fields highlighted below before continuing.
+            </div>
+
+            <form id="vendor-registration-form" novalidate>
+
+              <!-- STEP 1: BUSINESS INFORMATION -->
+              <div id="step-1" class="form-step flex flex-col gap-gutter-lg">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Business Information</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tell us about your business or brand. Fields marked with * are required.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                  <div>
+                    <label for="biz-name" class="block font-label text-label-md text-near-black mb-gutter-xs">Business / Store Name *</label>
+                    <input id="biz-name" name="bizName" type="text" required placeholder="e.g. Nordic Sound Studio" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="biz-category" class="block font-label text-label-md text-near-black mb-gutter-xs">Business Category *</label>
+                    <select id="biz-category" name="bizCategory" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                      <option value>Select primary category</option>
+                      <option value="Electronics">Electronics</option>
+                      <option value="Fashion">Fashion</option>
+                      <option value="Home &amp; Furniture">Home &amp; Furniture</option>
+                      <option value="Beauty &amp; Personal Care">Beauty &amp; Personal Care</option>
+                      <option value="Food &amp; Groceries">Food &amp; Groceries</option>
+                      <option value="Vehicles">Vehicles</option>
+                      <option value="Real Estate">Real Estate</option>
+                      <option value="Sports &amp; Lifestyle">Sports &amp; Lifestyle</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+
+                  <div class="md:col-span-2">
+                    <label for="biz-desc" class="block font-label text-label-md text-near-black mb-gutter-xs">Business Description *</label>
+                    <textarea id="biz-desc" name="bizDesc" rows="3" required placeholder="Briefly describe what you make or sell..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green"></textarea>
+                  </div>
+
+                  <div>
+                    <label for="biz-email" class="block font-label text-label-md text-near-black mb-gutter-xs">Business Email Address *</label>
+                    <input id="biz-email" name="bizEmail" type="email" required placeholder="hello@yourstore.com" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="biz-phone" class="block font-label text-label-md text-near-black mb-gutter-xs">Business Phone Number *</label>
+                    <input id="biz-phone" name="bizPhone" type="tel" required placeholder="+45 33 14 28 90" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="biz-location" class="block font-label text-label-md text-near-black mb-gutter-xs">Business Location (City, Country) *</label>
+                    <input id="biz-location" name="bizLocation" type="text" required placeholder="e.g. Copenhagen, Denmark" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="biz-address" class="block font-label text-label-md text-near-black mb-gutter-xs">Business Street Address *</label>
+                    <input id="biz-address" name="bizAddress" type="text" required placeholder="e.g. Bredgade 42, 1260 København" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+                </div>
+
+                <div class="flex justify-end pt-gutter-md border-t border-light-outline-variant">
+                  <button type="button" data-next="2" class="next-step-btn inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span>Continue to Owner Account</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 2: OWNER INFORMATION -->
+              <div id="step-2" class="form-step hidden flex flex-col gap-gutter-lg">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Owner Information</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">This information is used to create and secure your CasaKonect vendor account.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                  <div class="md:col-span-2">
+                    <label for="owner-name" class="block font-label text-label-md text-near-black mb-gutter-xs">Owner&#39;s Full Name *</label>
+                    <input id="owner-name" name="ownerName" type="text" required placeholder="e.g. Henrik Lindqvist" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="owner-email" class="block font-label text-label-md text-near-black mb-gutter-xs">Account Email Address *</label>
+                    <input id="owner-email" name="ownerEmail" type="email" required placeholder="owner@yourstore.com" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="owner-phone" class="block font-label text-label-md text-near-black mb-gutter-xs">Phone Number *</label>
+                    <input id="owner-phone" name="ownerPhone" type="tel" required placeholder="+45 20 84 11 05" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="owner-pass" class="block font-label text-label-md text-near-black mb-gutter-xs">Password *</label>
+                    <input id="owner-pass" name="ownerPass" type="password" required minlength="8" placeholder="Minimum 8 characters" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div>
+                    <label for="owner-pass-confirm" class="block font-label text-label-md text-near-black mb-gutter-xs">Confirm Password *</label>
+                    <input id="owner-pass-confirm" name="ownerPassConfirm" type="password" required minlength="8" placeholder="Re-enter password" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                    <p id="password-match-error" class="hidden text-body-sm text-error mt-gutter-xs">Passwords do not match.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                  <button type="button" data-prev="1" class="prev-step-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full border border-light-outline-variant text-near-black font-label text-label-lg hover:border-forest-green transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span>Back</span>
+                  </button>
+                  <button type="button" data-next="3" class="next-step-btn inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span>Continue to Storefront Setup</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 3: STOREFRONT SETUP -->
+              <div id="step-3" class="form-step hidden flex flex-col gap-gutter-lg">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Storefront Setup</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Personalise how your independent storefront appears to CasaKonect shoppers.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <!-- Upload Store Logo -->
+                  <div class="flex flex-col gap-gutter-sm p-gutter-md rounded-lg border border-dashed border-light-outline bg-light-surface-container-low">
+                    <div class="flex items-center gap-gutter-md">
+                      <img id="logo-preview" src="images/storefront.jpg" alt="Store logo preview" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0">
+                      <div>
+                        <label for="store-logo-input" class="font-label text-label-md text-near-black block">Upload Store Logo</label>
+                        <p class="text-body-sm text-light-on-surface-variant">PNG, JPG, or SVG • Square 400×400px recommended</p>
+                      </div>
+                    </div>
+                    <input id="store-logo-input" type="file" accept="image/png,image/jpeg,image/svg+xml" class="text-body-sm text-light-on-surface-variant file:mr-gutter-sm file:px-gutter-md file:py-gutter-xs file:rounded-full file:border-0 file:bg-forest-green file:text-warm-white file:font-label file:text-label-md hover:file:bg-deep-forest">
+                  </div>
+
+                  <!-- Upload Store Cover Image -->
+                  <div class="flex flex-col gap-gutter-sm p-gutter-md rounded-lg border border-dashed border-light-outline bg-light-surface-container-low">
+                    <div class="flex items-center gap-gutter-md">
+                      <img id="cover-preview" src="images/storefront.jpg" alt="Store cover banner preview" class="w-24 h-16 rounded-md object-cover border border-light-outline-variant shrink-0">
+                      <div>
+                        <label for="store-cover-input" class="font-label text-label-md text-near-black block">Upload Store Cover Image</label>
+                        <p class="text-body-sm text-light-on-surface-variant">JPG or PNG • Wide 16:9 ratio (1600×900px)</p>
+                      </div>
+                    </div>
+                    <input id="store-cover-input" type="file" accept="image/png,image/jpeg" class="text-body-sm text-light-on-surface-variant file:mr-gutter-sm file:px-gutter-md file:py-gutter-xs file:rounded-full file:border-0 file:bg-forest-green file:text-warm-white file:font-label file:text-label-md hover:file:bg-deep-forest">
+                  </div>
+
+                  <div class="md:col-span-2">
+                    <label for="store-display-name" class="block font-label text-label-md text-near-black mb-gutter-xs">Store Display Name *</label>
+                    <input id="store-display-name" name="storeDisplayName" type="text" required placeholder="e.g. Nordic Sound" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="md:col-span-2">
+                    <label for="store-intro" class="block font-label text-label-md text-near-black mb-gutter-xs">Short Store Introduction *</label>
+                    <textarea id="store-intro" name="storeIntro" rows="3" required placeholder="Welcome shoppers with a concise overview of your craft, story, and catalogue..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-body-md text-near-black focus:border-forest-green focus:ring-forest-green"></textarea>
+                  </div>
+                </div>
+
+                <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                  <button type="button" data-prev="2" class="prev-step-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full border border-light-outline-variant text-near-black font-label text-label-lg hover:border-forest-green transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span>Back</span>
+                  </button>
+                  <button type="button" data-next="4" class="next-step-btn inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span>Review Application</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 4: REVIEW AND SUBMIT -->
+              <div id="step-4" class="form-step hidden flex flex-col gap-gutter-lg">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Review &amp; Submit</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Confirm your business, account, and storefront details before submitting.</p>
+                </div>
+
+                <!-- Summary Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md bg-light-surface-container-low rounded-lg p-gutter-lg border border-light-outline-variant text-body-sm">
+                  <div>
+                    <span class="font-label text-label-md text-light-on-surface-variant block">Business Name</span>
+                    <span id="review-biz-name" class="font-title text-title-md text-near-black">—</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-md text-light-on-surface-variant block">Category</span>
+                    <span id="review-biz-cat" class="font-title text-title-md text-near-black">—</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-md text-light-on-surface-variant block">Business Email &amp; Location</span>
+                    <span id="review-biz-contact" class="text-near-black">—</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-md text-light-on-surface-variant block">Account Owner</span>
+                    <span id="review-owner" class="text-near-black">—</span>
+                  </div>
+                  <div class="md:col-span-2">
+                    <span class="font-label text-label-md text-light-on-surface-variant block">Storefront Display Name &amp; Intro</span>
+                    <span id="review-store" class="text-near-black">—</span>
+                  </div>
+                </div>
+
+                <!-- Policy Agreements -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label class="flex items-start gap-gutter-sm cursor-pointer">
+                    <input id="agree-terms" type="checkbox" required class="mt-1 rounded border-light-outline text-forest-green focus:ring-forest-green">
+                    <span class="text-body-sm text-near-black">I agree to CasaKonect’s <a href="#footer" class="text-forest-green underline hover:text-deep-forest">Terms and Conditions</a>. *</span>
+                  </label>
+                  <label class="flex items-start gap-gutter-sm cursor-pointer">
+                    <input id="agree-policy" type="checkbox" required class="mt-1 rounded border-light-outline text-forest-green focus:ring-forest-green">
+                    <span class="text-body-sm text-near-black">I agree to the <a href="#trust-support" class="text-forest-green underline hover:text-deep-forest">CasaKonect Vendor Policy</a> and Seller Guidelines. *</span>
+                  </label>
+                </div>
+
+                <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                  <button type="button" data-prev="3" class="prev-step-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full border border-light-outline-variant text-near-black font-label text-label-lg hover:border-forest-green transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span>Back</span>
+                  </button>
+                  <button type="submit" class="inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-md rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-lg">Submit Registration</span>
+                  </button>
+                </div>
+              </div>
+
+            </form>
+
+            <!-- SUBMISSION SUCCESS STATE -->
+            <div id="registration-success" class="hidden py-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-primary-container text-forest-green">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">verified</span>
+              </span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Application Received</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-lg text-pretty">
+                Thank you for applying to sell on CasaKonect. Your vendor registration has been received, and our onboarding team will follow up via email with any required verification steps within 2 business days.
+              </p>
+              <a href="explore_marketplace.html" class="inline-flex items-center gap-gutter-xs px-gutter-xl py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                <span>Explore Marketplace</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. VENDOR BENEFITS SECTION (4 Highlights) -->
+      <section class="py-section-sm bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="mb-gutter-xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Why Sell on CasaKonect</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Everything independent businesses need to build a lasting presence.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-forest-green" aria-hidden="true">storefront</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black">Your Own Storefront</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Build a dedicated online presence for your business.</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-forest-green" aria-hidden="true">public</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black">Reach More Customers</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Make your products discoverable to a wider audience.</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-forest-green" aria-hidden="true">inventory_2</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black">Manage Your Products</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Upload, organise, and manage your product catalogue.</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-forest-green" aria-hidden="true">receipt_long</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black">Manage Your Orders</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Keep track of customer purchases and fulfilment.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TRUST AND SUPPORT SECTION -->
+      <section id="trust-support" class="py-section-sm bg-light-surface border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg md:p-gutter-xl border border-light-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Transparent Onboarding &amp; Dedicated Vendor Support</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                We review every application carefully to keep CasaKonect trustworthy for buyers and sellers alike. Once approved, you receive dedicated vendor account access, clear seller guidelines, and direct onboarding assistance.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+              <a href="#footer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full border border-forest-green text-forest-green font-label text-label-lg hover:bg-forest-green hover:text-warm-white transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+                <span>Contact Vendor Support</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ESTABLISHED CASAKONECT FOOTER -->
+    <footer id="footer" class="bg-near-black text-warm-white py-section-sm border-t border-warm-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 gap-gutter-xl pb-section-sm border-b border-warm-white/15">
+
+          <!-- Brand Column -->
+          <div class="flex flex-col gap-gutter-md">
+            <a href="index.html" class="flex items-center gap-gutter-sm">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-white/80 max-w-sm">
+              Your Global Marketplace. Connecting independent vendors, artisans, and established businesses with buyers worldwide.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="#footer" aria-label="CasaKonect on Instagram" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Instagram</a>
+              <a href="#footer" aria-label="CasaKonect on LinkedIn" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">LinkedIn</a>
+              <a href="#footer" aria-label="CasaKonect on X" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">X</a>
+              <a href="#footer" aria-label="CasaKonect on Facebook" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Facebook</a>
+              <a href="#footer" aria-label="CasaKonect on TikTok" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">TikTok</a>
+            </div>
+          </div>
+
+          <!-- Marketplace Navigation -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Marketplace</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="index.html" class="hover:text-warm-white transition-colors duration-state-change">About CasaKonect</a></li>
+              <li><a href="explore_marketplace.html" class="hover:text-warm-white transition-colors duration-state-change">Explore Marketplace</a></li>
+              <li><a href="explore_marketplace.html#category-strip" class="hover:text-warm-white transition-colors duration-state-change">Categories</a></li>
+            </ul>
+          </div>
+
+          <!-- Vendor Registration -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Vendors</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="#top" class="hover:text-warm-white transition-colors duration-state-change">Vendor Registration</a></li>
+              <li><a href="vendor_storefront.html" class="hover:text-warm-white transition-colors duration-state-change">Example Storefront</a></li>
+              <li><a href="#trust-support" class="hover:text-warm-white transition-colors duration-state-change">Seller Guidelines</a></li>
+            </ul>
+          </div>
+
+          <!-- Support & Legal -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Support</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="#trust-support" class="hover:text-warm-white transition-colors duration-state-change">Customer Support</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Terms and Conditions</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-sm text-warm-white/70">
+          <span>&copy; 2025-2027 CasaKonect Global Marketplace. All rights reserved.</span>
+          <span>Operated worldwide • Multi-vendor commerce platform</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Multi-step Form Validation, Progress, Image Previews & Review Summary -->
+  <script>
+    (function () {
+      var currentStep = 1;
+      var stepTitles = {
+        1: 'Business Information',
+        2: 'Owner Information',
+        3: 'Storefront Setup',
+        4: 'Review & Submit'
+      };
+      var form = document.getElementById('vendor-registration-form');
+      var successBox = document.getElementById('registration-success');
+      var errorBanner = document.getElementById('form-error-banner');
+      var counterLabel = document.getElementById('step-counter-label');
+      var titleLabel = document.getElementById('step-title-label');
+      var pills = Array.prototype.slice.call(document.querySelectorAll('.step-pill'));
+
+      function showStep(stepNum) {
+        currentStep = stepNum;
+        for (var i = 1; i <= 4; i++) {
+          var el = document.getElementById('step-' + i);
+          if (el) el.classList.toggle('hidden', i !== stepNum);
+        }
+        if (counterLabel) counterLabel.textContent = 'Step ' + stepNum + ' of 4';
+        if (titleLabel) titleLabel.textContent = stepTitles[stepNum] || '';
+        pills.forEach(function (pill, idx) {
+          var bar = pill.querySelector('span:first-child');
+          var lbl = pill.querySelector('span:last-child');
+          var active = idx + 1 <= stepNum;
+          if (bar) {
+            bar.classList.toggle('bg-forest-green', active);
+            bar.classList.toggle('bg-light-surface-container-high', !active);
+          }
+          if (lbl) {
+            lbl.classList.toggle('text-near-black', idx + 1 === stepNum);
+            lbl.classList.toggle('text-light-on-surface-variant', idx + 1 !== stepNum);
+          }
+        });
+        if (errorBanner) errorBanner.classList.add('hidden');
+        if (stepNum === 4) populateReview();
+      }
+
+      function validateStep(stepNum) {
+        var stepEl = document.getElementById('step-' + stepNum);
+        if (!stepEl) return true;
+        var inputs = Array.prototype.slice.call(stepEl.querySelectorAll('input[required], select[required], textarea[required]'));
+        var valid = true;
+        inputs.forEach(function (inp) {
+          var ok = inp.type === 'checkbox' ? inp.checked : inp.value.trim() !== '' && inp.checkValidity();
+          inp.classList.toggle('border-error', !ok);
+          if (!ok) valid = false;
+        });
+        if (stepNum === 2) {
+          var p1 = document.getElementById('owner-pass');
+          var p2 = document.getElementById('owner-pass-confirm');
+          var matchErr = document.getElementById('password-match-error');
+          if (p1 && p2 && p1.value !== p2.value) {
+            valid = false;
+            p2.classList.add('border-error');
+            if (matchErr) matchErr.classList.remove('hidden');
+          } else if (matchErr) {
+            matchErr.classList.add('hidden');
+          }
+        }
+        if (errorBanner) errorBanner.classList.toggle('hidden', valid);
+        return valid;
+      }
+
+      function populateReview() {
+        var val = function (id) {
+          var el = document.getElementById(id);
+          return el && el.value.trim() ? el.value.trim() : 'Not provided';
+        };
+        document.getElementById('review-biz-name').textContent = val('biz-name');
+        document.getElementById('review-biz-cat').textContent = val('biz-category');
+        document.getElementById('review-biz-contact').textContent = val('biz-email') + ' • ' + val('biz-location');
+        document.getElementById('review-owner').textContent = val('owner-name') + ' (' + val('owner-email') + ')';
+        document.getElementById('review-store').textContent = val('store-display-name') + ' — ' + val('store-intro');
+      }
+
+      Array.prototype.slice.call(document.querySelectorAll('.next-step-btn')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var next = parseInt(btn.getAttribute('data-next') || '2', 10);
+          if (validateStep(currentStep)) showStep(next);
+        });
+      });
+
+      Array.prototype.slice.call(document.querySelectorAll('.prev-step-btn')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var prev = parseInt(btn.getAttribute('data-prev') || '1', 10);
+          showStep(prev);
+        });
+      });
+
+      function bindPreview(inputId, imgId) {
+        var inp = document.getElementById(inputId);
+        var img = document.getElementById(imgId);
+        if (inp && img) {
+          inp.addEventListener('change', function () {
+            if (inp.files && inp.files[0]) {
+              var reader = new FileReader();
+              reader.onload = function (e) {
+                if (e.target && e.target.result) img.src = e.target.result;
+              };
+              reader.readAsDataURL(inp.files[0]);
+            }
+          });
+        }
+      }
+      bindPreview('store-logo-input', 'logo-preview');
+      bindPreview('store-cover-input', 'cover-preview');
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (!validateStep(4)) return;
+          form.classList.add('hidden');
+          if (successBox) successBox.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+  <script src="app.js"></script>
+</body></html>

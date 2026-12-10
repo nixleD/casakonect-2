@@ -1,0 +1,595 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation — CasaKonect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SIMPLIFIED CONFIRMATION HEADER -->
+    <header id="site-header" class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant text-light-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <nav aria-label="Order Confirmation Navigation" class="flex items-center justify-between gap-gutter-md py-gutter-md">
+
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green rounded-full">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <!-- Simplified Utility Actions -->
+          <div class="flex items-center gap-gutter-sm sm:gap-gutter-md shrink-0">
+            <a href="#support-section" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full text-near-black hover:text-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">help</span>
+              <span data-design-text-token="label-lg" class="hidden sm:inline">Customer Support</span>
+              <span class="sm:hidden">Support</span>
+            </a>
+
+            <a href="customer_account.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-near-black hover:border-forest-green hover:text-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              <span data-design-text-token="label-lg">My Account</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 bg-light-surface">
+
+      <!-- 1. ORDER SUCCESS SECTION -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+
+            <div class="flex flex-col sm:flex-row items-start gap-gutter-md max-w-2xl">
+              <span class="w-14 h-14 rounded-full bg-forest-green text-warm-white flex items-center justify-center shrink-0 ring-4 ring-light-primary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">
+                  Thank You! Your Order Has Been Placed.
+                </h1>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Your purchase was successful. We&#39;re getting everything ready, and your vendors will begin processing your order.
+                </p>
+
+                <!-- Recommended Primary Actions -->
+                <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
+                  <a href="my_orders.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span>Track My Order</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+                  </a>
+                  <a href="explore_marketplace.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full border border-forest-green text-forest-green font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span>Continue Shopping</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Order Reference & Status Card -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm min-w-0 lg:w-80 shrink-0">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Order Reference</span>
+                <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Paid</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span id="order-ref-code" data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black tabular-nums">CK-2026-00125</span>
+                <button id="copy-ref-btn" type="button" aria-label="Copy order reference" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-near-black font-label text-label-sm hover:border-forest-green">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                  <span id="copy-ref-label">Copy</span>
+                </button>
+              </div>
+              <div class="pt-gutter-xs border-t border-light-outline-variant flex flex-col gap-0.5">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Placed on Dec 08, 2026 at 11:42 AM</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Confirmation sent to elena.navarro@casamail.com</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. WHAT'S NEXT? (4-STAGE PROGRESS TIMELINE) -->
+      <section class="py-gutter-xl border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">What&#39;s Next?</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Here is how your purchase moves from confirmation to your doorstep.</p>
+          </div>
+
+          <ol class="grid grid-cols-1 md:grid-cols-4 gap-gutter-md">
+            <!-- Stage 1: Completed -->
+            <li class="bg-light-surface-container-lowest border-2 border-forest-green rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-8 h-8 rounded-full bg-forest-green text-warm-white flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+                </span>
+                <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Completed</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black mt-gutter-xs">Order Confirmed</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Your payment is verified and your order has been shared with each vendor.</p>
+            </li>
+
+            <!-- Stage 2 -->
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-md tabular-nums shrink-0">2</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Next</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black mt-gutter-xs">Vendor Processing</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Each vendor prepares and packages their items for dispatch.</p>
+            </li>
+
+            <!-- Stage 3 -->
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-md tabular-nums shrink-0">3</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black mt-gutter-xs">On Its Way</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tracking details appear in My Orders as soon as each parcel ships.</p>
+            </li>
+
+            <!-- Stage 4 -->
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-md tabular-nums shrink-0">4</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black mt-gutter-xs">Delivered</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Your packages arrive at your delivery address, covered by Buyer Protection.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 3. MULTI-VENDOR FULFILMENT + ORDER SUMMARY / DELIVERY / PAYMENT -->
+      <section class="py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- LEFT COLUMN: MULTI-VENDOR FULFILMENT GROUPS -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Multi-Vendor Fulfilment</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Your order includes items from 2 independent vendors. Each vendor processes and ships their products separately, so packages may arrive at different times.
+              </p>
+            </div>
+
+            <!-- VENDOR GROUP 1: TechHub Electronics -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="images/technology.jpg" alt="TechHub Electronics" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">TechHub Electronics</h3>
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Fulfilment: Order Confirmed</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                      Express Tracked Courier • Estimated Delivery: Dec 11 – Dec 13, 2026
+                    </p>
+                  </div>
+                </div>
+                <a href="vendor_storefront.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-forest-green hover:underline shrink-0">
+                  <span>Visit Storefront</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+
+              <div class="divide-y divide-light-outline-variant">
+                <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="images/headphones.jpg" alt="Studio Acoustic Headphones" class="w-16 h-16 rounded-md object-cover bg-light-surface-container-low shrink-0">
+                    <div>
+                      <a href="product_details.html" class="font-title text-title-md text-near-black hover:text-forest-green">Studio Acoustic Headphones</a>
+                      <p class="font-body text-body-sm text-light-on-surface-variant">Qty: <span class="tabular-nums">1</span> • Unit Price: <span class="tabular-nums">₦473,620.00</span></p>
+                    </div>
+                  </div>
+                  <span class="font-title text-title-md text-near-black tabular-nums">₦473,620.00</span>
+                </div>
+
+                <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="images/fashion.jpg" alt="Minimalist Field Watch" class="w-16 h-16 rounded-md object-cover bg-light-surface-container-low shrink-0">
+                    <div>
+                      <a href="product_details.html" class="font-title text-title-md text-near-black hover:text-forest-green">Minimalist Field Watch</a>
+                      <p class="font-body text-body-sm text-light-on-surface-variant">Qty: <span class="tabular-nums">1</span> • Unit Price: <span class="tabular-nums">₦571,130.00</span></p>
+                    </div>
+                  </div>
+                  <span class="font-title text-title-md text-near-black tabular-nums">₦571,130.00</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Vendor Subtotal (2 items)</span>
+                <span class="font-title text-title-md text-forest-green tabular-nums">₦1,044,750.00</span>
+              </div>
+            </article>
+
+            <!-- VENDOR GROUP 2: Urban Fashion -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="images/fashion.jpg" alt="Urban Fashion" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Urban Fashion</h3>
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Fulfilment: Order Confirmed</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                      Standard Insured Delivery • Estimated Delivery: Dec 13 – Dec 16, 2026
+                    </p>
+                  </div>
+                </div>
+                <a href="vendor_storefront.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-forest-green hover:underline shrink-0">
+                  <span>Visit Storefront</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+
+              <div class="divide-y divide-light-outline-variant">
+                <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="images/fashion.jpg" alt="Structured Leather Tote" class="w-16 h-16 rounded-md object-cover bg-light-surface-container-low shrink-0">
+                    <div>
+                      <a href="product_details.html" class="font-title text-title-md text-near-black hover:text-forest-green">Structured Leather Tote</a>
+                      <p class="font-body text-body-sm text-light-on-surface-variant">Qty: <span class="tabular-nums">1</span> • Unit Price: <span class="tabular-nums">₦397,005.00</span></p>
+                    </div>
+                  </div>
+                  <span class="font-title text-title-md text-near-black tabular-nums">₦397,005.00</span>
+                </div>
+
+                <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="images/fashion.jpg" alt="Low-Top Court Sneakers" class="w-16 h-16 rounded-md object-cover bg-light-surface-container-low shrink-0">
+                    <div>
+                      <a href="product_details.html" class="font-title text-title-md text-near-black hover:text-forest-green">Low-Top Court Sneakers</a>
+                      <p class="font-body text-body-sm text-light-on-surface-variant">Qty: <span class="tabular-nums">1</span> • Unit Price: <span class="tabular-nums">₦222,880.00</span></p>
+                    </div>
+                  </div>
+                  <span class="font-title text-title-md text-near-black tabular-nums">₦222,880.00</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Vendor Subtotal (2 items)</span>
+                <span class="font-title text-title-md text-forest-green tabular-nums">₦619,885.00</span>
+              </div>
+            </article>
+
+            <!-- REASSURANCE & SUPPORT SECTION -->
+            <div id="support-section" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-gutter-md max-w-xl">
+                <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black">We&#39;re Here Every Step of the Way</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Live order updates are always available in your account while each vendor prepares your items. Need help with anything? Our support team is ready to assist.
+                  </p>
+                </div>
+              </div>
+              <a href="customer_account.html" class="px-gutter-md py-gutter-xs rounded-full border border-forest-green text-forest-green font-label text-label-md hover:bg-light-primary-container shrink-0 text-center">
+                View My Account
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: ORDER SUMMARY, DELIVERY & PAYMENT INFO -->
+          <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+
+            <!-- Order Summary Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black pb-gutter-sm border-b border-light-outline-variant">Order Summary</h2>
+
+              <dl class="flex flex-col gap-gutter-sm text-body-sm">
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Order Reference</dt>
+                  <dd class="font-label text-near-black tabular-nums">CK-2026-00125</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Order Date</dt>
+                  <dd class="text-near-black tabular-nums">Dec 08, 2026</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Payment Method</dt>
+                  <dd class="text-near-black">Visa ending in 4821</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Payment Status</dt>
+                  <dd class="font-label text-forest-green">Paid</dd>
+                </div>
+              </dl>
+
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-sm text-body-md">
+                <div class="flex items-center justify-between">
+                  <span class="text-light-on-surface-variant">Subtotal (4 items)</span>
+                  <span class="text-near-black tabular-nums">₦1,664,635.00</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-light-on-surface-variant">Delivery Fees</span>
+                  <span class="text-near-black tabular-nums">₦39,004.00</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-light-on-surface-variant">Promo Discount (CASA5)</span>
+                  <span class="text-forest-green tabular-nums">-₦83,580.00</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-near-black">Final Amount Paid</span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-forest-green tabular-nums">₦1,620,059.00</span>
+              </div>
+
+              <!-- Secondary Actions -->
+              <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+                <button id="download-receipt-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt</span>
+                  <span id="download-receipt-label">Download Receipt</span>
+                </button>
+                <a href="#support-section" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full text-forest-green font-label text-label-md hover:underline">
+                  <span>Contact Customer Support</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Delivery Information Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs pb-gutter-xs border-b border-light-outline-variant">
+                <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">location_on</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Delivery Information</h2>
+              </div>
+              <div class="flex flex-col gap-gutter-xs text-body-sm">
+                <p class="font-title text-title-md text-near-black">Elena Navarro</p>
+                <p class="text-light-on-surface-variant">412 South Congress Ave, Apt 4B</p>
+                <p class="text-light-on-surface-variant">Austin, TX 78704, United States</p>
+                <p class="text-light-on-surface-variant tabular-nums">+1 (512) 555-0194</p>
+                <p class="pt-gutter-xs text-near-black"><span class="font-label">Instructions:</span> Leave with building concierge if unavailable.</p>
+              </div>
+            </div>
+
+            <!-- Payment Information Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs pb-gutter-xs border-b border-light-outline-variant">
+                <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">lock</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Payment Information</h2>
+              </div>
+              <dl class="flex flex-col gap-gutter-xs text-body-sm">
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Method</dt>
+                  <dd class="text-near-black">Visa ending in 4821</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Transaction Ref</dt>
+                  <dd class="text-near-black tabular-nums">TXN-CK-8841209</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Status</dt>
+                  <dd class="font-label text-forest-green">Paid</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="text-light-on-surface-variant">Amount Paid</dt>
+                  <dd class="font-title text-title-md text-near-black tabular-nums">₦1,620,059.00</dd>
+                </div>
+              </dl>
+            </div>
+
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SIMPLIFIED CONFIRMATION FOOTER -->
+    <footer id="footer" class="bg-near-black text-warm-white py-section-sm border-t border-warm-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg pb-gutter-lg border-b border-warm-white/15">
+          <a href="index.html" class="flex items-center gap-gutter-sm">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <ul class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm text-body-sm text-warm-white/80">
+            <li><a href="#support-section" class="hover:text-warm-white transition-colors duration-state-change">Customer Support</a></li>
+            <li><a href="#support-section" class="hover:text-warm-white transition-colors duration-state-change">Help Centre</a></li>
+            <li><a href="my_orders.html" class="hover:text-warm-white transition-colors duration-state-change">Delivery Information</a></li>
+            <li><a href="#support-section" class="hover:text-warm-white transition-colors duration-state-change">Returns and Refunds</a></li>
+            <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Terms and Conditions</a></li>
+            <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-sm text-warm-white/70">
+          <span>&copy; 2025-2027 CasaKonect Global Marketplace. All rights reserved.</span>
+          <div class="flex items-center gap-gutter-md">
+            <a href="#footer" aria-label="CasaKonect on Instagram" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md">Instagram</a>
+            <a href="#footer" aria-label="CasaKonect on LinkedIn" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md">LinkedIn</a>
+            <a href="#footer" aria-label="CasaKonect on X" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md">X</a>
+            <a href="#footer" aria-label="CasaKonect on Facebook" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md">Facebook</a>
+            <a href="#footer" aria-label="CasaKonect on TikTok" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md">TikTok</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Copy Order Reference & Receipt Feedback -->
+  <script>
+    (function () {
+      var copyBtn = document.getElementById('copy-ref-btn');
+      var copyLabel = document.getElementById('copy-ref-label');
+      var orderRef = document.getElementById('order-ref-code');
+
+      if (copyBtn && orderRef) {
+        copyBtn.addEventListener('click', function () {
+          var text = orderRef.textContent.trim();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(function () {});
+          }
+          copyLabel.textContent = 'Copied';
+          setTimeout(function () {
+            copyLabel.textContent = 'Copy';
+          }, 2000);
+        });
+      }
+
+      var receiptBtn = document.getElementById('download-receipt-btn');
+      var receiptLabel = document.getElementById('download-receipt-label');
+      if (receiptBtn && receiptLabel) {
+        receiptBtn.addEventListener('click', function () {
+          receiptLabel.textContent = 'Receipt Ready (CK-2026-00125)';
+          setTimeout(function () {
+            receiptLabel.textContent = 'Download Receipt';
+          }, 2500);
+        });
+      }
+    })();
+  </script>
+
+
+
+  <script src="app.js"></script>
+</body></html>

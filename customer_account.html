@@ -1,0 +1,1540 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Account — CasaKonect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SHARED GLOBAL NAVIGATION (Account Active with Signed-In Customer Profile) -->
+    <header id="site-header" class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant text-light-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <nav aria-label="Primary Navigation" class="flex items-center justify-between gap-gutter-md py-gutter-md">
+
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green rounded-full">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <!-- Center Links (Desktop) -->
+          <ul class="hidden lg:flex items-center gap-gutter-lg">
+            <li>
+              <a href="index.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Home</a>
+            </li>
+            <li>
+              <a href="explore_marketplace.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Explore Marketplace</a>
+            </li>
+            <li>
+              <a href="explore_marketplace.html#category-strip" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Categories</a>
+            </li>
+            <li>
+              <a href="vendor_registration.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Become a Vendor</a>
+            </li>
+          </ul>
+
+          <!-- Utility Actions (Account Active) -->
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <a href="#top" aria-current="page" class="inline-flex items-center gap-gutter-xs pl-gutter-xs pr-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white ring-2 ring-champagne-gold transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-md">EN</span>
+              <span data-design-text-token="label-lg" class="hidden sm:inline font-label text-label-lg">Elena Navarro</span>
+            </a>
+
+            <a href="shopping_cart.html" aria-label="Shopping cart" class="relative inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant text-near-black hover:border-forest-green hover:text-forest-green transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              <span class="hidden sm:inline font-label text-label-lg">Cart</span>
+              <span id="header-cart-count" data-design-text-token="label-md" class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-forest-green text-warm-white font-label text-label-md tabular-nums">4</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl">
+
+        <!-- MOBILE COLLAPSIBLE ACCOUNT NAVIGATION -->
+        <div class="lg:hidden mb-gutter-lg">
+          <button id="mobile-account-toggle" type="button" aria-expanded="false" aria-controls="mobile-account-menu" class="w-full flex items-center justify-between px-gutter-md py-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-near-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-forest-green text-warm-white font-label text-label-md">EN</span>
+              <span class="flex flex-col items-start text-left">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Account Menu</span>
+                <span id="mobile-active-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Account Overview</span>
+              </span>
+            </span>
+            <span id="mobile-toggle-icon" class="material-symbols-outlined text-title-lg text-near-black transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+          </button>
+
+          <nav id="mobile-account-menu" aria-label="Mobile Account Navigation" class="hidden mt-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-sm">
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><button type="button" data-section-target="overview" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg bg-forest-green text-warm-white"><span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span><span>Account Overview</span></button></li>
+              <li><button type="button" data-section-target="personal" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span><span>Personal Information</span></button></li>
+              <li><button type="button" data-section-target="orders" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md" aria-hidden="true">package_2</span><span>My Orders</span></button></li>
+              <li><button type="button" data-section-target="addresses" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span><span>Saved Addresses</span></button></li>
+              <li><button type="button" data-section-target="wishlist" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span><span>Wishlist</span></button></li>
+              <li><button type="button" data-section-target="notifications" class="account-nav-btn w-full flex items-center justify-between px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low"><span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span><span>Notifications</span></span><span class="unread-badge inline-flex items-center justify-center px-gutter-xs py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">3</span></button></li>
+              <li><button type="button" data-section-target="security" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md" aria-hidden="true">shield</span><span>Security &amp; Password</span></button></li>
+              <li class="pt-gutter-xs border-t border-light-outline-variant"><a href="login_registration.html" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-error hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span><span>Logout</span></a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- DESKTOP TWO-COLUMN ACCOUNT SHELL -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- LEFT ACCOUNT SIDEBAR (Desktop) -->
+          <aside aria-label="Account Sidebar" class="hidden lg:flex lg:col-span-3 flex-col gap-gutter-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg sticky top-24">
+
+            <!-- Signed-in Customer Profile Card -->
+            <div class="flex items-center gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+              <div class="w-12 h-12 rounded-full bg-forest-green text-warm-white flex items-center justify-center font-title text-title-md shrink-0 ring-2 ring-champagne-gold">
+                EN
+              </div>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-near-black truncate">Elena Navarro</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant truncate">elena.navarro@casamail.com</p>
+              </div>
+            </div>
+
+            <!-- Sidebar Navigation Links -->
+            <nav aria-label="Account Sections">
+              <ul class="flex flex-col gap-gutter-xs">
+                <li>
+                  <button type="button" data-section-target="overview" aria-current="page" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg bg-forest-green text-warm-white transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+                    <span data-design-text-token="label-lg">Account Overview</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-section-target="personal" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+                    <span data-design-text-token="label-lg">Personal Information</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-section-target="orders" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">package_2</span>
+                    <span data-design-text-token="label-lg">My Orders</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-section-target="addresses" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="label-lg">Saved Addresses</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-section-target="wishlist" class="account-nav-btn w-full flex items-center justify-between px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                      <span data-design-text-token="label-lg">Wishlist</span>
+                    </span>
+                    <span id="sidebar-wishlist-count" data-design-text-token="label-sm" class="inline-flex items-center justify-center px-gutter-xs py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm tabular-nums">4</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-section-target="notifications" class="account-nav-btn w-full flex items-center justify-between px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+                      <span data-design-text-token="label-lg">Notifications</span>
+                    </span>
+                    <span class="unread-badge inline-flex items-center justify-center px-gutter-xs py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">3</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-section-target="security" class="account-nav-btn w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-left font-label text-label-lg text-near-black hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield</span>
+                    <span data-design-text-token="label-lg">Security &amp; Password</span>
+                  </button>
+                </li>
+              </ul>
+            </nav>
+
+            <!-- Logout -->
+            <div class="pt-gutter-md border-t border-light-outline-variant">
+              <a href="login_registration.html" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md font-label text-label-lg text-error hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+                <span data-design-text-token="label-lg">Logout</span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- MAIN CONTENT AREA -->
+          <div class="lg:col-span-9 flex flex-col gap-gutter-xl min-w-0">
+
+            <!-- ========================================================= -->
+            <!-- SECTION 1: ACCOUNT OVERVIEW (Active by default)           -->
+            <!-- ========================================================= -->
+            <section id="panel-overview" class="account-panel flex flex-col gap-gutter-xl" aria-labelledby="overview-heading">
+
+              <!-- Welcome Banner -->
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs max-w-prose">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Member since March 2024</span>
+                  <h1 id="overview-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">
+                    Welcome back, Elena Navarro.
+                  </h1>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Track your multi-vendor orders, manage delivery addresses, and pick up where you left off across CasaKonect.
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+                  <a href="explore_marketplace.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Explore Marketplace</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- 4 Compact Summary Cards -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Orders</span>
+                    <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">receipt_long</span>
+                  </div>
+                  <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black tabular-nums">14</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Across 9 independent vendors</span>
+                </div>
+
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Active Orders</span>
+                    <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">local_shipping</span>
+                  </div>
+                  <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black tabular-nums">2</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">In transit for delivery</span>
+                </div>
+
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Wishlist Items</span>
+                    <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">favorite</span>
+                  </div>
+                  <span id="overview-wishlist-count" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black tabular-nums">4</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All items currently available</span>
+                </div>
+
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Saved Addresses</span>
+                    <span class="material-symbols-outlined text-title-lg text-forest-green" aria-hidden="true">home_pin</span>
+                  </div>
+                  <span id="overview-address-count" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black tabular-nums">3</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Default: Home (Austin, TX)</span>
+                </div>
+              </div>
+
+              <!-- Quick Links Row -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <button type="button" data-quick-jump="orders" class="flex items-center justify-between bg-light-surface-container-low hover:bg-light-surface-container border border-light-outline-variant rounded-lg p-gutter-md text-left transition-colors duration-state-change">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">package_2</span>
+                    </span>
+                    <span class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-near-black">My Orders</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Track &amp; manage deliveries</span>
+                    </span>
+                  </span>
+                  <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">arrow_forward</span>
+                </button>
+
+                <button type="button" data-quick-jump="wishlist" class="flex items-center justify-between bg-light-surface-container-low hover:bg-light-surface-container border border-light-outline-variant rounded-lg p-gutter-md text-left transition-colors duration-state-change">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </span>
+                    <span class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-near-black">Wishlist</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Review saved finds</span>
+                    </span>
+                  </span>
+                  <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">arrow_forward</span>
+                </button>
+
+                <button type="button" data-quick-jump="addresses" class="flex items-center justify-between bg-light-surface-container-low hover:bg-light-surface-container border border-light-outline-variant rounded-lg p-gutter-md text-left transition-colors duration-state-change">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                    </span>
+                    <span class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-near-black">Saved Addresses</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Update shipping destinations</span>
+                    </span>
+                  </span>
+                  <span class="material-symbols-outlined text-title-md text-forest-green" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+
+              <!-- Recent Order Activity -->
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div>
+                    <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Recent Order Activity</h2>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Latest shipments from your multi-vendor purchases</p>
+                  </div>
+                  <button type="button" data-quick-jump="orders" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-forest-green hover:text-deep-forest">
+                    <span data-design-text-token="label-lg">View All Orders</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+
+                <div class="divide-y divide-light-outline-variant">
+                  <!-- Order Row 1 -->
+                  <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">#CK-2026-8841</span>
+                        <span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">In Transit</span>
+                      </div>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                        Dec 05, 2026 • Nordic Sound Collective &amp; Atelier Kora (2 items)
+                      </p>
+                    </div>
+                    <div class="flex items-center justify-between sm:justify-end gap-gutter-md">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">₦647,745.00</span>
+                      <button type="button" data-quick-jump="orders" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-near-black hover:border-forest-green hover:text-forest-green font-label text-label-md transition-colors duration-state-change">
+                        View Order
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Order Row 2 -->
+                  <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">#CK-2026-8619</span>
+                        <span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Delivered</span>
+                      </div>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                        Nov 22, 2026 • Verde Botanicals (1 item)
+                      </p>
+                    </div>
+                    <div class="flex items-center justify-between sm:justify-end gap-gutter-md">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">₦128,156.00</span>
+                      <button type="button" data-quick-jump="orders" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-near-black hover:border-forest-green hover:text-forest-green font-label text-label-md transition-colors duration-state-change">
+                        View Order
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Recently Viewed Products -->
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Recently Viewed Products</h2>
+                  <a href="explore_marketplace.html" class="font-label text-label-lg text-forest-green hover:text-deep-forest shrink-0">Browse More</a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                    <a href="product_details.html" class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md block">
+                      <img src="images/headphones.jpg" alt="Studio Acoustic Headphones" class="w-full h-full object-cover">
+                    </a>
+                    <header class="flex flex-col gap-gutter-xs mb-gutter-xs">
+                      <div class="flex items-center justify-between gap-gutter-sm">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Electronics</span>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦473,620.00</span>
+                      </div>
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Studio Acoustic Headphones</h3>
+                    </header>
+                    <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Nordic Sound Collective</p>
+                  </article>
+
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                    <a href="product_details.html" class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md block">
+                      <img src="images/armchair.jpg" alt="Oslo Lounge Armchair" class="w-full h-full object-cover">
+                    </a>
+                    <header class="flex flex-col gap-gutter-xs mb-gutter-xs">
+                      <div class="flex items-center justify-between gap-gutter-sm">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Home &amp; Living</span>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦1,086,540.00</span>
+                      </div>
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Oslo Lounge Armchair</h3>
+                    </header>
+                    <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Atelier Kora</p>
+                  </article>
+
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                    <a href="product_details.html" class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md block">
+                      <img src="images/espresso.jpg" alt="Precision Espresso Brewer" class="w-full h-full object-cover">
+                    </a>
+                    <header class="flex flex-col gap-gutter-xs mb-gutter-xs">
+                      <div class="flex items-center justify-between gap-gutter-sm">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Kitchen</span>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦724,360.00</span>
+                      </div>
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Precision Espresso Brewer</h3>
+                    </header>
+                    <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Solis Roast &amp; Craft</p>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECTION 2: PERSONAL INFORMATION                           -->
+            <!-- ========================================================= -->
+            <section id="panel-personal" class="account-panel hidden flex-col gap-gutter-lg" aria-labelledby="personal-heading">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                  <div>
+                    <h1 id="personal-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Personal Information</h1>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Manage your profile details and how vendors or support reach you.</p>
+                  </div>
+                  <button id="edit-profile-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-forest-green text-forest-green font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                    <span>Edit Profile</span>
+                  </button>
+                </div>
+
+                <!-- Profile Picture Row -->
+                <div class="flex flex-col sm:flex-row sm:items-center gap-gutter-md">
+                  <div class="w-20 h-20 rounded-full bg-forest-green text-warm-white flex items-center justify-center font-headline text-headline-md ring-2 ring-champagne-gold shrink-0">
+                    EN
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-near-black">Profile Picture</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">JPG or PNG, up to 5 MB. Visible on product reviews you publish.</p>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                      <label class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-near-black font-label text-label-md cursor-pointer hover:border-forest-green">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload</span>
+                        <span>Upload Photo</span>
+                        <input type="file" accept="image/*" class="sr-only">
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Profile Form -->
+                <form id="personal-info-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" novalidate>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-name" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Full Name *</label>
+                    <input id="profile-name" type="text" value="Elena Navarro" disabled class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green disabled:opacity-80">
+                    <p id="profile-name-error" class="hidden font-body text-body-sm text-error">Please enter your full name.</p>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-email" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Email Address *</label>
+                    <input id="profile-email" type="email" value="elena.navarro@casamail.com" disabled class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green disabled:opacity-80">
+                    <p id="profile-email-error" class="hidden font-body text-body-sm text-error">Please enter a valid email address.</p>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-phone" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Phone Number *</label>
+                    <input id="profile-phone" type="tel" value="+1 (512) 555-0194" disabled class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green disabled:opacity-80 tabular-nums">
+                    <p id="profile-phone-error" class="hidden font-body text-body-sm text-error">Please enter a valid phone number.</p>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-contact-method" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black">Preferred Contact Method</label>
+                    <select id="profile-contact-method" disabled class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green disabled:opacity-80">
+                      <option value="email" selected>Email Updates</option>
+                      <option value="sms">SMS Delivery Alerts</option>
+                      <option value="phone">Phone Call</option>
+                    </select>
+                  </div>
+
+                  <div id="profile-save-status" class="hidden md:col-span-2 px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-body text-body-sm">
+                    Your personal information has been updated.
+                  </div>
+
+                  <div id="profile-actions" class="hidden md:col-span-2 flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                    <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                      Save Changes
+                    </button>
+                    <button id="cancel-profile-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-full border border-light-outline-variant text-near-black font-label text-label-lg hover:border-forest-green transition-colors duration-state-change">
+                      Cancel
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECTION 3: MY ORDERS PREVIEW                              -->
+            <!-- ========================================================= -->
+            <section id="panel-orders" class="account-panel hidden flex-col gap-gutter-lg" aria-labelledby="orders-heading">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                  <div>
+                    <h1 id="orders-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">My Orders</h1>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">A compact preview of your recent marketplace purchases.</p>
+                  </div>
+                  <a href="checkout.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span>Open Full My Orders Page</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+
+                <div class="flex flex-col gap-gutter-md">
+                  <!-- Order Card 1 -->
+                  <article class="border border-light-outline-variant rounded-lg p-gutter-md flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">#CK-2026-8841</span>
+                        <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">In Transit</span>
+                      </div>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Placed Dec 05, 2026 • 2 items from Nordic Sound Collective &amp; Atelier Kora</p>
+                    </div>
+                    <div class="flex items-center justify-between md:justify-end gap-gutter-lg">
+                      <div class="text-left md:text-right">
+                        <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Total Amount</span>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">₦647,745.00</span>
+                      </div>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-forest-green text-forest-green font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">View Order</a>
+                    </div>
+                  </article>
+
+                  <!-- Order Card 2 -->
+                  <article class="border border-light-outline-variant rounded-lg p-gutter-md flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">#CK-2026-8790</span>
+                        <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Preparing</span>
+                      </div>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Placed Dec 03, 2026 • 1 item from Solis Roast &amp; Craft</p>
+                    </div>
+                    <div class="flex items-center justify-between md:justify-end gap-gutter-lg">
+                      <div class="text-left md:text-right">
+                        <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Total Amount</span>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">₦724,360.00</span>
+                      </div>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-forest-green text-forest-green font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">View Order</a>
+                    </div>
+                  </article>
+
+                  <!-- Order Card 3 -->
+                  <article class="border border-light-outline-variant rounded-lg p-gutter-md flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex flex-wrap items-center gap-gutter-sm">
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">#CK-2026-8619</span>
+                        <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Delivered</span>
+                      </div>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Placed Nov 22, 2026 • 1 item from Verde Botanicals</p>
+                    </div>
+                    <div class="flex items-center justify-between md:justify-end gap-gutter-lg">
+                      <div class="text-left md:text-right">
+                        <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Total Amount</span>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-near-black tabular-nums">₦128,156.00</span>
+                      </div>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-forest-green text-forest-green font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">View Order</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECTION 4: SAVED ADDRESSES                                -->
+            <!-- ========================================================= -->
+            <section id="panel-addresses" class="account-panel hidden flex-col gap-gutter-lg" aria-labelledby="addresses-heading">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                  <div>
+                    <h1 id="addresses-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Saved Addresses</h1>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Manage your shipping destinations for faster multi-vendor checkout.</p>
+                  </div>
+                  <button id="add-address-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                    <span>Add New Address</span>
+                  </button>
+                </div>
+
+                <!-- Add / Edit Address Form (Hidden by default) -->
+                <form id="address-form" class="hidden bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg grid grid-cols-1 md:grid-cols-2 gap-gutter-md" novalidate>
+                  <div class="md:col-span-2 flex items-center justify-between">
+                    <h2 id="address-form-title" data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Add New Address</h2>
+                    <button id="close-address-form" type="button" class="text-light-on-surface-variant hover:text-near-black font-label text-label-md">Cancel</button>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-recipient" class="font-label text-label-lg text-near-black">Recipient Name *</label>
+                    <input id="addr-recipient" type="text" placeholder="Elena Navarro" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-phone" class="font-label text-label-lg text-near-black">Phone Number *</label>
+                    <input id="addr-phone" type="tel" placeholder="+1 (512) 555-0194" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green tabular-nums">
+                  </div>
+
+                  <div class="md:col-span-2 flex flex-col gap-gutter-xs">
+                    <label for="addr-street" class="font-label text-label-lg text-near-black">Street Address *</label>
+                    <input id="addr-street" type="text" placeholder="412 South Congress Ave, Apt 4B" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-city" class="font-label text-label-lg text-near-black">City *</label>
+                    <input id="addr-city" type="text" placeholder="Austin" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-state" class="font-label text-label-lg text-near-black">State / Province *</label>
+                    <input id="addr-state" type="text" placeholder="TX" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-country" class="font-label text-label-lg text-near-black">Country *</label>
+                    <input id="addr-country" type="text" value="United States" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-label" class="font-label text-label-lg text-near-black">Address Label</label>
+                    <select id="addr-label" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                      <option value="Home">Home</option>
+                      <option value="Work">Work</option>
+                      <option value="Studio">Studio</option>
+                    </select>
+                  </div>
+
+                  <div class="md:col-span-2 flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                      Save Address
+                    </button>
+                  </div>
+                </form>
+
+                <!-- Address Cards Grid -->
+                <div id="address-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <!-- Address 1 (Default) -->
+                  <article class="address-card border-2 border-forest-green bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex items-center justify-between gap-gutter-sm">
+                        <span class="address-label-badge px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-near-black font-label text-label-sm">Home</span>
+                        <span class="default-badge px-gutter-sm py-0.5 rounded-full bg-forest-green text-warm-white font-label text-label-sm">Default Address</span>
+                      </div>
+                      <h3 class="address-recipient font-title text-title-md text-near-black mt-gutter-xs">Elena Navarro</h3>
+                      <p class="address-street font-body text-body-md text-light-on-surface-variant">412 South Congress Ave, Apt 4B</p>
+                      <p class="address-region font-body text-body-md text-light-on-surface-variant">Austin, TX, United States</p>
+                      <p class="address-phone font-body text-body-sm text-light-on-surface-variant tabular-nums">+1 (512) 555-0194</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="edit-address-btn font-label text-label-md text-forest-green hover:underline">Edit Address</button>
+                      <span class="text-light-outline-variant">•</span>
+                      <button type="button" class="delete-address-btn font-label text-label-md text-error hover:underline">Delete Address</button>
+                      <button type="button" class="set-default-btn hidden ml-auto font-label text-label-md text-near-black hover:text-forest-green">Set as Default</button>
+                    </div>
+                  </article>
+
+                  <!-- Address 2 -->
+                  <article class="address-card border border-light-outline-variant bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex items-center justify-between gap-gutter-sm">
+                        <span class="address-label-badge px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-near-black font-label text-label-sm">Work</span>
+                        <span class="default-badge hidden px-gutter-sm py-0.5 rounded-full bg-forest-green text-warm-white font-label text-label-sm">Default Address</span>
+                      </div>
+                      <h3 class="address-recipient font-title text-title-md text-near-black mt-gutter-xs">Elena Navarro</h3>
+                      <p class="address-street font-body text-body-md text-light-on-surface-variant">800 Brazos Street, Suite 310</p>
+                      <p class="address-region font-body text-body-md text-light-on-surface-variant">Austin, TX, United States</p>
+                      <p class="address-phone font-body text-body-sm text-light-on-surface-variant tabular-nums">+1 (512) 555-0194</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="edit-address-btn font-label text-label-md text-forest-green hover:underline">Edit Address</button>
+                      <span class="text-light-outline-variant">•</span>
+                      <button type="button" class="delete-address-btn font-label text-label-md text-error hover:underline">Delete Address</button>
+                      <button type="button" class="set-default-btn ml-auto font-label text-label-md text-near-black hover:text-forest-green">Set as Default</button>
+                    </div>
+                  </article>
+
+                  <!-- Address 3 -->
+                  <article class="address-card border border-light-outline-variant bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="flex items-center justify-between gap-gutter-sm">
+                        <span class="address-label-badge px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-near-black font-label text-label-sm">Studio</span>
+                        <span class="default-badge hidden px-gutter-sm py-0.5 rounded-full bg-forest-green text-warm-white font-label text-label-sm">Default Address</span>
+                      </div>
+                      <h3 class="address-recipient font-title text-title-md text-near-black mt-gutter-xs">Mateo Navarro</h3>
+                      <p class="address-street font-body text-body-md text-light-on-surface-variant">1920 East Cesar Chavez St</p>
+                      <p class="address-region font-body text-body-md text-light-on-surface-variant">Austin, TX, United States</p>
+                      <p class="address-phone font-body text-body-sm text-light-on-surface-variant tabular-nums">+1 (512) 555-0281</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="edit-address-btn font-label text-label-md text-forest-green hover:underline">Edit Address</button>
+                      <span class="text-light-outline-variant">•</span>
+                      <button type="button" class="delete-address-btn font-label text-label-md text-error hover:underline">Delete Address</button>
+                      <button type="button" class="set-default-btn ml-auto font-label text-label-md text-near-black hover:text-forest-green">Set as Default</button>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECTION 5: WISHLIST                                       -->
+            <!-- ========================================================= -->
+            <section id="panel-wishlist" class="account-panel hidden flex-col gap-gutter-lg" aria-labelledby="wishlist-heading">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                  <div>
+                    <h1 id="wishlist-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Wishlist</h1>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Products you saved from independent vendors across CasaKonect.</p>
+                  </div>
+                  <a href="explore_marketplace.html" class="font-label text-label-lg text-forest-green hover:text-deep-forest">Explore Marketplace</a>
+                </div>
+
+                <!-- Wishlist Grid -->
+                <div id="wishlist-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+                  <!-- Item 1 -->
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="wishlist-card h-full flex flex-col justify-between bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                    <div>
+                      <div class="relative overflow-hidden rounded-md bg-light-surface-container aspect-[4/3] mb-gutter-md">
+                        <img src="images/armchair.jpg" alt="Brass Arch Table Lamp" class="w-full h-full object-cover">
+                      </div>
+                      <header class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                        <div>
+                          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container bg-forest-green px-gutter-xs py-0.5 rounded-sm inline-block mb-gutter-xs">In Stock</span>
+                          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Brass Arch Table Lamp</h3>
+                        </div>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦299,495.00</span>
+                      </header>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md">Atelier Kora</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="wishlist-add-cart flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">Add to Cart</button>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green">View Product</a>
+                      <button type="button" aria-label="Remove Brass Arch Table Lamp from Wishlist" class="wishlist-remove-btn p-gutter-xs rounded-full text-error hover:bg-light-surface-container">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </article>
+
+                  <!-- Item 2 -->
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="wishlist-card h-full flex flex-col justify-between bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                    <div>
+                      <div class="relative overflow-hidden rounded-md bg-light-surface-container aspect-[4/3] mb-gutter-md">
+                        <img src="images/fashion.jpg" alt="Structured Leather Tote" class="w-full h-full object-cover">
+                      </div>
+                      <header class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                        <div>
+                          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container bg-forest-green px-gutter-xs py-0.5 rounded-sm inline-block mb-gutter-xs">In Stock</span>
+                          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Structured Leather Tote</h3>
+                        </div>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦397,005.00</span>
+                      </header>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md">Maison Vesper</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="wishlist-add-cart flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">Add to Cart</button>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green">View Product</a>
+                      <button type="button" aria-label="Remove Structured Leather Tote from Wishlist" class="wishlist-remove-btn p-gutter-xs rounded-full text-error hover:bg-light-surface-container">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </article>
+
+                  <!-- Item 3 -->
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="wishlist-card h-full flex flex-col justify-between bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                    <div>
+                      <div class="relative overflow-hidden rounded-md bg-light-surface-container aspect-[4/3] mb-gutter-md">
+                        <img src="images/fashion.jpg" alt="Minimalist Field Watch" class="w-full h-full object-cover">
+                      </div>
+                      <header class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                        <div>
+                          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-gutter-xs py-0.5 rounded-sm inline-block mb-gutter-xs">Low Stock</span>
+                          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Minimalist Field Watch</h3>
+                        </div>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦571,130.00</span>
+                      </header>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md">Chronos Guild</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="wishlist-add-cart flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">Add to Cart</button>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green">View Product</a>
+                      <button type="button" aria-label="Remove Minimalist Field Watch from Wishlist" class="wishlist-remove-btn p-gutter-xs rounded-full text-error hover:bg-light-surface-container">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </article>
+
+                  <!-- Item 4 -->
+                  <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="wishlist-card h-full flex flex-col justify-between bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant">
+                    <div>
+                      <div class="relative overflow-hidden rounded-md bg-light-surface-container aspect-[4/3] mb-gutter-md">
+                        <img src="images/skincare.jpg" alt="Botanical Recovery Facial Oil" class="w-full h-full object-cover">
+                      </div>
+                      <header class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                        <div>
+                          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container bg-forest-green px-gutter-xs py-0.5 rounded-sm inline-block mb-gutter-xs">In Stock</span>
+                          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Botanical Recovery Facial Oil</h3>
+                        </div>
+                        <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦128,156.00</span>
+                      </header>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md">Verde Botanicals</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                      <button type="button" class="wishlist-add-cart flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">Add to Cart</button>
+                      <a href="product_details.html" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-near-black font-label text-label-md hover:border-forest-green">View Product</a>
+                      <button type="button" aria-label="Remove Botanical Recovery Facial Oil from Wishlist" class="wishlist-remove-btn p-gutter-xs rounded-full text-error hover:bg-light-surface-container">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                      </button>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- Empty Wishlist State -->
+                <div id="empty-wishlist-state" class="hidden py-section-sm text-center flex-col items-center gap-gutter-md">
+                  <span class="w-14 h-14 rounded-full bg-light-surface-container flex items-center justify-center text-forest-green">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">favorite_border</span>
+                  </span>
+                  <div class="max-w-md flex flex-col gap-gutter-xs">
+                    <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-near-black">Your wishlist is empty</h2>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Save standout products from independent vendors while you browse so you can compare and revisit them anytime.</p>
+                  </div>
+                  <a href="explore_marketplace.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest">
+                    <span>Explore Marketplace</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECTION 6: NOTIFICATIONS                                  -->
+            <!-- ========================================================= -->
+            <section id="panel-notifications" class="account-panel hidden flex-col gap-gutter-lg" aria-labelledby="notifications-heading">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                  <div>
+                    <h1 id="notifications-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Notifications</h1>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Stay informed on order progress, deliveries, payments, and account activity.</p>
+                  </div>
+                  <button id="mark-all-read-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-forest-green text-forest-green font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">done_all</span>
+                    <span>Mark all as read</span>
+                  </button>
+                </div>
+
+                <div id="notifications-list" class="flex flex-col divide-y divide-light-outline-variant">
+                  <article data-unread="true" class="notification-item py-gutter-md flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md">
+                    <div class="flex items-start gap-gutter-md">
+                      <span class="unread-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-forest-green shrink-0" aria-label="Unread"></span>
+                      <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                          <span class="px-gutter-xs py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Delivery Notifications</span>
+                          <span class="font-body text-body-sm text-light-on-surface-variant">Dec 08, 2026</span>
+                        </div>
+                        <h3 class="font-title text-title-md text-near-black">Package from Nordic Sound Collective is out for delivery</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Order #CK-2026-8841 is scheduled to arrive at your Austin Home address today before 6:00 PM.</p>
+                      </div>
+                    </div>
+                    <button type="button" class="mark-read-btn shrink-0 font-label text-label-md text-forest-green hover:underline">Mark as read</button>
+                  </article>
+
+                  <article data-unread="true" class="notification-item py-gutter-md flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md">
+                    <div class="flex items-start gap-gutter-md">
+                      <span class="unread-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-forest-green shrink-0" aria-label="Unread"></span>
+                      <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                          <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Order Updates</span>
+                          <span class="font-body text-body-sm text-light-on-surface-variant">Dec 05, 2026</span>
+                        </div>
+                        <h3 class="font-title text-title-md text-near-black">Solis Roast &amp; Craft confirmed your order #CK-2026-8790</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Your Precision Espresso Brewer is being prepared for dispatch.</p>
+                      </div>
+                    </div>
+                    <button type="button" class="mark-read-btn shrink-0 font-label text-label-md text-forest-green hover:underline">Mark as read</button>
+                  </article>
+
+                  <article data-unread="true" class="notification-item py-gutter-md flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md">
+                    <div class="flex items-start gap-gutter-md">
+                      <span class="unread-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-forest-green shrink-0" aria-label="Unread"></span>
+                      <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                          <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-near-black font-label text-label-sm">Payment Notifications</span>
+                          <span class="font-body text-body-sm text-light-on-surface-variant">Dec 05, 2026</span>
+                        </div>
+                        <h3 class="font-title text-title-md text-near-black">Payment receipt for ₦647,745.00</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Your payment via Visa ending in 4821 was processed for Order #CK-2026-8841.</p>
+                      </div>
+                    </div>
+                    <button type="button" class="mark-read-btn shrink-0 font-label text-label-md text-forest-green hover:underline">Mark as read</button>
+                  </article>
+
+                  <article data-unread="false" class="notification-item py-gutter-md flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md opacity-80">
+                    <div class="flex items-start gap-gutter-md">
+                      <span class="unread-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-light-outline-variant shrink-0" aria-label="Read"></span>
+                      <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                          <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-near-black font-label text-label-sm">Promotions</span>
+                          <span class="font-body text-body-sm text-light-on-surface-variant">Nov 29, 2026</span>
+                        </div>
+                        <h3 class="font-title text-title-md text-near-black">Winter Makers Edit: 15% off curated homeware</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Explore seasonal releases from independent home &amp; furniture studios.</p>
+                      </div>
+                    </div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant shrink-0">Read</span>
+                  </article>
+
+                  <article data-unread="false" class="notification-item py-gutter-md flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md opacity-80">
+                    <div class="flex items-start gap-gutter-md">
+                      <span class="unread-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-light-outline-variant shrink-0" aria-label="Read"></span>
+                      <div class="flex flex-col gap-gutter-xs">
+                        <div class="flex flex-wrap items-center gap-gutter-sm">
+                          <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-near-black font-label text-label-sm">Account Notifications</span>
+                          <span class="font-body text-body-sm text-light-on-surface-variant">Nov 18, 2026</span>
+                        </div>
+                        <h3 class="font-title text-title-md text-near-black">Two-factor authentication confirmed</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">Your CasaKonect account security preferences were verified.</p>
+                      </div>
+                    </div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant shrink-0">Read</span>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECTION 7: SECURITY & PASSWORD                            -->
+            <!-- ========================================================= -->
+            <section id="panel-security" class="account-panel hidden flex-col gap-gutter-lg" aria-labelledby="security-heading">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="pb-gutter-md border-b border-light-outline-variant">
+                  <h1 id="security-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Security &amp; Password</h1>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Update your password and review active security protections on your account.</p>
+                </div>
+
+                <!-- Change Password Form -->
+                <form id="security-form" class="flex flex-col gap-gutter-md max-w-lg" novalidate>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-near-black">Change Password</h2>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="sec-current-pw" class="font-label text-label-lg text-near-black">Current Password *</label>
+                    <div class="relative">
+                      <input id="sec-current-pw" type="password" placeholder="Enter current password" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm pr-12 font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                      <button type="button" data-toggle-pw="sec-current-pw" aria-label="Show password" class="toggle-pw-btn absolute inset-y-0 right-0 px-gutter-md flex items-center text-light-on-surface-variant hover:text-near-black">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="sec-new-pw" class="font-label text-label-lg text-near-black">New Password *</label>
+                    <div class="relative">
+                      <input id="sec-new-pw" type="password" placeholder="At least 8 characters" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm pr-12 font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                      <button type="button" data-toggle-pw="sec-new-pw" aria-label="Show password" class="toggle-pw-btn absolute inset-y-0 right-0 px-gutter-md flex items-center text-light-on-surface-variant hover:text-near-black">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="sec-confirm-pw" class="font-label text-label-lg text-near-black">Confirm New Password *</label>
+                    <div class="relative">
+                      <input id="sec-confirm-pw" type="password" placeholder="Re-enter new password" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm pr-12 font-body text-body-md text-near-black focus:border-forest-green focus:ring-forest-green">
+                      <button type="button" data-toggle-pw="sec-confirm-pw" aria-label="Show password" class="toggle-pw-btn absolute inset-y-0 right-0 px-gutter-md flex items-center text-light-on-surface-variant hover:text-near-black">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <p id="security-feedback" class="hidden font-body text-body-sm px-gutter-md py-gutter-sm rounded-md"></p>
+
+                  <div class="pt-gutter-xs">
+                    <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change">
+                      Save Changes
+                    </button>
+                  </div>
+                </form>
+
+                <!-- Account Security Summary -->
+                <div class="pt-gutter-lg border-t border-light-outline-variant grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                  <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-lg text-forest-green shrink-0" aria-hidden="true">verified_user</span>
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-title text-title-md text-near-black">Two-Factor Authentication</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant">Enabled via authenticator app. Protects sign-ins and address changes.</p>
+                    </div>
+                  </div>
+                  <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-lg text-forest-green shrink-0" aria-hidden="true">devices</span>
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-title text-title-md text-near-black">Active Sessions</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant">1 active session (MacBook Pro • Austin, TX). Last password update: Oct 14, 2026.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- SHARED GLOBAL FOOTER -->
+    <footer id="footer" class="bg-near-black text-warm-white py-section-sm border-t border-warm-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 gap-gutter-xl pb-section-sm border-b border-warm-white/15">
+
+          <div class="flex flex-col gap-gutter-md">
+            <a href="index.html" class="flex items-center gap-gutter-sm">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-white/80 max-w-sm">
+              Your Global Marketplace. Connecting independent vendors, artisans, and established businesses with buyers worldwide.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="#footer" aria-label="CasaKonect on Instagram" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Instagram</a>
+              <a href="#footer" aria-label="CasaKonect on LinkedIn" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">LinkedIn</a>
+              <a href="#footer" aria-label="CasaKonect on X" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">X</a>
+              <a href="#footer" aria-label="CasaKonect on Facebook" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Facebook</a>
+              <a href="#footer" aria-label="CasaKonect on TikTok" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">TikTok</a>
+            </div>
+          </div>
+
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Marketplace</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="index.html" class="hover:text-warm-white transition-colors duration-state-change">About CasaKonect</a></li>
+              <li><a href="explore_marketplace.html" class="hover:text-warm-white transition-colors duration-state-change">Explore Marketplace</a></li>
+              <li><a href="explore_marketplace.html#category-strip" class="hover:text-warm-white transition-colors duration-state-change">Categories</a></li>
+            </ul>
+          </div>
+
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Vendors</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="vendor_registration.html" class="hover:text-warm-white transition-colors duration-state-change">Become a Vendor</a></li>
+              <li><a href="vendor_dashboard.html" class="hover:text-warm-white transition-colors duration-state-change">Vendor Dashboard</a></li>
+              <li><a href="vendor_storefront.html" class="hover:text-warm-white transition-colors duration-state-change">Storefronts</a></li>
+            </ul>
+          </div>
+
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Support</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Customer Support</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Terms and Conditions</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-sm text-warm-white/70">
+          <span>&copy; 2025-2027 CasaKonect Global Marketplace. All rights reserved.</span>
+          <span>Operated worldwide • Multi-vendor commerce platform</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Account Navigation, Profile Editing, Addresses, Wishlist, Notifications & Password -->
+  <script>
+    (function () {
+      var sectionNames = {
+        overview: 'Account Overview',
+        personal: 'Personal Information',
+        orders: 'My Orders',
+        addresses: 'Saved Addresses',
+        wishlist: 'Wishlist',
+        notifications: 'Notifications',
+        security: 'Security & Password'
+      };
+
+      var navButtons = document.querySelectorAll('.account-nav-btn');
+      var panels = document.querySelectorAll('.account-panel');
+      var mobileToggle = document.getElementById('mobile-account-toggle');
+      var mobileMenu = document.getElementById('mobile-account-menu');
+      var mobileActiveLabel = document.getElementById('mobile-active-label');
+      var mobileToggleIcon = document.getElementById('mobile-toggle-icon');
+
+      function switchSection(target) {
+        panels.forEach(function (panel) {
+          if (panel.id === 'panel-' + target) {
+            panel.classList.remove('hidden');
+            panel.classList.add('flex');
+          } else {
+            panel.classList.add('hidden');
+            panel.classList.remove('flex');
+          }
+        });
+
+        navButtons.forEach(function (btn) {
+          var isMatch = btn.getAttribute('data-section-target') === target;
+          if (isMatch) {
+            btn.classList.add('bg-forest-green', 'text-warm-white');
+            btn.classList.remove('text-near-black', 'hover:bg-light-surface-container-low');
+            btn.setAttribute('aria-current', 'page');
+          } else {
+            btn.classList.remove('bg-forest-green', 'text-warm-white');
+            btn.classList.add('text-near-black', 'hover:bg-light-surface-container-low');
+            btn.removeAttribute('aria-current');
+          }
+        });
+
+        if (mobileActiveLabel && sectionNames[target]) {
+          mobileActiveLabel.textContent = sectionNames[target];
+        }
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+          mobileToggleIcon.style.transform = '';
+        }
+      }
+
+      navButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchSection(btn.getAttribute('data-section-target'));
+        });
+      });
+      var requestedSection = new URLSearchParams(window.location.search).get('section');
+      if (requestedSection && sectionNames[requestedSection]) switchSection(requestedSection);
+
+      document.querySelectorAll('[data-quick-jump]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchSection(btn.getAttribute('data-quick-jump'));
+        });
+      });
+
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.toggle('hidden');
+          mobileToggle.setAttribute('aria-expanded', String(!isHidden));
+          mobileToggleIcon.style.transform = isHidden ? '' : 'rotate(180deg)';
+        });
+      }
+
+      // Personal Information Edit / Save / Cancel
+      var editProfileBtn = document.getElementById('edit-profile-btn');
+      var cancelProfileBtn = document.getElementById('cancel-profile-btn');
+      var profileActions = document.getElementById('profile-actions');
+      var profileInputs = document.querySelectorAll('.profile-input');
+      var profileForm = document.getElementById('personal-info-form');
+      var profileStatus = document.getElementById('profile-save-status');
+      var initialProfile = {};
+
+      function setProfileEditing(editing) {
+        profileInputs.forEach(function (inp) {
+          inp.disabled = !editing;
+          if (editing) {
+            initialProfile[inp.id] = inp.value;
+            inp.classList.remove('bg-light-surface-container-low');
+            inp.classList.add('bg-light-surface-container-lowest');
+          } else {
+            inp.classList.add('bg-light-surface-container-low');
+            inp.classList.remove('bg-light-surface-container-lowest');
+          }
+        });
+        profileActions.classList.toggle('hidden', !editing);
+        editProfileBtn.classList.toggle('hidden', editing);
+      }
+
+      if (editProfileBtn) {
+        editProfileBtn.addEventListener('click', function () {
+          profileStatus.classList.add('hidden');
+          setProfileEditing(true);
+        });
+      }
+
+      if (cancelProfileBtn) {
+        cancelProfileBtn.addEventListener('click', function () {
+          profileInputs.forEach(function (inp) {
+            if (initialProfile[inp.id] !== undefined) inp.value = initialProfile[inp.id];
+          });
+          document.getElementById('profile-name-error').classList.add('hidden');
+          document.getElementById('profile-email-error').classList.add('hidden');
+          document.getElementById('profile-phone-error').classList.add('hidden');
+          setProfileEditing(false);
+        });
+      }
+
+      if (profileForm) {
+        profileForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = document.getElementById('profile-name').value.trim();
+          var emailVal = document.getElementById('profile-email').value.trim();
+          var phoneVal = document.getElementById('profile-phone').value.trim();
+
+          var validName = nameVal.length >= 2;
+          var validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
+          var validPhone = phoneVal.length >= 7;
+
+          document.getElementById('profile-name-error').classList.toggle('hidden', validName);
+          document.getElementById('profile-email-error').classList.toggle('hidden', validEmail);
+          document.getElementById('profile-phone-error').classList.toggle('hidden', validPhone);
+
+          if (validName && validEmail && validPhone) {
+            setProfileEditing(false);
+            profileStatus.classList.remove('hidden');
+          }
+        });
+      }
+
+      // Saved Addresses Management
+      var addAddressBtn = document.getElementById('add-address-btn');
+      var closeAddressForm = document.getElementById('close-address-form');
+      var addressForm = document.getElementById('address-form');
+      var addressGrid = document.getElementById('address-grid');
+      var editingAddressCard = null;
+
+      function updateAddressCount() {
+        var count = addressGrid.querySelectorAll('.address-card').length;
+        var el = document.getElementById('overview-address-count');
+        if (el) el.textContent = String(count);
+      }
+
+      if (addAddressBtn) {
+        addAddressBtn.addEventListener('click', function () {
+          editingAddressCard = null;
+          document.getElementById('address-form-title').textContent = 'Add New Address';
+          addressForm.reset();
+          addressForm.classList.remove('hidden');
+        });
+      }
+
+      if (closeAddressForm) {
+        closeAddressForm.addEventListener('click', function () {
+          addressForm.classList.add('hidden');
+          editingAddressCard = null;
+        });
+      }
+
+      if (addressGrid) {
+        addressGrid.addEventListener('click', function (e) {
+          var card = e.target.closest('.address-card');
+          if (!card) return;
+
+          if (e.target.closest('.delete-address-btn')) {
+            card.remove();
+            updateAddressCount();
+          } else if (e.target.closest('.set-default-btn')) {
+            addressGrid.querySelectorAll('.address-card').forEach(function (c) {
+              c.classList.remove('border-2', 'border-forest-green');
+              c.classList.add('border', 'border-light-outline-variant');
+              c.querySelector('.default-badge').classList.add('hidden');
+              c.querySelector('.set-default-btn').classList.remove('hidden');
+            });
+            card.classList.remove('border', 'border-light-outline-variant');
+            card.classList.add('border-2', 'border-forest-green');
+            card.querySelector('.default-badge').classList.remove('hidden');
+            card.querySelector('.set-default-btn').classList.add('hidden');
+          } else if (e.target.closest('.edit-address-btn')) {
+            editingAddressCard = card;
+            document.getElementById('address-form-title').textContent = 'Edit Address';
+            document.getElementById('addr-recipient').value = card.querySelector('.address-recipient').textContent;
+            document.getElementById('addr-street').value = card.querySelector('.address-street').textContent;
+            document.getElementById('addr-phone').value = card.querySelector('.address-phone').textContent;
+            document.getElementById('addr-label').value = card.querySelector('.address-label-badge').textContent.trim();
+            addressForm.classList.remove('hidden');
+          }
+        });
+      }
+
+      if (addressForm) {
+        addressForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var recipient = document.getElementById('addr-recipient').value.trim() || 'Elena Navarro';
+          var phone = document.getElementById('addr-phone').value.trim() || '+1 (512) 555-0194';
+          var street = document.getElementById('addr-street').value.trim() || '412 South Congress Ave';
+          var city = document.getElementById('addr-city').value.trim() || 'Austin';
+          var state = document.getElementById('addr-state').value.trim() || 'TX';
+          var country = document.getElementById('addr-country').value.trim() || 'United States';
+          var label = document.getElementById('addr-label').value;
+
+          if (editingAddressCard) {
+            editingAddressCard.querySelector('.address-recipient').textContent = recipient;
+            editingAddressCard.querySelector('.address-street').textContent = street;
+            editingAddressCard.querySelector('.address-region').textContent = city + ', ' + state + ', ' + country;
+            editingAddressCard.querySelector('.address-phone').textContent = phone;
+            editingAddressCard.querySelector('.address-label-badge').textContent = label;
+          } else {
+            var newCard = document.createElement('article');
+            newCard.className = 'address-card border border-light-outline-variant bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md';
+            newCard.innerHTML =
+              '<div class="flex flex-col gap-gutter-xs">' +
+                '<div class="flex items-center justify-between gap-gutter-sm">' +
+                  '<span class="address-label-badge px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-near-black font-label text-label-sm"></span>' +
+                  '<span class="default-badge hidden px-gutter-sm py-0.5 rounded-full bg-forest-green text-warm-white font-label text-label-sm">Default Address</span>' +
+                '</div>' +
+                '<h3 class="address-recipient font-title text-title-md text-near-black mt-gutter-xs"></h3>' +
+                '<p class="address-street font-body text-body-md text-light-on-surface-variant"></p>' +
+                '<p class="address-region font-body text-body-md text-light-on-surface-variant"></p>' +
+                '<p class="address-phone font-body text-body-sm text-light-on-surface-variant tabular-nums"></p>' +
+              '</div>' +
+              '<div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">' +
+                '<button type="button" class="edit-address-btn font-label text-label-md text-forest-green hover:underline">Edit Address</button>' +
+                '<span class="text-light-outline-variant">&bull;</span>' +
+                '<button type="button" class="delete-address-btn font-label text-label-md text-error hover:underline">Delete Address</button>' +
+                '<button type="button" class="set-default-btn ml-auto font-label text-label-md text-near-black hover:text-forest-green">Set as Default</button>' +
+              '</div>';
+            newCard.querySelector('.address-label-badge').textContent = label;
+            newCard.querySelector('.address-recipient').textContent = recipient;
+            newCard.querySelector('.address-street').textContent = street;
+            newCard.querySelector('.address-region').textContent = city + ', ' + state + ', ' + country;
+            newCard.querySelector('.address-phone').textContent = phone;
+            addressGrid.appendChild(newCard);
+            updateAddressCount();
+          }
+          addressForm.classList.add('hidden');
+          editingAddressCard = null;
+        });
+      }
+
+      // Wishlist Remove & Add to Cart
+      var wishlistGrid = document.getElementById('wishlist-grid');
+      var emptyWishlist = document.getElementById('empty-wishlist-state');
+      var headerCartCount = document.getElementById('header-cart-count');
+
+      function updateWishlistCounts() {
+        var count = wishlistGrid.querySelectorAll('.wishlist-card').length;
+        var sidebarCount = document.getElementById('sidebar-wishlist-count');
+        var overviewCount = document.getElementById('overview-wishlist-count');
+        if (sidebarCount) sidebarCount.textContent = String(count);
+        if (overviewCount) overviewCount.textContent = String(count);
+        if (count === 0) {
+          wishlistGrid.classList.add('hidden');
+          emptyWishlist.classList.remove('hidden');
+          emptyWishlist.classList.add('flex');
+        }
+      }
+
+      if (wishlistGrid) {
+        wishlistGrid.addEventListener('click', function (e) {
+          var removeBtn = e.target.closest('.wishlist-remove-btn');
+          if (removeBtn) {
+            removeBtn.closest('.wishlist-card').remove();
+            updateWishlistCounts();
+            return;
+          }
+          var addCartBtn = e.target.closest('.wishlist-add-cart');
+          if (addCartBtn) {
+            addCartBtn.textContent = 'Added to Cart';
+            var currentCart = parseInt(headerCartCount.textContent, 10) || 4;
+            headerCartCount.textContent = String(currentCart + 1);
+          }
+        });
+      }
+
+      // Notifications Mark as Read
+      var notificationsList = document.getElementById('notifications-list');
+      var markAllBtn = document.getElementById('mark-all-read-btn');
+
+      function updateUnreadCount() {
+        var unread = notificationsList.querySelectorAll('.notification-item[data-unread="true"]').length;
+        document.querySelectorAll('.unread-badge').forEach(function (b) {
+          b.textContent = String(unread);
+          b.classList.toggle('hidden', unread === 0);
+        });
+      }
+
+      function markItemRead(item) {
+        item.setAttribute('data-unread', 'false');
+        item.classList.add('opacity-80');
+        var dot = item.querySelector('.unread-dot');
+        if (dot) {
+          dot.classList.remove('bg-forest-green');
+          dot.classList.add('bg-light-outline-variant');
+        }
+        var btn = item.querySelector('.mark-read-btn');
+        if (btn) {
+          var span = document.createElement('span');
+          span.className = 'font-label text-label-sm text-light-on-surface-variant shrink-0';
+          span.textContent = 'Read';
+          btn.replaceWith(span);
+        }
+      }
+
+      if (notificationsList) {
+        notificationsList.addEventListener('click', function (e) {
+          var btn = e.target.closest('.mark-read-btn');
+          if (btn) {
+            markItemRead(btn.closest('.notification-item'));
+            updateUnreadCount();
+          }
+        });
+      }
+
+      if (markAllBtn) {
+        markAllBtn.addEventListener('click', function () {
+          notificationsList.querySelectorAll('.notification-item[data-unread="true"]').forEach(markItemRead);
+          updateUnreadCount();
+        });
+      }
+
+      // Password Visibility Toggles & Change Password Validation
+      document.querySelectorAll('.toggle-pw-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = btn.getAttribute('data-toggle-pw');
+          var input = document.getElementById(targetId);
+          var icon = btn.querySelector('.material-symbols-outlined');
+          if (!input) return;
+          var isPw = input.type === 'password';
+          input.type = isPw ? 'text' : 'password';
+          icon.textContent = isPw ? 'visibility_off' : 'visibility';
+        });
+      });
+
+      var securityForm = document.getElementById('security-form');
+      var securityFeedback = document.getElementById('security-feedback');
+      if (securityForm) {
+        securityForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var cur = document.getElementById('sec-current-pw').value;
+          var next = document.getElementById('sec-new-pw').value;
+          var conf = document.getElementById('sec-confirm-pw').value;
+
+          securityFeedback.classList.remove('hidden', 'bg-light-primary-container', 'text-light-on-primary-container', 'bg-error', 'text-warm-white');
+          if (!cur || next.length < 8 || next !== conf) {
+            securityFeedback.textContent = 'Please enter your current password and ensure the new password is at least 8 characters and matches confirmation.';
+            securityFeedback.classList.add('bg-error', 'text-warm-white');
+          } else {
+            securityFeedback.textContent = 'Your password has been updated.';
+            securityFeedback.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+            securityForm.reset();
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+  <script src="app.js"></script>
+</body></html>

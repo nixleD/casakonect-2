@@ -1,0 +1,1116 @@
+﻿<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Marketplace â€” CasaKonect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navigation Shell (Consistent with Homepage, Explore Marketplace active) -->
+    <header id="site-header" class="sticky top-0 z-50 bg-light-surface/95 backdrop-blur-md border-b border-light-outline-variant text-light-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <nav aria-label="Primary Navigation" class="flex items-center justify-between gap-gutter-md py-gutter-md">
+
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green rounded-full">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <!-- Center Links (Desktop) -->
+          <ul class="hidden lg:flex items-center gap-gutter-lg">
+            <li>
+              <a href="index.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Home</a>
+            </li>
+            <li>
+              <a href="#top" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-forest-green border-b-2 border-champagne-gold pb-1">Explore Marketplace</a>
+            </li>
+            <li>
+              <a href="#category-strip" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Categories</a>
+            </li>
+            <li>
+              <a href="index.html#become-vendor" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Become a Vendor</a>
+            </li>
+          </ul>
+
+          <!-- Utility Actions -->
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <a href="login_registration.html" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full text-near-black hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+            </a>
+
+            <button id="cart-btn" type="button" aria-label="Shopping cart with 2 items" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-forest-green text-warm-white hover:bg-deep-forest transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">shopping_bag</span>
+              <span id="cart-count" data-design-text-token="label-md" class="absolute -top-1 -right-1 inline-flex items-center justify-center w-5 h-5 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-md tabular-nums">2</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. COMPACT MARKETPLACE INTRODUCTION + PROMINENT SEARCH -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-xs">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black text-balance">
+                Discover Something Worth Finding.
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Explore products from independent businesses and discover everything you need in one marketplace.
+              </p>
+            </div>
+
+            <!-- Prominent Glassmorphic Search Field -->
+            <form id="marketplace-search" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="w-full lg:max-w-md flex items-center gap-gutter-sm rounded-full bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant px-gutter-md py-gutter-sm shadow-sm focus-within:border-forest-green focus-within:ring-1 focus-within:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">search</span>
+              <input id="search-input" type="search" aria-label="Search products, categories, or vendors" placeholder="Search headphones, furniture, jackets, or stores..." class="w-full bg-transparent border-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 p-0">
+              <button type="submit" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-lg">Search</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. HORIZONTALLY SCROLLABLE CATEGORY NAVIGATION -->
+      <section id="category-strip" aria-label="Browse Categories" class="bg-light-surface border-b border-light-outline-variant py-gutter-md">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex items-center gap-gutter-sm">
+
+          <button id="cat-scroll-left" type="button" aria-label="Scroll categories left" class="hidden md:inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-near-black hover:border-forest-green transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          </button>
+
+          <div id="category-scroller" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar scroll-smooth py-gutter-xs flex-1">
+            <button type="button" data-cat="all" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">apps</span>
+              <span data-design-text-token="label-lg">All Categories</span>
+            </button>
+
+            <button type="button" data-cat="Electronics &amp; Technology" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Electronics &amp; Technology</span>
+            </button>
+
+            <button type="button" data-cat="Fashion &amp; Clothing" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Fashion &amp; Clothing</span>
+            </button>
+
+            <button type="button" data-cat="Home &amp; Furniture" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Home &amp; Furniture</span>
+            </button>
+
+            <button type="button" data-cat="Beauty &amp; Personal Care" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Beauty &amp; Personal Care</span>
+            </button>
+
+            <button type="button" data-cat="Vehicles &amp; Automotive" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Automobiles</span>
+            </button>
+
+            <button type="button" data-cat="Food &amp; Groceries" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Food &amp; Groceries</span>
+            </button>
+
+            <button type="button" data-cat="Sports &amp; Lifestyle" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Sports &amp; Lifestyle</span>
+            </button>
+
+            <button type="button" data-cat="Real Estate" class="cat-pill shrink-0 inline-flex items-center gap-gutter-sm px-gutter-sm pr-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black hover:border-forest-green font-label text-label-lg transition-colors duration-state-change">
+              <img src="images/storefront.jpg" alt class="w-7 h-7 rounded-full object-cover">
+              <span data-design-text-token="label-lg">Real Estate</span>
+            </button>
+          </div>
+
+          <button id="cat-scroll-right" type="button" aria-label="Scroll categories right" class="hidden md:inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-near-black hover:border-forest-green transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </button>
+
+        </div>
+      </section>
+
+      <!-- 3. MAIN DISCOVERY AREA: FILTER SIDEBAR + PRODUCT GRID -->
+      <section class="py-gutter-xl md:py-section-sm">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+
+          <!-- Mobile Filter Bar & Sort Row -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <button id="mobile-filter-btn" type="button" aria-expanded="false" aria-controls="filter-sidebar" class="lg:hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-near-black font-label text-label-lg hover:border-forest-green">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+                <span data-design-text-token="label-lg">Filters</span>
+              </button>
+              <p id="results-count" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">
+                Showing 12 of 12 products
+              </p>
+              <p id="search-criteria-summary" class="hidden font-body text-body-sm text-forest-green"></p>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <label for="sort-select" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hidden sm:inline">Sort by</label>
+              <select id="sort-select" aria-label="Sort products" class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                <option value="relevant">Most Relevant</option>
+                <option value="newest">Newest Arrivals</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="popular">Most Popular</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- LEFT FILTERING SIDEBAR (Desktop) / ACCESSIBLE PANEL (Mobile) -->
+            <aside id="filter-sidebar" aria-label="Product Filters" class="hidden lg:block lg:col-span-3 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg">
+              <div class="flex items-center justify-between pb-gutter-md mb-gutter-md border-b border-light-outline-variant">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-near-black">Filters</h2>
+                <button id="reset-filters-btn" type="button" class="font-label text-label-md text-forest-green hover:text-deep-forest">
+                  Reset Filters
+                </button>
+              </div>
+
+              <div class="flex flex-col gap-gutter-lg">
+
+                <!-- Category & Subcategory -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label for="filter-category" data-design-text-token="label-md" class="font-label text-label-md text-near-black">Category</label>
+                  <select id="filter-category" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <option value="all">All Categories</option>
+                    <option value="Electronics &amp; Technology">Electronics &amp; Technology</option>
+                    <option value="Fashion &amp; Clothing">Fashion &amp; Clothing</option>
+                    <option value="Home &amp; Furniture">Home &amp; Furniture</option>
+                    <option value="Beauty &amp; Personal Care">Beauty &amp; Personal Care</option>
+                    <option value="Vehicles &amp; Automotive">Vehicles &amp; Automotive</option>
+                    <option value="Food &amp; Groceries">Food &amp; Groceries</option>
+                    <option value="Sports &amp; Lifestyle">Sports &amp; Lifestyle</option>
+                    <option value="Real Estate">Real Estate</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-gutter-sm">
+                  <label for="filter-subcategory" data-design-text-token="label-md" class="font-label text-label-md text-near-black">Subcategory</label>
+                  <select id="filter-subcategory" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <option value="all">All Subcategories</option>
+                    <option value="Audio &amp; Mobile">Audio &amp; Mobile</option>
+                    <option value="Seating &amp; Lighting">Seating &amp; Lighting</option>
+                    <option value="Outerwear &amp; Accessories">Outerwear &amp; Accessories</option>
+                    <option value="Kitchen &amp; Pantry">Kitchen &amp; Pantry</option>
+                    <option value="Skincare &amp; Wellness">Skincare &amp; Wellness</option>
+                    <option value="Motors &amp; Property">Motors &amp; Property</option>
+                  </select>
+                </div>
+
+                <!-- Price Range + Currency -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-near-black">Price Range</span>
+                    <select id="filter-currency" aria-label="Currency" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant text-label-md text-near-black py-gutter-xs px-gutter-sm focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                      <option value="NGN" selected>NGN (₦)</option>
+                    <option value="USD">USD ($)</option>
+                      <option value="EUR">EUR (â‚¬)</option>
+                      <option value="GBP">GBP (Â£)</option>
+                    </select>
+                  </div>
+                  <div class="grid grid-cols-2 gap-gutter-sm">
+                    <input id="filter-min-price" type="number" min="0" placeholder="Min" aria-label="Minimum price" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black placeholder:text-light-on-surface-variant focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <input id="filter-max-price" type="number" min="0" placeholder="Max" aria-label="Maximum price" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black placeholder:text-light-on-surface-variant focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                  </div>
+                </div>
+
+                <!-- Vendor / Store -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label for="filter-vendor" data-design-text-token="label-md" class="font-label text-label-md text-near-black">Vendor / Store</label>
+                  <select id="filter-vendor" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <option value="all">All Independent Vendors</option>
+                    <option value="Nordic Sound">Nordic Sound</option>
+                    <option value="Atelier Kora">Atelier Kora</option>
+                    <option value="Solis Tailoring">Solis Tailoring</option>
+                    <option value="Verde Botanicals">Verde Botanicals</option>
+                    <option value="Milano Craft Co.">Milano Craft Co.</option>
+                    <option value="Kinetik Footwear">Kinetik Footwear</option>
+                  </select>
+                </div>
+
+                <!-- Condition -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label for="filter-condition" data-design-text-token="label-md" class="font-label text-label-md text-near-black">Product Condition</label>
+                  <select id="filter-condition" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <option value="all">Any Condition</option>
+                    <option value="New">Brand New</option>
+                    <option value="Refurbished">Certified Refurbished</option>
+                    <option value="Pre-Owned">Inspected Pre-Owned</option>
+                  </select>
+                </div>
+
+                <!-- Location -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label for="filter-location" data-design-text-token="label-md" class="font-label text-label-md text-near-black">Location</label>
+                  <select id="filter-location" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <option value="all">Worldwide</option>
+                    <option value="Europe">Europe</option>
+                    <option value="North America">North America</option>
+                    <option value="Africa">Africa</option>
+                    <option value="Asia-Pacific">Asia-Pacific</option>
+                  </select>
+                </div>
+
+                <!-- Availability -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-near-black">Availability</span>
+                  <label class="inline-flex items-center gap-gutter-sm text-body-sm text-light-on-surface-variant cursor-pointer">
+                    <input id="filter-instock" type="checkbox" class="rounded-sm border-light-outline text-forest-green focus:ring-forest-green">
+                    <span>In Stock &amp; Ready to Ship</span>
+                  </label>
+                </div>
+
+                <!-- Rating -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label for="filter-rating" data-design-text-token="label-md" class="font-label text-label-md text-near-black">Minimum Rating</label>
+                  <select id="filter-rating" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-sm text-near-black focus:border-forest-green focus:ring-1 focus:ring-forest-green">
+                    <option value="0">All Ratings</option>
+                    <option value="4.5">4.5 stars &amp; up</option>
+                    <option value="4.0">4.0 stars &amp; up</option>
+                  </select>
+                </div>
+
+              </div>
+            </aside>
+
+            <!-- RIGHT PRODUCT RESULTS GRID -->
+            <div class="lg:col-span-9 flex flex-col gap-gutter-xl">
+
+              <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-gutter-lg items-stretch">
+
+                <!-- Product 1: Headphones -->
+                <article data-category="Electronics &amp; Technology" data-subcategory="Audio &amp; Mobile" data-vendor="Nordic Sound" data-condition="New" data-location="Europe" data-rating="4.9" data-price="340" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/headphones.jpg" alt="Acoustic Headphones" class="w-full h-full object-cover">
+                    </a>
+                    <span data-design-text-token="label-md" class="absolute top-gutter-xs left-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md">-15%</span>
+                    <button type="button" aria-label="Save Acoustic Headphones" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Acoustic Headphones</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Nordic Sound</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="340" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦473,620.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.9 (128)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 2: Smartphone -->
+                <article data-category="Electronics &amp; Technology" data-subcategory="Audio &amp; Mobile" data-vendor="Nordic Sound" data-condition="New" data-location="Asia-Pacific" data-rating="4.8" data-price="980" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/technology.jpg" alt="Aether Smartphone" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Aether Smartphone" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Aether Smartphone</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Nordic Sound</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="980" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦1,365,140.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.8 (94)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 3: Oak Armchair -->
+                <article data-category="Home &amp; Furniture" data-subcategory="Seating &amp; Lighting" data-vendor="Atelier Kora" data-condition="New" data-location="Europe" data-rating="4.9" data-price="1290" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/armchair.jpg" alt="Oslo Oak Armchair" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Oslo Oak Armchair" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Oak Armchair</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Atelier Kora</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="1290" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦1,796,970.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.9 (67)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 4: Tailored Jacket -->
+                <article data-category="Fashion &amp; Clothing" data-subcategory="Outerwear &amp; Accessories" data-vendor="Solis Tailoring" data-condition="New" data-location="Europe" data-rating="4.7" data-price="310" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/fashion.jpg" alt="Wool Overshirt" class="w-full h-full object-cover">
+                    </a>
+                    <span data-design-text-token="label-md" class="absolute top-gutter-xs left-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-md">New</span>
+                    <button type="button" aria-label="Save Wool Overshirt" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Wool Overshirt</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Solis Tailoring</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="310" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦431,830.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.7 (52)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 5: Dress Watch -->
+                <article data-category="Fashion &amp; Clothing" data-subcategory="Outerwear &amp; Accessories" data-vendor="Solis Tailoring" data-condition="New" data-location="Europe" data-rating="4.9" data-price="680" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/fashion.jpg" alt="Meridian Watch" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Meridian Watch" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Meridian Watch</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Solis Tailoring</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="680" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦947,240.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.9 (41)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 6: Botanical Facial Oil -->
+                <article data-category="Beauty &amp; Personal Care" data-subcategory="Skincare &amp; Wellness" data-vendor="Verde Botanicals" data-condition="New" data-location="North America" data-rating="4.8" data-price="92" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/skincare.jpg" alt="Botanical Facial Oil" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Botanical Facial Oil" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Facial Oil</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Verde Botanicals</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="92" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦128,156.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.8 (214)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 7: Espresso Machine -->
+                <article data-category="Home &amp; Furniture" data-subcategory="Kitchen &amp; Pantry" data-vendor="Milano Craft Co." data-condition="New" data-location="Europe" data-rating="4.9" data-price="845" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/espresso.jpg" alt="Barista Espresso" class="w-full h-full object-cover">
+                    </a>
+                    <span data-design-text-token="label-md" class="absolute top-gutter-xs left-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-forest-green text-warm-white font-label text-label-md">-10%</span>
+                    <button type="button" aria-label="Save Barista Espresso" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Barista Espresso</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Milano Craft Co.</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="845" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦1,177,085.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.9 (83)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 8: Countertop Blender -->
+                <article data-category="Home &amp; Furniture" data-subcategory="Kitchen &amp; Pantry" data-vendor="Milano Craft Co." data-condition="Refurbished" data-location="North America" data-rating="4.6" data-price="240" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/technology.jpg" alt="Pro Blender" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Pro Blender" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Pro Blender</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Milano Craft Co.</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="240" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦334,320.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.6 (39)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 9: Artisanal Olive Oil -->
+                <article data-category="Food &amp; Groceries" data-subcategory="Kitchen &amp; Pantry" data-vendor="Verde Botanicals" data-condition="New" data-location="Europe" data-rating="4.9" data-price="48" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/groceries.jpg" alt="Olive Oil Duo" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Olive Oil Duo" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Olive Oil Duo</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Verde Botanicals</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="48" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦66,864.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.9 (176)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 10: Suede Sneakers -->
+                <article data-category="Sports &amp; Lifestyle" data-subcategory="Outerwear &amp; Accessories" data-vendor="Kinetik Footwear" data-condition="New" data-location="North America" data-rating="4.7" data-price="165" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/fashion.jpg" alt="Suede Sneakers" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Suede Sneakers" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Suede Sneakers</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Kinetik Footwear</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="165" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦229,845.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.7 (112)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 11: Electric Grand Tourer -->
+                <article data-category="Vehicles &amp; Automotive" data-subcategory="Motors &amp; Property" data-vendor="Nordic Sound" data-condition="Pre-Owned" data-location="Europe" data-rating="4.9" data-price="48500" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/automotive.jpg" alt="Electric GT" class="w-full h-full object-cover">
+                    </a>
+                    <span data-design-text-token="label-md" class="absolute top-gutter-xs left-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-md">Certified</span>
+                    <button type="button" aria-label="Save Electric GT" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Electric GT</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Nordic Motors</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="48500" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦67,560,500.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.9 (18)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Product 12: Architectural Residence -->
+                <article data-category="Real Estate" data-subcategory="Motors &amp; Property" data-vendor="Atelier Kora" data-condition="New" data-location="Africa" data-rating="4.8" data-price="320000" data-stock="true" class="product-card h-full flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-sm md:p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                  <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-sm">
+                    <a href="product_details.html" class="block w-full h-full">
+                      <img src="images/automotive.jpg" alt="Timber Villa" class="w-full h-full object-cover">
+                    </a>
+                    <button type="button" aria-label="Save Timber Villa" class="fav-btn absolute top-gutter-xs right-gutter-xs inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-near-black hover:text-forest-green">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                    </button>
+                  </div>
+                  <div class="flex flex-col flex-1 justify-between gap-gutter-xs min-w-0">
+                    <div class="min-w-0">
+                      <a href="product_details.html" data-design-text-token="title-md" class="font-title text-title-md text-near-black hover:text-forest-green block truncate">Timber Villa</a>
+                      <div class="flex items-center gap-gutter-xs mt-gutter-xs text-body-sm text-light-on-surface-variant">
+                        <span class="truncate">Kora Estates</span>
+                        <span class="material-symbols-outlined text-label-lg text-forest-green shrink-0" title="Verified Vendor" aria-label="Verified Vendor">verified</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs min-w-0">
+                      <span data-price-usd="320000" data-design-text-token="title-md" class="product-price font-title text-title-md text-forest-green tabular-nums truncate">₦445,760,000.00</span>
+                      <span class="inline-flex items-center gap-gutter-xs text-label-md sm:text-body-sm text-light-on-surface-variant tabular-nums shrink-0">
+                        <span class="material-symbols-outlined text-label-lg text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                        4.8 (14)
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+
+              <!-- Empty State (Shown when filters match 0 items) -->
+              <div id="empty-state" class="hidden rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-section-sm text-center">
+                <p data-design-text-token="title-lg" class="font-title text-title-lg text-near-black mb-gutter-xs">No matching products found</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-md">Try clearing a filter or broadening your price range.</p>
+                <button id="empty-reset-btn" type="button" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-warm-white font-label text-label-lg hover:bg-deep-forest">
+                  Reset All Filters
+                </button>
+              </div>
+
+              <!-- 4. PAGINATION / LOAD MORE -->
+              <div class="pt-gutter-md flex flex-col items-center gap-gutter-md border-t border-light-outline-variant">
+                <p id="pagination-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">
+                  Displaying 12 of 48 curated listings
+                </p>
+                <div class="flex items-center gap-gutter-md">
+                  <button id="load-more-btn" type="button" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full border border-forest-green text-forest-green font-label text-label-lg hover:bg-forest-green hover:text-warm-white transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Load More Products</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. POPULAR VENDORS STRIP -->
+      <section class="bg-light-surface-container-low py-section-sm border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-near-black">Popular Vendors</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Visit verified independent storefronts across CasaKonect.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <article class="flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest rounded-lg p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="images/headphones.jpg" alt="Nordic Sound" class="w-12 h-12 rounded-full object-cover shrink-0">
+                <div class="min-w-0">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black truncate">Nordic Sound</h3>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant block truncate">Audio &amp; Tech</span>
+                </div>
+              </div>
+              <a href="#top" class="font-label text-label-md text-forest-green hover:text-deep-forest shrink-0">View Store</a>
+            </article>
+
+            <article class="flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest rounded-lg p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="images/fashion.jpg" alt="Atelier Kora" class="w-12 h-12 rounded-full object-cover shrink-0">
+                <div class="min-w-0">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black truncate">Atelier Kora</h3>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant block truncate">Home &amp; Design</span>
+                </div>
+              </div>
+              <a href="#top" class="font-label text-label-md text-forest-green hover:text-deep-forest shrink-0">View Store</a>
+            </article>
+
+            <article class="flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest rounded-lg p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="images/fashion.jpg" alt="Solis Tailoring" class="w-12 h-12 rounded-full object-cover shrink-0">
+                <div class="min-w-0">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black truncate">Solis Tailoring</h3>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant block truncate">Fashion &amp; Craft</span>
+                </div>
+              </div>
+              <a href="#top" class="font-label text-label-md text-forest-green hover:text-deep-forest shrink-0">View Store</a>
+            </article>
+
+            <article class="flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest rounded-lg p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="images/skincare.jpg" alt="Verde Botanicals" class="w-12 h-12 rounded-full object-cover shrink-0">
+                <div class="min-w-0">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-near-black truncate">Verde Botanicals</h3>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant block truncate">Beauty &amp; Pantry</span>
+                </div>
+              </div>
+              <a href="#top" class="font-label text-label-md text-forest-green hover:text-deep-forest shrink-0">View Store</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Reused from CasaKonect Homepage) -->
+    <footer id="footer" class="bg-near-black text-warm-white py-section-sm border-t border-warm-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 gap-gutter-xl pb-section-sm border-b border-warm-white/15">
+
+          <!-- Brand Column -->
+          <div class="flex flex-col gap-gutter-md">
+            <a href="index.html" class="flex items-center gap-gutter-sm">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-white/80 max-w-sm">
+              Your Global Marketplace. Connecting independent vendors, artisans, and established businesses with buyers worldwide.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="#footer" aria-label="CasaKonect on Instagram" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Instagram</a>
+              <a href="#footer" aria-label="CasaKonect on LinkedIn" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">LinkedIn</a>
+              <a href="#footer" aria-label="CasaKonect on X" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">X</a>
+              <a href="#footer" aria-label="CasaKonect on Facebook" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Facebook</a>
+              <a href="#footer" aria-label="CasaKonect on TikTok" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">TikTok</a>
+            </div>
+          </div>
+
+          <!-- Marketplace Navigation -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Marketplace</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="index.html" class="hover:text-warm-white transition-colors duration-state-change">About CasaKonect</a></li>
+              <li><a href="#top" class="hover:text-warm-white transition-colors duration-state-change">Explore Marketplace</a></li>
+              <li><a href="#category-strip" class="hover:text-warm-white transition-colors duration-state-change">All Categories</a></li>
+              <li><a href="#product-grid" class="hover:text-warm-white transition-colors duration-state-change">Featured Products</a></li>
+            </ul>
+          </div>
+
+          <!-- Vendor Registration -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Vendors</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="index.html#become-vendor" class="hover:text-warm-white transition-colors duration-state-change">Become a Vendor</a></li>
+              <li><a href="customer_account.html" class="hover:text-warm-white transition-colors duration-state-change">Vendor Login</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Storefront Pricing</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Seller Guidelines</a></li>
+            </ul>
+          </div>
+
+          <!-- Customer Support & Company -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Support</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Customer Support</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Contact</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Buyer Protection</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Terms and Privacy</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-sm text-warm-white/70">
+          <span>&copy; 2025-2027 CasaKonect Global Marketplace. All rights reserved.</span>
+          <span>Operated worldwide â€¢ Multi-vendor commerce platform</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Filtering, Sorting, Currency & Category Scroller -->
+  <script>
+    (function () {
+      var catScroller = document.getElementById('category-scroller');
+      var catLeft = document.getElementById('cat-scroll-left');
+      var catRight = document.getElementById('cat-scroll-right');
+      if (catScroller) {
+        ['all', 'Real Estate', 'Vehicles & Automotive', 'Electronics & Technology', 'Fashion & Clothing', 'Home & Furniture', 'Beauty & Personal Care', 'Food & Groceries', 'Sports & Lifestyle'].forEach(function (category) {
+          var pill = Array.prototype.find.call(catScroller.querySelectorAll('.cat-pill'), function (candidate) {
+            return candidate.getAttribute('data-cat') === category;
+          });
+          if (pill) catScroller.appendChild(pill);
+        });
+      }
+      if (catLeft && catScroller) catLeft.addEventListener('click', function () { catScroller.scrollBy({ left: -260, behavior: 'smooth' }); });
+      if (catRight && catScroller) catRight.addEventListener('click', function () { catScroller.scrollBy({ left: 260, behavior: 'smooth' }); });
+
+      var mobileFilterBtn = document.getElementById('mobile-filter-btn');
+      var filterSidebar = document.getElementById('filter-sidebar');
+      if (mobileFilterBtn && filterSidebar) {
+        mobileFilterBtn.addEventListener('click', function () {
+          var isHidden = filterSidebar.classList.contains('hidden');
+          filterSidebar.classList.toggle('hidden');
+          mobileFilterBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+
+      var searchInput = document.getElementById('search-input');
+      var searchForm = document.getElementById('marketplace-search');
+      var filterCategory = document.getElementById('filter-category');
+      var filterSubcategory = document.getElementById('filter-subcategory');
+      var filterVendor = document.getElementById('filter-vendor');
+      var filterCondition = document.getElementById('filter-condition');
+      var filterLocation = document.getElementById('filter-location');
+      var filterRating = document.getElementById('filter-rating');
+      var filterMinPrice = document.getElementById('filter-min-price');
+      var filterMaxPrice = document.getElementById('filter-max-price');
+      var filterCurrency = document.getElementById('filter-currency');
+      var filterInStock = document.getElementById('filter-instock');
+      var sortSelect = document.getElementById('sort-select');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var emptyResetBtn = document.getElementById('empty-reset-btn');
+      var emptyState = document.getElementById('empty-state');
+      var resultsCount = document.getElementById('results-count');
+      var productGrid = document.getElementById('product-grid');
+      var catPills = document.querySelectorAll('.cat-pill');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.product-card'));
+      var rates = { NGN: { sym: '₦', mul: 1393 }, USD: { sym: '$', mul: 1 }, EUR: { sym: '\u20AC', mul: 0.92 }, GBP: { sym: '\u00A3', mul: 0.79 } };
+
+      function formatPrices() {
+        var cur = filterCurrency ? filterCurrency.value : 'NGN';
+        var r = rates[cur] || rates.NGN;
+        document.querySelectorAll('.product-price').forEach(function (el) {
+          var usd = parseFloat(el.getAttribute('data-price-usd')) || 0;
+          var val = usd * r.mul;
+          el.textContent = r.sym + val.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        });
+      }
+
+      function applyFilters() {
+        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var cat = filterCategory ? filterCategory.value : 'all';
+        var sub = filterSubcategory ? filterSubcategory.value : 'all';
+        var ven = filterVendor ? filterVendor.value : 'all';
+        var cond = filterCondition ? filterCondition.value : 'all';
+        var loc = filterLocation ? filterLocation.value : 'all';
+        var minR = parseFloat(filterRating ? filterRating.value : '0') || 0;
+        var selectedRate = rates[filterCurrency ? filterCurrency.value : 'NGN'] || rates.NGN;
+         var minP = (parseFloat(filterMinPrice ? filterMinPrice.value : '') || 0) / selectedRate.mul;
+        var requestedMax = parseFloat(filterMaxPrice ? filterMaxPrice.value : '');
+         var maxP = isNaN(requestedMax) ? Infinity : requestedMax / selectedRate.mul;
+        var stockOnly = filterInStock ? filterInStock.checked : false;
+
+        var visible = 0;
+        cards.forEach(function (card) {
+          var text = card.textContent.toLowerCase();
+          var cCat = card.getAttribute('data-category');
+          var cSub = card.getAttribute('data-subcategory');
+          var cVen = card.getAttribute('data-vendor');
+          var cCond = card.getAttribute('data-condition');
+          var cLoc = card.getAttribute('data-location');
+          var cRat = parseFloat(card.getAttribute('data-rating')) || 0;
+          var cPri = parseFloat(card.getAttribute('data-price')) || 0;
+          var cStock = card.getAttribute('data-stock') === 'true';
+
+          var show = (!q || text.indexOf(q) !== -1) &&
+            (cat === 'all' || cCat === cat) &&
+            (sub === 'all' || cSub === sub) &&
+            (ven === 'all' || cVen === ven) &&
+            (cond === 'all' || cCond === cond) &&
+            (loc === 'all' || cLoc === loc) &&
+            (cRat >= minR) &&
+            (cPri >= minP && cPri <= maxP) &&
+            (!stockOnly || cStock);
+
+          card.classList.toggle('hidden', !show);
+          if (show) visible += 1;
+        });
+
+        if (resultsCount) resultsCount.textContent = 'Showing ' + visible + ' of ' + cards.length + ' products';
+        if (emptyState) emptyState.classList.toggle('hidden', visible > 0);
+      }
+
+      function sortCards() {
+        if (!productGrid || !sortSelect) return;
+        var mode = sortSelect.value;
+        var sorted = cards.slice().sort(function (a, b) {
+          var pa = parseFloat(a.getAttribute('data-price')) || 0;
+          var pb = parseFloat(b.getAttribute('data-price')) || 0;
+          var ra = parseFloat(a.getAttribute('data-rating')) || 0;
+          var rb = parseFloat(b.getAttribute('data-rating')) || 0;
+          if (mode === 'price-asc') return pa - pb;
+          if (mode === 'price-desc') return pb - pa;
+          if (mode === 'popular') return rb - ra;
+          if (mode === 'newest') return cards.indexOf(b) - cards.indexOf(a);
+          return 0;
+        });
+        sorted.forEach(function (c) { productGrid.appendChild(c); });
+      }
+
+      function resetAll() {
+        if (searchInput) searchInput.value = '';
+        if (filterCategory) filterCategory.value = 'all';
+        if (filterSubcategory) filterSubcategory.value = 'all';
+        if (filterVendor) filterVendor.value = 'all';
+        if (filterCondition) filterCondition.value = 'all';
+        if (filterLocation) filterLocation.value = 'all';
+        if (filterRating) filterRating.value = '0';
+        if (filterMinPrice) filterMinPrice.value = '';
+        if (filterMaxPrice) filterMaxPrice.value = '';
+        if (filterInStock) filterInStock.checked = false;
+        catPills.forEach(function (p) {
+          var isAll = p.getAttribute('data-cat') === 'all';
+          p.classList.toggle('bg-forest-green', isAll);
+          p.classList.toggle('text-warm-white', isAll);
+          p.classList.toggle('bg-light-surface-container-lowest', !isAll);
+          p.classList.toggle('text-near-black', !isAll);
+        });
+        applyFilters();
+      }
+
+      catPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var selected = pill.getAttribute('data-cat');
+          if (filterCategory) filterCategory.value = selected;
+          catPills.forEach(function (p) {
+            var active = p === pill;
+            p.classList.toggle('bg-forest-green', active);
+            p.classList.toggle('text-warm-white', active);
+            p.classList.toggle('bg-light-surface-container-lowest', !active);
+            p.classList.toggle('text-near-black', !active);
+          });
+          applyFilters();
+        });
+      });
+
+      if (searchForm) searchForm.addEventListener('submit', function (e) { e.preventDefault(); applyFilters(); });
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      [filterCategory, filterSubcategory, filterVendor, filterCondition, filterLocation, filterRating, filterMinPrice, filterMaxPrice, filterInStock].forEach(function (el) {
+        if (el) el.addEventListener('change', applyFilters);
+      });
+      if (filterCurrency) filterCurrency.addEventListener('change', formatPrices);
+      if (sortSelect) sortSelect.addEventListener('change', sortCards);
+      if (resetBtn) resetBtn.addEventListener('click', resetAll);
+      if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetAll);
+
+      document.querySelectorAll('.fav-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var icon = btn.querySelector('.material-symbols-outlined');
+          var active = btn.classList.toggle('text-error');
+          if (icon) icon.style.fontVariationSettings = active ? "'FILL' 1" : "'FILL' 0";
+        });
+      });
+    })();
+  </script>
+
+
+
+  <script src="app.js"></script>
+</body></html>

@@ -1,0 +1,1285 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CasaKonect — Your Global Marketplace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#123D31',
+        'deep-forest': '#0B1B14',
+        'champagne-gold': '#C8B288',
+        'on-champagne-gold': '#0B1B14',
+        'warm-white': '#F7F5F0',
+        'near-black': '#0C1210',
+        'success': '#1B6B4A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6212',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123D31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2ECE8',
+        'light-on-primary-container': '#0B1B14',
+        'light-secondary': '#6D5C39',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8E0B3',
+        'light-on-secondary-container': '#3C2E0F',
+        'light-background': '#F7F5F0',
+        'light-on-background': '#0C1210',
+        'light-surface': '#F7F5F0',
+        'light-on-surface': '#0C1210',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE8',
+        'light-surface-container': '#ECE8DF',
+        'light-surface-container-high': '#E5E0D5',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#D4D8D4',
+        'light-inverse-surface': '#0B1B14',
+        'light-inverse-on-surface': '#F7F5F0',
+        'dark-primary': '#A4D0BF',
+        'dark-on-primary': '#0A372B',
+        'dark-primary-container': '#123D31',
+        'dark-on-primary-container': '#E2ECE8',
+        'dark-secondary': '#C8B288',
+        'dark-on-secondary': '#0B1B14',
+        'dark-secondary-container': '#544523',
+        'dark-on-secondary-container': '#F8E0B3',
+        'dark-background': '#0B1B14',
+        'dark-on-background': '#F7F5F0',
+        'dark-surface': '#0B1B14',
+        'dark-on-surface': '#F7F5F0',
+        'dark-surface-container-lowest': '#08140F',
+        'dark-surface-container-low': '#10241C',
+        'dark-surface-container': '#123D31',
+        'dark-surface-container-high': '#1B4A3C',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8B938E',
+        'dark-outline-variant': '#2A473C',
+        'dark-inverse-surface': '#F7F5F0',
+        'dark-inverse-on-surface': '#0C1210',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'hero-slide': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @media (max-width: 1199px) {
+      main.flex-1 {
+        display: flex;
+        flex-direction: column;
+      }
+      #hero { order: 1; }
+      #marketplace-search { order: 2; }
+      #categories { order: 3; }
+      #trending { order: 4; }
+      #buyer-guide { order: 5; }
+      #vendors { order: 6; }
+      #recently-added { order: 7; }
+      #become-vendor { order: 8; }
+      #categories {
+        scroll-margin-top: 4rem;
+      }
+      #categories > div > div:first-child {
+        margin-bottom: 1rem;
+      }
+      #categories .grid {
+        gap: 0.5rem;
+      }
+      #categories .department-card,
+      #categories .category-trending-shortcut,
+      #categories .category-post-ad {
+        min-width: 0;
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+      }
+      #categories .department-card summary img {
+        height: 2.75rem;
+        border-radius: 0.375rem;
+      }
+      #categories .department-card summary > span:first-of-type {
+        margin-top: 0.375rem;
+        font-size: 0.7rem;
+        line-height: 1.15;
+      }
+      #categories .department-card summary > span:last-child {
+        display: none;
+      }
+      #categories .department-card ul {
+        margin-top: 0.5rem;
+        padding-top: 0.5rem;
+        font-size: 0.7rem;
+      }
+    }
+    @media (min-width: 768px) and (max-width: 1199px) {
+      #categories .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      #categories .department-card summary img {
+        height: 3.25rem;
+      }
+    }
+    @media (max-width: 767px) {
+      #categories .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      #categories .category-trending-shortcut,
+      #categories .category-post-ad {
+        min-height: 4.65rem;
+        padding: 0.35rem;
+      }
+      #categories .department-card {
+        padding: 0.35rem;
+      }
+      #categories .department-card summary img {
+        height: 2.25rem;
+      }
+      #categories .department-card summary > span:first-of-type {
+        font-size: 0.65rem;
+      }
+      #categories .category-trending-shortcut > span:first-child,
+      #categories .category-post-ad > span:first-child {
+        width: 2rem;
+        height: 2rem;
+        font-size: 0.9rem;
+      }
+    }
+    @media (min-width: 768px) and (max-width: 1199px) {
+      main.flex-1 {
+        display: block;
+      }
+      #categories > div > div:first-child {
+        margin-bottom: 3rem;
+      }
+      #categories .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.75rem;
+      }
+      #categories .department-card {
+        padding: 1rem;
+        border-radius: 24px;
+      }
+      #categories .department-card summary img {
+        height: 6rem;
+        border-radius: 8px;
+      }
+      #categories .department-card summary > span:first-of-type {
+        margin-top: 0.75rem;
+        font-size: 1rem;
+        line-height: 1.5rem;
+      }
+      #categories .department-card summary > span:last-child {
+        display: block;
+        margin-top: 0.25rem;
+        font-size: 0.8125rem;
+        line-height: 1.25rem;
+      }
+      #categories .department-card ul {
+        margin-top: 0.75rem;
+        padding-top: 0.75rem;
+        font-size: 0.8125rem;
+        line-height: 1.25rem;
+      }
+    }
+    @media (min-width: 1024px) and (max-width: 1199px) {
+      #categories .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.03);
+      transition: opacity 1300ms ease-in-out, transform 6200ms linear;
+      will-change: opacity, transform;
+    }
+    .hero-slide.is-active {
+      opacity: 1;
+      transform: scale(1.12) translate3d(-1.2%, -0.8%, 0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slide { transition: opacity 450ms ease; transform: none; }
+      .hero-slide.is-active { transform: none; }
+    }
+    .akaru-morph {
+      transition: left 680ms cubic-bezier(0.22, 1, 0.36, 1), top 680ms cubic-bezier(0.22, 1, 0.36, 1), width 680ms cubic-bezier(0.22, 1, 0.36, 1), height 680ms cubic-bezier(0.22, 1, 0.36, 1), background-color 680ms ease;
+    }
+    .akaru-morph-slow {
+      transition: left 850ms cubic-bezier(0.22, 1, 0.36, 1), top 850ms cubic-bezier(0.22, 1, 0.36, 1), width 850ms cubic-bezier(0.22, 1, 0.36, 1), height 850ms cubic-bezier(0.22, 1, 0.36, 1), background-color 850ms ease;
+    }
+    .akaru-morph-mid {
+      transition: left 700ms cubic-bezier(0.22, 1, 0.36, 1), top 700ms cubic-bezier(0.22, 1, 0.36, 1), width 700ms cubic-bezier(0.22, 1, 0.36, 1), height 700ms cubic-bezier(0.22, 1, 0.36, 1), background-color 700ms ease;
+    }
+    .akaru-morph-img {
+      transition: left 760ms cubic-bezier(0.22, 1, 0.36, 1), top 760ms cubic-bezier(0.22, 1, 0.36, 1), width 760ms cubic-bezier(0.22, 1, 0.36, 1), height 760ms cubic-bezier(0.22, 1, 0.36, 1), transform 760ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .akaru-morph-fast {
+      transition: left 560ms cubic-bezier(0.22, 1, 0.36, 1), top 560ms cubic-bezier(0.22, 1, 0.36, 1), width 560ms cubic-bezier(0.22, 1, 0.36, 1), height 560ms cubic-bezier(0.22, 1, 0.36, 1), background-color 560ms ease, color 560ms ease;
+    }
+    .akaru-morph-type {
+      transition: left 640ms cubic-bezier(0.22, 1, 0.36, 1), top 640ms cubic-bezier(0.22, 1, 0.36, 1), width 640ms cubic-bezier(0.22, 1, 0.36, 1), height 640ms cubic-bezier(0.22, 1, 0.36, 1), background-color 640ms ease, color 640ms ease;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .akaru-morph, .akaru-morph-slow, .akaru-morph-mid, .akaru-morph-img, .akaru-morph-fast, .akaru-morph-type {
+        transition: none;
+      }
+    }
+    /* Brand-led loading interlude, inspired by Dogstudio's motion-forward introductions. */
+    body.is-loading { overflow: hidden; }
+    #site-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      color: #123D31;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(200, 178, 136, 0.16), transparent 30rem),
+        #F7F5F0;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 480ms;
+    }
+    #site-loader::before,
+    #site-loader::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 46%;
+      width: min(72vw, 30rem);
+      aspect-ratio: 1;
+      border: 1px solid rgba(18, 61, 49, 0.09);
+      border-radius: 50%;
+      transform: translate(-50%, -50%) scale(0.82);
+      animation: loader-ring-in 1.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    #site-loader::after {
+      width: min(56vw, 23rem);
+      border-color: rgba(200, 178, 136, 0.38);
+      animation-delay: 90ms;
+    }
+    .loader-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      width: min(88vw, 34rem);
+      flex-direction: column;
+      align-items: center;
+      transform: translateY(-1.2rem);
+    }
+    .loader-kicker,
+    .loader-tagline,
+    .loader-meta {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      text-transform: uppercase;
+    }
+    .loader-kicker {
+      margin-bottom: clamp(1.25rem, 4vh, 2.25rem);
+      color: #6D5C39;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      opacity: 0;
+      animation: loader-rise-in 650ms 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .loader-logo-frame {
+      position: relative;
+      display: grid;
+      width: 100%;
+      place-items: center;
+    }
+    .loader-logo-frame::before,
+    .loader-logo-frame::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      width: clamp(1rem, 7vw, 4rem);
+      height: 1px;
+      background: #C8B288;
+      transform: scaleX(0);
+      animation: loader-rule-in 700ms 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .loader-logo-frame::before { right: calc(100% + 0.5rem); transform-origin: right; }
+    .loader-logo-frame::after { left: calc(100% + 0.5rem); transform-origin: left; }
+    .loader-logo {
+      display: block;
+      width: min(78vw, 27rem);
+      height: auto;
+      clip-path: inset(0 100% 0 0);
+      transform: scale(0.96);
+      animation: loader-logo-reveal 1050ms 220ms cubic-bezier(0.77, 0, 0.18, 1) forwards;
+    }
+    .loader-tagline {
+      margin-top: clamp(1.2rem, 4vh, 2rem);
+      color: #414845;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      opacity: 0;
+      animation: loader-rise-in 700ms 620ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .loader-progress {
+      position: relative;
+      width: min(52vw, 15rem);
+      height: 2px;
+      margin-top: clamp(2rem, 7vh, 3.5rem);
+      overflow: hidden;
+      background: rgba(18, 61, 49, 0.12);
+    }
+    .loader-progress-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: #C8B288;
+      transform: scaleX(0);
+      transform-origin: left center;
+      animation: loader-progress 3.2s 80ms cubic-bezier(0.7, 0, 0.3, 1) forwards;
+    }
+    .loader-meta {
+      display: flex;
+      width: min(52vw, 15rem);
+      justify-content: space-between;
+      margin-top: 0.7rem;
+      color: #717975;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+    }
+    .loader-percent { color: #123D31; font-variant-numeric: tabular-nums; }
+    #site-loader.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+    @keyframes loader-logo-reveal {
+      0% { clip-path: inset(0 100% 0 0); transform: scale(0.96); }
+      68% { clip-path: inset(0 0 0 0); transform: scale(1.015); }
+      100% { clip-path: inset(0 0 0 0); transform: scale(1); }
+    }
+    @keyframes loader-ring-in {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(0.82) rotate(-24deg); }
+      100% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(0); }
+    }
+    @keyframes loader-rise-in {
+      from { opacity: 0; transform: translateY(9px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes loader-rule-in { to { transform: scaleX(1); } }
+    @keyframes loader-progress { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      #site-loader::before, #site-loader::after, .loader-kicker, .loader-logo-frame::before,
+      .loader-logo-frame::after, .loader-logo, .loader-tagline, .loader-progress-fill {
+        animation-duration: 1ms;
+        animation-delay: 0ms;
+      }
+      #site-loader { transition-duration: 250ms; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-warm-white">
+
+  <div id="site-loader" role="status" aria-live="polite" aria-label="CasaKonect is loading">
+    <div class="loader-content">
+      <span class="loader-kicker">A marketplace, reimagined</span>
+      <div class="loader-logo-frame">
+        <img class="loader-logo" src="images/casakonect%20logo2.png" alt="CasaKonect">
+      </div>
+      <span class="loader-tagline">From search to sold</span>
+      <div class="loader-progress" role="progressbar" aria-label="Loading CasaKonect" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="loader-progress-fill"></span>
+      </div>
+      <div class="loader-meta"><span>Curating your experience</span><span class="loader-percent">00</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var loader = document.getElementById('site-loader');
+      if (!loader) return;
+      var progress = loader.querySelector('[role="progressbar"]');
+      var percent = loader.querySelector('.loader-percent');
+      var started = performance.now();
+      document.body.classList.add('is-loading');
+      var ticker = window.setInterval(function () {
+        var amount = Math.min(100, Math.floor(((performance.now() - started) / 3250) * 100));
+        if (percent) percent.textContent = String(amount).padStart(2, '0');
+        if (progress) progress.setAttribute('aria-valuenow', String(amount));
+        if (amount >= 100) window.clearInterval(ticker);
+      }, 35);
+      window.setTimeout(function () {
+        loader.classList.add('is-leaving');
+        document.body.classList.remove('is-loading');
+        window.setTimeout(function () { loader.remove(); }, 520);
+      }, 3250);
+    })();
+  </script>
+
+  <div class="min-h-[1024px] flex flex-col pb-20 md:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Clean, Understated Navigation Bar Above Hero -->
+    <header id="site-header" class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant text-light-on-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <nav aria-label="Primary Navigation" class="flex items-center justify-between gap-gutter-md py-gutter-md">
+
+          <!-- Logo -->
+          <a href="#hero" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green rounded-full">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+
+          <!-- Center Links (Desktop) -->
+          <ul class="hidden lg:flex items-center gap-gutter-lg">
+            <li>
+              <a href="#hero" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Home</a>
+            </li>
+            <li>
+              <a href="explore_marketplace.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Explore Marketplace</a>
+            </li>
+            <li>
+              <a href="explore_marketplace.html#category-strip" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Categories</a>
+            </li>
+            <li>
+              <a href="vendor_registration.html" data-design-text-token="label-lg" class="font-label text-label-lg text-near-black hover:text-forest-green transition-colors duration-state-change">Become a Vendor</a>
+            </li>
+          </ul>
+
+          <!-- Utility Actions -->
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <div id="language-menu" class="relative">
+              <button id="language-menu-button" type="button" aria-label="Choose language" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-1 px-2 py-1 font-label text-label-md text-near-black hover:text-forest-green transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">language</span>
+                <span id="selected-language-label">EN</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="language-menu-panel" role="menu" class="hidden absolute right-0 top-full z-50 mt-2 w-44 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-1 shadow-lg">
+                <button type="button" role="menuitemradio" aria-checked="true" data-language-value="en" class="language-option w-full rounded-sm px-3 py-2 text-left font-label text-label-md text-near-black hover:bg-light-surface-container-low">English</button>
+                <button type="button" role="menuitemradio" aria-checked="false" data-language-value="efi-ibb" class="language-option w-full rounded-sm px-3 py-2 text-left font-label text-label-md text-near-black hover:bg-light-surface-container-low">Efik / Ibibio</button>
+                <button type="button" role="menuitemradio" aria-checked="false" data-language-value="ig" class="language-option w-full rounded-sm px-3 py-2 text-left font-label text-label-md text-near-black hover:bg-light-surface-container-low">Igbo</button>
+                <button type="button" role="menuitemradio" aria-checked="false" data-language-value="ha" class="language-option w-full rounded-sm px-3 py-2 text-left font-label text-label-md text-near-black hover:bg-light-surface-container-low">Hausa</button>
+                <button type="button" role="menuitemradio" aria-checked="false" data-language-value="yo" class="language-option w-full rounded-sm px-3 py-2 text-left font-label text-label-md text-near-black hover:bg-light-surface-container-low">Yoruba</button>
+              </div>
+              <select id="language-select" aria-hidden="true" tabindex="-1" class="hidden">
+                <option value="en">English</option><option value="efi-ibb">Efik / Ibibio</option><option value="ig">Igbo</option><option value="ha">Hausa</option><option value="yo">Yoruba</option>
+              </select>
+            </div>
+            <a href="login_registration.html" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full text-near-black hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+            </a>
+
+            <button id="cart-btn" type="button" aria-label="Shopping cart with 2 items" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-forest-green text-warm-white hover:bg-deep-forest transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">shopping_bag</span>
+              <span id="cart-count" data-design-text-token="label-md" class="absolute -top-1 -right-1 inline-flex items-center justify-center w-5 h-5 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-md tabular-nums">2</span>
+            </button>
+          </div>
+        </nav>
+
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION: Fixed copy with a crossfading background slideshow -->
+      <section id="hero" aria-label="CasaKonect marketplace" class="relative isolate min-h-[420px] overflow-hidden bg-deep-forest sm:min-h-[480px] md:min-h-[560px]">
+        <div class="hero-slideshow absolute inset-0" aria-hidden="true">
+          <img id="hero-slide-a" class="hero-slide is-active" src="images/real-estate-hero.jpg" alt="" fetchpriority="high" style="object-position: center 54%;">
+          <img id="hero-slide-b" class="hero-slide" src="images/automotive.jpg" alt="" style="object-position: center 55%;">
+        </div>
+        <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,18,13,0.88)_0%,rgba(5,18,13,0.72)_42%,rgba(5,18,13,0.22)_100%)]" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-deep-forest/35 via-transparent to-deep-forest/10" aria-hidden="true"></div>
+        <div class="relative mx-auto flex min-h-[420px] max-w-7xl items-center px-gutter-md py-14 sm:min-h-[480px] md:min-h-[560px] md:px-page-margin md:py-20">
+          <div class="max-w-2xl text-white">
+            <p class="mb-4 font-label text-label-md uppercase tracking-[0.22em] text-champagne-gold sm:text-label-lg">From Search to Sold</p>
+            <h1 class="max-w-2xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-balance sm:text-5xl md:text-6xl">One marketplace.<br class="hidden sm:block"> Every possibility.</h1>
+            <p class="mt-5 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg md:mt-6">Discover homes, vehicles, gadgets, and more. Find what you need and connect with sellers across Nigeria.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="marketplace-search" class="bg-light-surface-container-low py-gutter-sm md:py-gutter-md">
+        <div class="max-w-3xl mx-auto px-gutter-md md:px-page-margin">
+          <form id="global-search-form" action="explore_marketplace.html" method="get" role="search" class="grid grid-cols-[minmax(7.25rem,0.42fr)_minmax(0,1fr)] sm:grid-cols-[minmax(8.5rem,0.36fr)_minmax(0,1fr)] md:grid-cols-[minmax(10rem,0.3fr)_minmax(0,1fr)] gap-1 sm:gap-2">
+            <label class="flex min-w-0 items-center gap-1 rounded border border-light-outline-variant bg-white px-1.5 py-1 text-light-on-surface-variant shadow-sm sm:px-2 focus-within:border-forest-green focus-within:ring-2 focus-within:ring-forest-green/15">
+              <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              <span class="sr-only">Location</span>
+              <select id="location-select" name="location" class="w-full min-w-0 border-0 bg-transparent py-0.5 text-[11px] text-near-black focus:ring-0 sm:text-body-sm"><option value="Nigeria">Nigeria</option><option value="Lagos">Lagos</option><option value="Abuja">Abuja</option><option value="Port Harcourt">Port Harcourt</option><option value="Kano">Kano</option></select>
+            </label>
+            <label class="flex min-w-0 items-center gap-1.5 rounded border border-light-outline-variant bg-white px-1.5 py-1 text-light-on-surface-variant shadow-sm focus-within:border-forest-green focus-within:ring-2 focus-within:ring-forest-green/15 sm:px-2">
+              <span class="material-symbols-outlined" aria-hidden="true">search</span><span class="sr-only">What are you looking for?</span>
+              <input id="global-search-input" name="q" type="search" aria-label="What are you looking for?" placeholder="What are you looking for?" class="w-full min-w-0 border-0 bg-transparent p-0 text-[11px] text-near-black placeholder:text-light-on-surface-variant focus:ring-0 sm:text-body-sm">
+            </label>
+          </form>
+          <div class="mx-auto mt-1 flex max-w-3xl items-center justify-center gap-3">
+            <a href="#buyer-guide" class="inline-flex min-h-7 items-center justify-center gap-1 rounded border border-near-black bg-near-black px-2 py-0.5 font-label text-[11px] text-white hover:bg-deep-forest"><span class="material-symbols-outlined text-sm text-champagne-gold" aria-hidden="true">shopping_basket</span>How to Buy</a>
+            <a href="vendor_registration.html" class="inline-flex min-h-7 items-center justify-center gap-1 rounded bg-champagne-gold/30 px-2 py-0.5 font-label text-[11px] text-near-black hover:bg-champagne-gold/50"><span class="material-symbols-outlined text-sm text-near-black" aria-hidden="true">storefront</span>How to Sell</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. TRENDING ON CASAKONECT (3 prominent cards on desktop, horizontal pagination & mobile swipe) -->
+      <section id="trending" class="scroll-mt-24 bg-light-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+
+          <!-- Centered Section Heading -->
+          <div class="max-w-2xl mx-auto text-center mb-section-sm flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Trending on CasaKonect
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Most-loved releases from independent vendors across our global marketplace this week.
+            </p>
+          </div>
+
+          <!-- Horizontal Carousel Wrapper (3 prominent cards visible on desktop, swipeable on mobile) -->
+          <div class="relative">
+            <div id="trending-track" class="flex md:grid md:grid-cols-3 gap-gutter-lg overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-gutter-sm">
+
+              <!-- Trending Card 1 (Page 1) -->
+              <article data-trending-page="0" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="trending-card shrink-0 w-80 md:w-auto snap-start flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md">
+                    <img src="images/real-estate-hero.jpg" alt="Modern house exterior at sunset" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                  <div>
+                     <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Real Estate</span>
+                     <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Homes, Land &amp; Property</h3>
+                  </div>
+                  <span class="hidden">₦473,620.00</span>
+                </div>
+                 <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Explore property listings across Nigeria</p>
+              </article>
+
+              <!-- Trending Card 2 (Page 1) -->
+              <article data-trending-page="0" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="trending-card shrink-0 w-80 md:w-auto snap-start flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md">
+                   <img src="images/automotive.jpg" alt="Automobiles and vehicles" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                  <div>
+                     <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Automobiles</span>
+                     <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Cars, Bikes &amp; More</h3>
+                  </div>
+                  <span class="hidden">₦1,796,970.00</span>
+                </div>
+                 <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Find vehicles, parts and auto services</p>
+              </article>
+
+              <!-- Trending Card 3 (Page 1) -->
+              <article data-trending-page="0" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="trending-card shrink-0 w-80 md:w-auto snap-start flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md">
+                   <img src="images/technology.jpg" alt="Electronics and gadgets" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                  <div>
+                     <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Electronics</span>
+                     <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Gadgets &amp; Technology</h3>
+                  </div>
+                  <span class="hidden">₦947,240.00</span>
+                </div>
+                 <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Discover phones, computers and home electronics</p>
+              </article>
+
+              <!-- Trending Card 4 (Page 2 - revealed via pagination on desktop, swipeable on mobile) -->
+              <article data-trending-page="1" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="trending-card md:hidden shrink-0 w-80 md:w-auto snap-start flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md">
+                  <img src="images/espresso.jpg" alt="Barista Compact Espresso Maker" class="w-full h-full object-cover">
+                  <button type="button" aria-label="Save Barista Compact Espresso Maker to favourites" class="fav-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/90 backdrop-blur-sm text-light-on-surface hover:text-forest-green transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                  <div>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Home &amp; Kitchen</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Barista Compact Espresso</h3>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums shrink-0">₦1,177,085.00</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Milano Craft Co.</p>
+              </article>
+
+              <!-- Trending Card 5 (Page 2) -->
+              <article data-trending-page="1" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="trending-card md:hidden shrink-0 w-80 md:w-auto snap-start flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md">
+                  <img src="images/fashion.jpg" alt="Structured Olive Leather Tote" class="w-full h-full object-cover">
+                  <button type="button" aria-label="Save Structured Olive Leather Tote to favourites" class="fav-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/90 backdrop-blur-sm text-light-on-surface hover:text-forest-green transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                  <div>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Fashion &amp; Clothing</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Structured Leather Tote</h3>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums shrink-0">₦585,060.00</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Solis Tailoring</p>
+              </article>
+
+              <!-- Trending Card 6 (Page 2) -->
+              <article data-trending-page="1" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="trending-card md:hidden shrink-0 w-80 md:w-auto snap-start flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+                <div class="relative overflow-hidden rounded-md bg-light-surface-container-low aspect-[4/3] mb-gutter-md">
+                  <img src="images/skincare.jpg" alt="Emerald Botanical Facial Oil" class="w-full h-full object-cover">
+                  <button type="button" aria-label="Save Emerald Botanical Facial Oil to favourites" class="fav-btn absolute top-gutter-sm right-gutter-sm inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/90 backdrop-blur-sm text-light-on-surface hover:text-forest-green transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+                  <div>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Beauty &amp; Care</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Botanical Facial Oil</h3>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums shrink-0">₦128,156.00</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Verde Botanicals</p>
+              </article>
+
+            </div>
+
+            <!-- Carousel Pagination & Desktop Horizontal Navigation -->
+            <div class="mt-gutter-xl flex items-center justify-center gap-gutter-lg">
+              <button id="trending-prev" type="button" aria-label="Previous trending products" class="hidden md:inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+
+              <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Trending product pages">
+                <button type="button" data-trending-dot="0" aria-label="Trending page 1" aria-selected="true" class="trending-dot h-2 w-8 rounded-full bg-forest-green transition-colors duration-state-change"></button>
+                <button type="button" data-trending-dot="1" aria-label="Trending page 2" aria-selected="false" class="trending-dot h-2 w-2.5 rounded-full bg-light-outline-variant hover:bg-forest-green/60 transition-colors duration-state-change"></button>
+              </div>
+
+              <button id="trending-next" type="button" aria-label="Next trending products" class="hidden md:inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-forest-green hover:text-forest-green transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. MARKETPLACE DEPARTMENTS -->
+      <section id="categories" class="bg-light-surface-container-low py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="mb-section-sm"><h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Explore marketplace departments</h2><p class="mt-2 max-w-prose text-body-md text-light-on-surface-variant">Browse property, vehicles, everyday essentials and local expertise across CasaKonect.</p></div>
+          <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            <a href="#trending" class="category-trending-shortcut flex flex-col items-center justify-center gap-1 rounded-lg border border-champagne-gold/60 bg-champagne-gold/20 text-center text-near-black transition-colors hover:bg-champagne-gold/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="flex h-11 w-11 items-center justify-center rounded-md bg-champagne-gold text-lg" aria-hidden="true"><span class="material-symbols-outlined text-title-md">trending_up</span></span>
+              <span class="font-label text-[11px] leading-tight">Trending</span>
+            </a>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/real-estate-hero.jpg" alt="Modern house exterior" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Real Estate</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Homes, land and commercial property</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Houses for Sale</li><li>Houses for Rent</li><li>Land and Plots</li><li>Commercial Properties</li><li>Short-let Apartments</li><li>Property Management</li><li>Property Development</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/automotive.jpg" alt="Car for sale" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Automobiles</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Vehicles, parts and services</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Cars</li><li>Motorcycles</li><li>Trucks and Commercial Vehicles</li><li>Vehicle Spare Parts</li><li>Vehicle Accessories</li><li>Automotive Services</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/technology.jpg" alt="Laptop and smartphone" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Gadgets &amp; Accessories</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Phones, computers and cameras</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Mobile Phones</li><li>Laptops</li><li>Tablets</li><li>Smartwatches</li><li>Phone Accessories</li><li>Computer Accessories</li><li>Cameras</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/fashion.jpg" alt="Fashion and footwear" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Fashion</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Clothing, footwear and accessories</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Men's Fashion</li><li>Women's Fashion</li><li>Children's Fashion</li><li>Footwear</li><li>Bags</li><li>Watches</li><li>Fashion Accessories</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/artisans-services.jpg" alt="Plumber repairing a bathroom fixture" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Artisans &amp; Services</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Trusted local professionals</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Electricians</li><li>Plumbers</li><li>Carpenters</li><li>Mechanics</li><li>Painters</li><li>Tailors</li><li>Technicians</li><li>Cleaning Services</li><li>Other Skilled Professionals</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/armchair.jpg" alt="Armchair in a living room" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Furniture &amp; Appliances</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Furnish your home</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Sofas and Chairs</li><li>Beds and Mattresses</li><li>Wardrobes</li><li>Refrigerators</li><li>Washing Machines</li><li>Kitchen Appliances</li><li>Home Furnishings</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/audio-10433477.jpg" alt="Headphones and audio equipment" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Electronics</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Entertainment and equipment</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Televisions</li><li>Speakers and Audio Systems</li><li>Gaming Consoles</li><li>Home Entertainment</li><li>Electronic Equipment</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/animals-pets.jpg" alt="Pet dog beside a laptop" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Animals &amp; Pets</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Responsible animal care</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Permitted Pets</li><li>Livestock</li><li>Pet Accessories</li><li>Animal Feed</li><li>Pet Care Products</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/skincare.jpg" alt="Skincare and beauty products" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Beauty &amp; Personal Care</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Care and grooming essentials</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Skincare</li><li>Cosmetics</li><li>Haircare</li><li>Fragrances</li><li>Grooming Products</li><li>Personal Care Accessories</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/leisure-activities.jpg" alt="Friends hiking in the mountains" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Leisure &amp; Activities</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Experiences and recreation</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Events</li><li>Recreation</li><li>Entertainment</li><li>Travel Experiences</li><li>Outdoor Activities</li><li>Leisure Services</li></ul></details>
+            <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/pedestrian-skills.jpg" alt="Technician installing solar panels" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Pedestrian</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Practical skills and technical services</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Plumbers</li><li>Engineers</li><li>Solar Panel Installers and Technicians</li><li>Other Skilled Tradespeople</li></ul></details>
+            <a href="login_registration.html?next=vendor_dashboard.html%23quick-add" data-post-ad-link class="category-post-ad flex flex-col items-center justify-center gap-1 rounded-lg border border-forest-green/40 bg-forest-green/10 text-center text-near-black transition-colors hover:bg-forest-green/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
+              <span class="flex h-11 w-11 items-center justify-center rounded-md bg-forest-green text-lg text-warm-white" aria-hidden="true"><span class="material-symbols-outlined text-title-md">add</span></span>
+              <span class="font-label text-[11px] leading-tight">Post Ad</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="buyer-guide" class="bg-white py-section-sm">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">How to buy on CasaKonect</h2>
+          <ol class="mt-5 grid gap-4 sm:grid-cols-3">
+            <li class="rounded-md border border-black bg-black p-4"><span class="font-label text-white">01 · Find</span><p class="mt-2 text-body-sm text-white/90">Search listings by keyword and location, or browse a department.</p></li>
+            <li class="rounded-md border border-champagne-gold bg-champagne-gold p-4"><span class="font-label text-near-black">02 · Review</span><p class="mt-2 text-body-sm text-near-black/90">Open a listing to review its details, price and seller information.</p></li>
+            <li class="rounded-md border border-forest-green bg-forest-green p-4"><span class="font-label text-white">03 · Connect</span><p class="mt-2 text-body-sm text-white/90">Contact the seller or add eligible products to your cart and follow checkout.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 4. FEATURED VENDORS -->
+      <section id="vendors" class="bg-light-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-section-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Featured Vendors
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Explore verified independent storefronts and established brands selling directly on CasaKonect.
+              </p>
+            </div>
+            <a href="explore_marketplace.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-forest-green hover:text-deep-forest shrink-0">
+              <span data-design-text-token="label-lg">Discover All Stores</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+            <!-- Vendor 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant">
+              <div>
+                <header class="flex items-center gap-gutter-md mb-gutter-md">
+                  <img src="images/headphones.jpg" alt="Nordic Sound Collective storefront" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant shrink-0">
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nordic Sound</h3>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Audio &amp; Studio Gear</span>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">
+                  Precision-tuned headphones, desktop DACs, and acoustic monitors crafted in Copenhagen.
+                </p>
+              </div>
+              <footer>
+                <a href="vendor_storefront.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant font-label text-label-lg text-forest-green hover:bg-forest-green hover:text-light-on-primary hover:border-forest-green transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">View Store</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Vendor 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant">
+              <div>
+                <header class="flex items-center gap-gutter-md mb-gutter-md">
+                  <img src="images/storefront.jpg" alt="Atelier Kora storefront" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant shrink-0">
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Atelier Kora</h3>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Home &amp; Ceramics</span>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">
+                  Small-batch stoneware, solid timber seating, and warm architectural lighting.
+                </p>
+              </div>
+              <footer>
+                <a href="explore_marketplace.html?vendor=Atelier+Kora" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant font-label text-label-lg text-forest-green hover:bg-forest-green hover:text-light-on-primary hover:border-forest-green transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">View Store</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Vendor 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant">
+              <div>
+                <header class="flex items-center gap-gutter-md mb-gutter-md">
+                  <img src="images/storefront.jpg" alt="Solis Tailoring storefront" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant shrink-0">
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Solis Tailoring</h3>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Apparel &amp; Leather</span>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">
+                  Breathable linen outerwear, structured leather bags, and timeless wardrobe staples.
+                </p>
+              </div>
+              <footer>
+                <a href="explore_marketplace.html?vendor=Solis+Tailoring" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant font-label text-label-lg text-forest-green hover:bg-forest-green hover:text-light-on-primary hover:border-forest-green transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">View Store</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Vendor 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant">
+              <div>
+                <header class="flex items-center gap-gutter-md mb-gutter-md">
+                  <img src="images/skincare.jpg" alt="Verde Botanicals storefront" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant shrink-0">
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Verde Botanicals</h3>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Skincare &amp; Wellness</span>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">
+                  Organic cold-pressed oils, herbal infusions, and refillable bath essentials.
+                </p>
+              </div>
+              <footer>
+                <a href="explore_marketplace.html?vendor=Verde+Botanicals" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant font-label text-label-lg text-forest-green hover:bg-forest-green hover:text-light-on-primary hover:border-forest-green transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">View Store</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. RECENTLY ADDED PRODUCTS -->
+      <section id="recently-added" class="bg-light-surface-container-low py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-section-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Recently Added Products
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Fresh listings uploaded today by independent sellers around the world.
+              </p>
+            </div>
+            <a href="explore_marketplace.html?sort=newest" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-forest-green hover:text-deep-forest shrink-0">
+              <span data-design-text-token="label-lg">Browse New Arrivals</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+            <!-- Recent 1 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+              <div>
+                <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
+                  <img src="images/armchair.jpg" alt="Pleated Ceramic Table Lamp" class="w-full h-full object-cover">
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Home &amp; Lighting</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-gutter-xs">Pleated Ceramic Table Lamp</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Atelier Kora</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦299,495.00</span>
+                <button type="button" class="add-cart-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-light-on-primary font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Recent 2 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+              <div>
+                <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
+                  <img src="images/espresso.jpg" alt="Barista Compact Espresso Maker" class="w-full h-full object-cover">
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Kitchen Appliances</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-gutter-xs">Barista Compact Espresso</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Milano Craft Co.</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦1,177,085.00</span>
+                <button type="button" class="add-cart-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-light-on-primary font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Recent 3 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+              <div>
+                <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
+                  <img src="images/fashion.jpg" alt="Suede &amp; Canvas Low Sneakers" class="w-full h-full object-cover">
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Sports &amp; Lifestyle</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-gutter-xs">Suede &amp; Canvas Sneakers</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Kinetik Footwear</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦229,845.00</span>
+                <button type="button" class="add-cart-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-light-on-primary font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Recent 4 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+              <div>
+                <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
+                  <img src="images/fashion.jpg" alt="Structured Olive Leather Tote" class="w-full h-full object-cover">
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">Fashion &amp; Clothing</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-gutter-xs">Structured Leather Tote</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Solis Tailoring</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-forest-green tabular-nums">₦585,060.00</span>
+                <button type="button" class="add-cart-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-forest-green text-light-on-primary font-label text-label-md hover:bg-deep-forest transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Cart</span>
+                </button>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. BECOME A VENDOR -->
+      <section id="become-vendor" class="bg-deep-forest text-warm-white py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="rounded-xl bg-forest-green border border-champagne-gold/25 p-gutter-xl md:p-section-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold uppercase">Sell on CasaKonect</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-warm-white text-balance">
+                Your Business Deserves a Bigger Marketplace.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-white/90 max-w-prose text-pretty">
+                Launch your custom storefront in minutes, manage global inventory from one dashboard, and connect directly with buyers searching across eight major categories.
+              </p>
+              <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+                <a href="vendor_registration.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Become a Vendor</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 grid grid-cols-2 gap-gutter-md">
+              <div class="rounded-lg bg-deep-forest/65 border border-warm-white/15 p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-champagne-gold tabular-nums">180+</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-white/85">Countries &amp; territories reached</span>
+              </div>
+              <div class="rounded-lg bg-deep-forest/65 border border-warm-white/15 p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-champagne-gold tabular-nums">12,500+</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-white/85">Active independent storefronts</span>
+              </div>
+              <div class="rounded-lg bg-deep-forest/65 border border-warm-white/15 p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-champagne-gold tabular-nums">0%</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-white/85">Listing fee for your first 90 days</span>
+              </div>
+              <div class="rounded-lg bg-deep-forest/65 border border-warm-white/15 p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-champagne-gold tabular-nums">24/7</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-white/85">Dedicated seller support &amp; payouts</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. FOOTER -->
+    <footer id="footer" class="bg-near-black text-warm-white py-section-sm border-t border-warm-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 gap-gutter-xl pb-section-sm border-b border-warm-white/15">
+
+          <!-- Brand Column -->
+          <div class="flex flex-col gap-gutter-md">
+            <a href="#hero" class="flex items-center gap-gutter-sm">
+              <img src="images/casakonect%20logo2.png" alt="CasaKonect" class="h-12 w-28 rounded bg-white object-cover">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-white/80 max-w-sm">
+              Your Global Marketplace. Connecting independent vendors, artisans, and established businesses with buyers worldwide.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="#footer" aria-label="CasaKonect on Instagram" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Instagram</a>
+              <a href="#footer" aria-label="CasaKonect on LinkedIn" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">LinkedIn</a>
+              <a href="#footer" aria-label="CasaKonect on X" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">X</a>
+              <a href="#footer" aria-label="CasaKonect on Facebook" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">Facebook</a>
+              <a href="#footer" aria-label="CasaKonect on TikTok" class="text-warm-white/80 hover:text-champagne-gold font-label text-label-md transition-colors duration-state-change">TikTok</a>
+            </div>
+          </div>
+
+          <!-- Marketplace Navigation -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Marketplace</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="explore_marketplace.html" class="hover:text-warm-white transition-colors duration-state-change">Trending Products</a></li>
+              <li><a href="explore_marketplace.html#category-strip" class="hover:text-warm-white transition-colors duration-state-change">All Categories</a></li>
+              <li><a href="explore_marketplace.html#product-grid" class="hover:text-warm-white transition-colors duration-state-change">Featured Vendors</a></li>
+              <li><a href="explore_marketplace.html?sort=newest" class="hover:text-warm-white transition-colors duration-state-change">New Arrivals</a></li>
+            </ul>
+          </div>
+
+          <!-- Vendor Registration -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Vendors</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="vendor_registration.html" class="hover:text-warm-white transition-colors duration-state-change">Become a Vendor</a></li>
+              <li><a href="vendor_registration.html" class="hover:text-warm-white transition-colors duration-state-change">Seller Guidelines</a></li>
+              <li><a href="vendor_registration.html" class="hover:text-warm-white transition-colors duration-state-change">Storefront Pricing</a></li>
+              <li><a href="vendor_registration.html" class="hover:text-warm-white transition-colors duration-state-change">Global Logistics</a></li>
+            </ul>
+          </div>
+
+          <!-- Customer Support & Company -->
+          <div class="hidden">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold">Support &amp; Company</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-warm-white/80">
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Help Center</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Buyer Protection</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">About CasaKonect</a></li>
+              <li><a href="#footer" class="hover:text-warm-white transition-colors duration-state-change">Privacy &amp; Terms</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-sm text-warm-white/70">
+          <span>&copy; 2025-2027 CasaKonect Global Marketplace. All rights reserved.</span>
+          <span>Operated worldwide • Multi-vendor commerce platform</span>
+        </div>
+      </div>
+    </footer>
+
+    <nav aria-label="Mobile navigation" class="fixed inset-x-0 bottom-0 z-50 grid grid-cols-5 border-t border-light-outline-variant bg-white/95 px-1 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] text-center shadow-lg backdrop-blur-sm md:hidden">
+      <a href="index.html" aria-current="page" class="flex min-h-12 flex-col items-center justify-center gap-0.5 text-forest-green"><span class="material-symbols-outlined">home</span><span class="text-[10px]">Home</span></a>
+      <a href="customer_account.html?section=wishlist" class="flex min-h-12 flex-col items-center justify-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined">favorite</span><span class="text-[10px]">Saved</span></a>
+      <a href="vendor_registration.html" class="flex min-h-12 flex-col items-center justify-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined">add_circle</span><span class="text-[10px]">Sell</span></a>
+      <a href="customer_account.html?section=notifications" class="flex min-h-12 flex-col items-center justify-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined">chat</span><span class="text-[10px]">Messages</span></a>
+      <a href="customer_account.html?section=personal" class="flex min-h-12 flex-col items-center justify-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined">person</span><span class="text-[10px]">Profile</span></a>
+    </nav>
+
+  </div>
+
+  <!-- Interactive Behavior: Hero Background Slideshow, Trending Carousel, Search & Cart -->
+  <script data-stitch-original-script="2edae2ba6100c8bd===../../images/hero_electronics.jpg|||bda75d9106e8a966===../../images/prod_headphones.jpg|||090f593fed955608===../../images/hero_fashion.jpg|||4258a1628884117f===../../images/prod_tote.jpg|||990af794a9fd6dba===../../images/hero_furniture.jpg|||6b74becd621425d4===../../images/prod_armchair.jpg|||9dc1f5529dfd07be===../../images/hero_beauty.jpg|||fef891ceaed17ffd===../../images/prod_skincare.jpg|||3a3fd5988e3e476a===../../images/hero_automotive.jpg|||07f3395fb5fb63bd===../../images/prod_watch.jpg|||cbb25ca5b998a302===../../images/hero_realestate.jpg|||6f44f6be936599fd===../../images/prod_lamp.jpg|||698ee2b64373dcac===../../images/hero_groceries.jpg|||4171bea8fe853dff===../../images/prod_espresso.jpg|||76f67c911753599f===../../images/hero_sports.jpg|||ffbb11cd68ce544d===../../images/prod_sneakers.jpg">
+    (function () {
+      // 1. Language Menu
+      var languageSelect = document.getElementById('language-select');
+      var languageMenu = document.getElementById('language-menu');
+      var languageMenuButton = document.getElementById('language-menu-button');
+      var languageMenuPanel = document.getElementById('language-menu-panel');
+      var languageLabel = document.getElementById('selected-language-label');
+      var languageOptions = document.querySelectorAll('.language-option');
+      var savedLanguage = '';
+      try { savedLanguage = localStorage.getItem('casakonect.language.v1') || ''; } catch (error) { /* Storage may be unavailable. */ }
+      if (languageSelect) {
+        if (savedLanguage && languageSelect.querySelector('option[value="' + savedLanguage + '"]')) languageSelect.value = savedLanguage;
+        var updateLanguage = function (value) {
+          languageSelect.value = value;
+          if (languageLabel) languageLabel.textContent = value === 'en' ? 'EN' : value.toUpperCase();
+          languageOptions.forEach(function (option) {
+            option.setAttribute('aria-checked', String(option.getAttribute('data-language-value') === value));
+          });
+          try { localStorage.setItem('casakonect.language.v1', value); } catch (error) { /* Storage may be unavailable. */ }
+        };
+        updateLanguage(languageSelect.value);
+        languageOptions.forEach(function (option) {
+          option.addEventListener('click', function () {
+            updateLanguage(option.getAttribute('data-language-value'));
+            if (languageMenuPanel) languageMenuPanel.classList.add('hidden');
+            if (languageMenuButton) languageMenuButton.setAttribute('aria-expanded', 'false');
+          });
+        });
+        if (languageMenuButton && languageMenuPanel) {
+          languageMenuButton.addEventListener('click', function () {
+            var isHidden = languageMenuPanel.classList.toggle('hidden');
+            languageMenuButton.setAttribute('aria-expanded', String(!isHidden));
+          });
+        }
+        document.addEventListener('click', function (event) {
+          if (languageMenu && !languageMenu.contains(event.target) && languageMenuPanel) {
+            languageMenuPanel.classList.add('hidden');
+            if (languageMenuButton) languageMenuButton.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      // 2. Crossfading background slideshow; hero copy remains fixed.
+      var heroSlides = [
+        { src: 'images/real-estate-hero.jpg', position: 'center 54%' },
+        { src: 'images/automotive.jpg', position: 'center 55%' },
+        { src: 'images/technology.jpg', position: 'center 48%' },
+        { src: 'images/audio-10433477.jpg', position: 'center 54%' },
+        { src: 'images/fashion.jpg', position: 'center 45%' },
+        { src: 'images/armchair.jpg', position: 'center 55%' },
+        { src: 'images/groceries.jpg', position: 'center 58%' }
+      ];
+      var heroLayers = [document.getElementById('hero-slide-a'), document.getElementById('hero-slide-b')];
+      var activeHeroLayer = 0;
+      var activeHeroSlide = 0;
+      var heroTimer = null;
+
+      heroSlides.forEach(function (slide) {
+        var preload = new Image();
+        preload.src = slide.src;
+      });
+
+      function rotateHeroBackground() {
+        var nextSlideIndex = (activeHeroSlide + 1) % heroSlides.length;
+        var nextLayerIndex = 1 - activeHeroLayer;
+        var nextLayer = heroLayers[nextLayerIndex];
+        var currentLayer = heroLayers[activeHeroLayer];
+        var nextSlide = heroSlides[nextSlideIndex];
+        if (!nextLayer || !currentLayer) return;
+
+        nextLayer.classList.remove('is-active');
+        nextLayer.style.objectPosition = nextSlide.position;
+        if (nextLayer.getAttribute('src') !== nextSlide.src) nextLayer.src = nextSlide.src;
+
+        function crossfade() {
+          window.requestAnimationFrame(function () {
+            window.requestAnimationFrame(function () {
+              nextLayer.classList.add('is-active');
+              currentLayer.classList.remove('is-active');
+              activeHeroLayer = nextLayerIndex;
+              activeHeroSlide = nextSlideIndex;
+            });
+          });
+        }
+
+        if (nextLayer.complete && nextLayer.naturalWidth > 0) {
+          crossfade();
+        } else {
+          nextLayer.onload = crossfade;
+        }
+      }
+
+      function startHeroSlideshow() {
+        if (heroTimer || document.hidden) return;
+        heroTimer = window.setInterval(rotateHeroBackground, 6200);
+      }
+
+      function stopHeroSlideshow() {
+        if (!heroTimer) return;
+        window.clearInterval(heroTimer);
+        heroTimer = null;
+      }
+
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stopHeroSlideshow();
+        else startHeroSlideshow();
+      });
+      startHeroSlideshow();
+
+      // 4. Trending on CasaKonect Desktop Carousel Pagination
+      var trendingCards = document.querySelectorAll('.trending-card');
+      var trendingDots = document.querySelectorAll('.trending-dot');
+      var trendingPrev = document.getElementById('trending-prev');
+      var trendingNext = document.getElementById('trending-next');
+      var trendingPage = 0;
+
+      function setTrendingPage(page) {
+        trendingPage = (page + 2) % 2;
+        trendingCards.forEach(function (card) {
+          var cardPage = parseInt(card.getAttribute('data-trending-page'), 10);
+          if (cardPage === trendingPage) {
+            card.classList.remove('md:hidden');
+          } else {
+            card.classList.add('md:hidden');
+          }
+        });
+        trendingDots.forEach(function (dot, idx) {
+          if (idx === trendingPage) {
+            dot.classList.remove('w-2.5', 'bg-light-outline-variant');
+            dot.classList.add('w-8', 'bg-forest-green');
+            dot.setAttribute('aria-selected', 'true');
+          } else {
+            dot.classList.add('w-2.5', 'bg-light-outline-variant');
+            dot.classList.remove('w-8', 'bg-forest-green');
+            dot.setAttribute('aria-selected', 'false');
+          }
+        });
+      }
+
+      if (trendingPrev) trendingPrev.addEventListener('click', function () { setTrendingPage(trendingPage - 1); });
+      if (trendingNext) trendingNext.addEventListener('click', function () { setTrendingPage(trendingPage + 1); });
+      trendingDots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          var target = parseInt(dot.getAttribute('data-trending-dot'), 10);
+          if (!isNaN(target)) setTrendingPage(target);
+        });
+      });
+
+      // 5. Favourite & Cart Interactions
+      document.querySelectorAll('.fav-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var icon = btn.querySelector('.material-symbols-outlined');
+          var active = btn.classList.toggle('text-error');
+          if (icon) {
+            icon.style.fontVariationSettings = active ? "'FILL' 1" : "'FILL' 0";
+          }
+        });
+      });
+
+      var cartCountEl = document.getElementById('cart-count');
+      var cartItems = 2;
+      document.querySelectorAll('.add-cart-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          cartItems += 1;
+          if (cartCountEl) cartCountEl.textContent = String(cartItems);
+        });
+      });
+    })();
+  </script>
+
+
+
+  <script src="app.js"></script>
+</body></html>
