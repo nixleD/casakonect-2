@@ -576,7 +576,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="max-w-2xl text-white">
             <p class="mb-4 font-label text-label-md uppercase tracking-[0.22em] text-champagne-gold sm:text-label-lg">From Search to Sold</p>
             <h1 class="max-w-2xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-balance sm:text-5xl md:text-6xl">One marketplace.<br class="hidden sm:block"> Every possibility.</h1>
-            <p class="mt-5 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg md:mt-6">Discover homes, vehicles, gadgets, and more. Find what you need and connect with sellers across Nigeria.</p>
+            <p class="mt-5 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg md:mt-6">Discover homes, vehicles, gadgets and more. Find what you need and connect with sellers across Nigeria.</p>
           </div>
         </div>
       </section>
@@ -746,7 +746,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="mb-section-sm"><h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Explore marketplace departments</h2><p class="mt-2 max-w-prose text-body-md text-light-on-surface-variant">Browse property, vehicles, everyday essentials and local expertise across CasaKonect.</p></div>
           <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
             <a href="#trending" class="category-trending-shortcut flex flex-col items-center justify-center gap-1 rounded-lg border border-champagne-gold/60 bg-champagne-gold/20 text-center text-near-black transition-colors hover:bg-champagne-gold/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-green">
-              <span class="flex h-11 w-11 items-center justify-center rounded-md bg-champagne-gold text-lg" aria-hidden="true"><span class="material-symbols-outlined text-title-md">trending_up</span></span>
+              <span class="flex h-11 w-11 items-center justify-center rounded-md bg-champagne-gold text-lg" aria-hidden="true"><span class="material-symbols-outlined text-[18px]">trending_up</span></span>
               <span class="font-label text-[11px] leading-tight">Trending</span>
             </a>
             <details class="department-card rounded-lg border border-light-outline-variant bg-white p-3 sm:p-4"><summary class="cursor-pointer list-none"><img src="images/real-estate-hero.jpg" alt="Modern house exterior" class="h-24 w-full rounded-md object-cover"><span class="mt-3 block font-title text-title-md">Real Estate</span><span class="mt-1 block text-body-sm text-light-on-surface-variant">Homes, land and commercial property</span></summary><ul class="mt-3 space-y-2 border-t pt-3 text-body-sm"><li>Houses for Sale</li><li>Houses for Rent</li><li>Land and Plots</li><li>Commercial Properties</li><li>Short-let Apartments</li><li>Property Management</li><li>Property Development</li></ul></details>
@@ -904,16 +904,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 Fresh listings uploaded today by independent sellers around the world.
               </p>
             </div>
-            <a href="explore_marketplace.html?sort=newest" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-forest-green hover:text-deep-forest shrink-0">
+            <div class="flex items-center gap-gutter-md shrink-0">
+            <button id="recent-prev" type="button" aria-label="Previous recommended products" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-white text-forest-green hover:border-forest-green" aria-controls="recent-products-track"><span class="material-symbols-outlined text-sm" aria-hidden="true">chevron_left</span></button>
+            <button id="recent-next" type="button" aria-label="Next recommended products" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-white text-forest-green hover:border-forest-green" aria-controls="recent-products-track"><span class="material-symbols-outlined text-sm" aria-hidden="true">chevron_right</span></button>
+            <a href="explore_marketplace.html?sort=newest" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-forest-green hover:text-deep-forest">
               <span data-design-text-token="label-lg">Browse New Arrivals</span>
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
             </a>
+            </div>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <div id="recent-products-track" class="flex gap-gutter-lg items-stretch overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-gutter-sm" aria-label="Recommended products" tabindex="0" style="scrollbar-width:none">
 
             <!-- Recent 1 -->
-            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+            <article class="recent-product-card shrink-0 w-[82%] sm:w-[48%] lg:w-[calc((100%-4.5rem)/4)] snap-start h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
               <div>
                 <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
                   <img src="images/armchair.jpg" alt="Pleated Ceramic Table Lamp" class="w-full h-full object-cover">
@@ -931,7 +935,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </article>
 
             <!-- Recent 2 -->
-            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+            <article class="recent-product-card shrink-0 w-[82%] sm:w-[48%] lg:w-[calc((100%-4.5rem)/4)] snap-start h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
               <div>
                 <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
                   <img src="images/espresso.jpg" alt="Barista Compact Espresso Maker" class="w-full h-full object-cover">
@@ -949,7 +953,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </article>
 
             <!-- Recent 3 -->
-            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+            <article class="recent-product-card shrink-0 w-[82%] sm:w-[48%] lg:w-[calc((100%-4.5rem)/4)] snap-start h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
               <div>
                 <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
                   <img src="images/fashion.jpg" alt="Suede &amp; Canvas Low Sneakers" class="w-full h-full object-cover">
@@ -967,7 +971,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </article>
 
             <!-- Recent 4 -->
-            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
+            <article class="recent-product-card shrink-0 w-[82%] sm:w-[48%] lg:w-[calc((100%-4.5rem)/4)] snap-start h-full flex flex-col justify-between bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm">
               <div>
                 <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container mb-gutter-md">
                   <img src="images/fashion.jpg" alt="Structured Olive Leather Tote" class="w-full h-full object-cover">
@@ -1256,6 +1260,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           if (!isNaN(target)) setTrendingPage(target);
         });
       });
+
+      // Recently added product carousel: buttons and native touch scrolling share one track.
+      var recentTrack = document.getElementById('recent-products-track');
+      var recentCards = document.querySelectorAll('.recent-product-card');
+      var recentPrev = document.getElementById('recent-prev');
+      var recentNext = document.getElementById('recent-next');
+      function moveRecentProducts(direction) {
+        if (!recentTrack || !recentCards.length) return;
+        var card = recentCards[0];
+        var gap = parseFloat(window.getComputedStyle(recentTrack).columnGap) || 0;
+        recentTrack.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+      }
+      if (recentPrev) recentPrev.addEventListener('click', function () { moveRecentProducts(-1); });
+      if (recentNext) recentNext.addEventListener('click', function () { moveRecentProducts(1); });
 
       // 5. Favourite & Cart Interactions
       document.querySelectorAll('.fav-btn').forEach(function (btn) {
